@@ -15,7 +15,8 @@ about 70 studies draw from?
 
 Evidence class: everything here is **measured** on 2026-12-30, unless a line says **inferred**. A
 number of hits is a number of matching records, not a number of real cases. One AI agent read the
-records and judged them by the rule page, and no second reader checked them.
+records and judged them by the rule page. A second AI session checked part of the list (see
+[Limits](#limits)), and no person has checked it.
 
 ## Answer by reason
 
@@ -166,8 +167,9 @@ were read:
   the store holds a missing read. Four depositors say so themselves, for example "R1 files not
   available for this sample" (`GSM8443497`) and "read 2 file not provided due to corruption"
   (`GSM5873138`).
-- **2 deposited one file per cell**, with the cell barcode only in the file name (GSE95315 and
-  GSE99888, 12,425 Samples together). They are not in the list.
+- **2 deposited one file per cell**, with the cell barcode in the file name and not as a read
+  (GSE95315 and GSE99888, 12,425 Samples together). The record of GSE95315 says that the barcode and
+  the UMI also stand at the end of each read's name. They are not in the list.
 - **2 are unclear.** GSE312361 is a library of viral barcodes. In GSE189900, two libraries were made
   with "no read 2", so the read that the line needs never existed.
 - **27 have the reads that they need.** Some are libraries that need only one read, such as plate,
@@ -256,14 +258,15 @@ These points came up when the rule met real records:
    on purpose". A pool of tagged replicates can be read both ways.
 3. **A GEO Sample that is not one library.** One library can be spread over several Samples, one
    file each (GSE255718, GSE303258). Samples can also carry the names of mice while each file holds
-   all mice (GSE348856). The page speaks only of two reads in two runs.
+   all mice (GSE348856), or the names of two groups while both hold lanes of one pooled library
+   (GSE327611). The page speaks only of two reads in two runs.
 4. **The same library deposited twice**, as a BAM file in one Series and as FASTQ files in another
    (`GSM4272918` and `GSM4556224`). Does the BAM record alone decide?
 5. **A library made without the read that the line needs** (GSE189900, "no read 2").
    `read_not_deposited` fits by its wording, although no depositor has that read. "Its reads fit no
    line", under `technology_not_on_list`, fits as well.
-6. **One file per cell, with the barcode only in the file name** (GSE95315, GSE99888). Is the
-   barcode read missing?
+6. **One file per cell, with the barcode in the file name** (GSE95315, GSE99888) and, by the record
+   of GSE95315, in the name of each read. Is the barcode read missing?
 7. **The two read reasons for a technology off the list.** The barcodes of a 10x single-cell ATAC
    library can stand only in a BAM file (GSE291038), and `barcodes_only_in_bam` then holds.
    `read_not_deposited` speaks of "a read that the line needs", and here there is no line.
@@ -332,8 +335,15 @@ second.
 
 ## Limits
 
-- One reader judged all records. A second look at the 42 rows with file evidence changed two of
-  them. For the other rows, the second look was lighter: at the passages, and at words that speak
+- **A second AI session checked part of the list on the same day, and corrected one row.** With its
+  own scripts it found all 309 passages in the store, and it counted the listed Series of every
+  table again. It read the records of 16 rows drawn at random and of the 32 rows that rest on a mark
+  alone, and the read lengths and file names behind the 24 rows of `read_not_deposited`. In
+  GSE329909, only 2 of the 5 libraries carry a mark. The other three hold cells of three strains,
+  pooled on purpose, and no record splits them again, so by the rule page they are processed. Every
+  other refusal that it read held.
+- One reader judged all records first. A second look at the 42 rows with file evidence changed two
+  of them. For the other rows, the second look was lighter: at the passages, and at words that speak
   against `two_species` and the three marks. It changed none of them.
 - The draws say nothing about Series that a query misses. How many it misses is not known.
 - The keyword queries depend on the depositor's words. A technology that the record names nowhere
