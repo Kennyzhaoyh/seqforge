@@ -21,8 +21,10 @@ can the lab gateway call it today?
   `gemini-3.5-flash-lite`, `mistral-small-2603` and `qwen3.8-flash`. Add `deepseek-v4-pro` only if
   harvest is tested too, since it is harvest's default.
 - **Only the two DeepSeek models can be called today.** The gateway holds an OpenAI key, but its
-  account had no credit when last checked (2026-11-21) [G3]. No record shows a key for Anthropic,
-  Google, Mistral, Alibaba or anyone else named here, so adding keys comes before the comparison.
+  account had no credit when last checked (2026-11-21), and on 2026-11-25 the maintainer chose not to
+  use OpenAI for now, unless a later cost study wants an OpenAI writer [G3]. No record shows a key for
+  Anthropic, Google, Mistral, Alibaba or anyone else named here, so arranging access comes before the
+  comparison.
 - **The writer of the six short-listed models costs about $16 to $37 for 100 studies with three
   runs each**, all six together (estimate). The closed questions (Jev) add at most about $1 a
   model.
@@ -96,6 +98,8 @@ Notes:
 
 - DeepSeek's peak hours are 01:00–04:00 and 06:00–10:00 UTC on weekdays, Chinese holidays
   excepted [D1].
+- OpenAI charges more for a whole request above 272,000 input tokens. `gpt-6-luna` then costs 0.20 in
+  and 0.75 out [O1]. A study's input is far below that, and below Haiku's 100,000 too.
 - Alibaba's page gives CNY 1.094 in and CNY 3.427 out per Mtok for its international scope (CNY 0.8
   and 2.7 for global) [Q1]. The USD figures are the price table's, not Alibaba's.
 - Claude 4.7 and later count about 30% more tokens for a text than earlier Claude models [A1]. How
@@ -110,11 +114,11 @@ environment [G1]. This note compares what each model needs with the release the 
 | Models | What is missing |
 | --- | --- |
 | `deepseek-flash`, `deepseek-v4-pro` | nothing |
-| `gpt-6-luna`, `gpt-6-sol`, `gpt-5.4-nano` | credit on the OpenAI account [G3] |
+| `gpt-6-luna`, `gpt-6-sol`, `gpt-5.4-nano` | credit on the OpenAI account, and the maintainer's word [G3] |
 | `gpt-6.1-terra` | credit, and a price in the gateway's settings |
 | `claude-haiku-5-5`, the two Flash-Lite models, `gemini-3.8-flash`, `mistral-small-2603`, `qwen3.8-flash`, `grok-4.3` | a key on the gateway; the price table has each |
 | `claude-sonnet-5-6`, `gemini-helium`, `kimi-k3.2-flash`, `MiniMax-M3.1-Flash`, `glm-4.7-flashx` | a key, and a price in the settings. That LiteLLM 1.106.6 sends these well was not checked |
-| the three Modal models | a new liulab-llms release that sends a model to its own address, plus a key and prices. The earlier comparison used a fork with that change [P1] |
+| the three Modal models | a new liulab-llms release that sends a model to its own address, plus a key and prices. The earlier comparison ran on a local gateway from a fork with that change, which also reached OpenAI [P1] |
 
 - A settings price has one input and one output rate, with no cached or off-peak price [G1].
 - The gateway has no batch route, so batch prices do not apply to it.
