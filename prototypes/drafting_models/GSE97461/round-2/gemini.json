@@ -1,0 +1,67 @@
+{
+ "points": [
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P1",
+   "reason": "All 16 GEO records (GSM2565655–GSM2565670) state Sample_source_name_ch1 verbatim as 'Brain, striatum', naming both the organ and specific region ('tissue: the tissue or organ' under LABELS). Reader Y truncated 'Brain, ' from the quoted string, and Reader X cited only GSM2565655 rather than all 16 sample records.",
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "change",
+   "passages": [],
+   "point": "P2",
+   "reason": "Cells of an immortalized cell line still have a biological cell type (for example, pmid:30485811 [RESULTS > A Model of Isolated 3′ UTR Formation from Impaired ABCE1 Activity and Cleavage by the No-Go Decay Pathway] describes K562 cells as mammalian hematopoietic cells), so cell_type is applicable rather than not_applicable. However, GSM3475596–GSM3475598 (Sample_source_name_ch1: 'NIH-3T3 cell line'; Sample_characteristics_ch1: 'cell line: NIH-3T3') and pmid:30485811 [STAR★METHODS > EXPERIMENTAL MODEL AND SUBJECT DETAILS > Cell Lines] identify only the NIH-3T3 cell line without stating its cell type. Under the RULE PAGE sentence 'A missing label that the rule does not use, such as sex or age, is recorded as unknown and raises no question,' which I had missed applying here, cell_type should be recorded as unknown.",
+   "status": "unknown",
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P3",
+   "reason": "GSE97461 Series_overall_design and pmid:30485811 [STAR★METHODS > EXPERIMENTAL MODEL AND SUBJECT DETAILS > Mouse models] show that the 16 TRAP-seq libraries come from unmanipulated 6-week-old (PN42) and 2-year-old transgenic mice whose brains were immediately dissected after decapitation, in contrast to the NIH-3T3 libraries treated with paraquat or siRNAs. Under LABELS ('treatment: what was applied to the sample: a drug, a diet, a vector, an infection or a procedure') and the RULE PAGE rule 'A special step that the records never mention counts as not done, unless the reads show otherwise,' no treatment was applied, so treatment is not_applicable rather than unknown (which Reader X chose, even though nothing leaves open an unreported treatment).",
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P4",
+   "reason": "Because age was varied on purpose across the 16 mouse TRAP-seq libraries in GSE97461 (42 days old vs 2 years old), it is a study-level label, and organismal age does not apply to the 3 cultured NIH-3T3 cell line libraries (GSM3475596–GSM3475598). Recording not_applicable explicitly accounts for all 19 libraries in the study rather than leaving those 3 libraries unannotated as Readers X and Y did.",
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P5",
+   "reason": "All 8 GEO records (GSM2565655–GSM2565658 and GSM2565663–GSM2565666) state Sample_characteristics_ch1 verbatim as 'strain: Drd1::EGFP-L10a on C56BL/6J background' (also confirmed in pmid:30485811 [STAR★METHODS > EXPERIMENTAL MODEL AND SUBJECT DETAILS > Mouse models]). Reader Y truncated ' on C56BL/6J background' from both text and quote, omitting the inbred background strain that the RULE PAGE ('Material that differs from the reference genome': 'The metadata names the strain. Counts of a wild-derived strain such as CAST/EiJ are biased.') requires to distinguish reference-background mice from wild-derived strains, while Reader X cited only 2 of the 8 sample records.",
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P6",
+   "reason": "All 8 GEO records (GSM2565659–GSM2565662 and GSM2565667–GSM2565670) state Sample_characteristics_ch1 verbatim as 'strain: Drd2::EGFP-L10a on C56BL/6J background' (also confirmed in pmid:30485811 [STAR★METHODS > EXPERIMENTAL MODEL AND SUBJECT DETAILS > Mouse models]). Reader X truncated ' on C56BL/6J background' from both text and quote, omitting the inbred background strain required under the RULE PAGE ('Material that differs from the reference genome'), while Reader Y cited only 2 of the 8 sample records.",
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P7",
+   "reason": "Because strain was varied on purpose across the 16 mouse TRAP-seq libraries in GSE97461 (Drd1::EGFP-L10a vs Drd2::EGFP-L10a transgenic lines on C56BL/6J background), it is a study-level label, whereas the 3 ribosome profiling libraries (GSM3475596–GSM3475598) come from the established NIH-3T3 cell line where mouse strain was neither varied nor applicable. Recording not_applicable explicitly covers all 19 libraries in the study rather than omitting the label on those 3 libraries as Readers X and Y did.",
+   "status": null,
+   "term": null,
+   "text": null
+  }
+ ]
+}

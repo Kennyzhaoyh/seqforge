@@ -1,0 +1,149 @@
+{
+ "points": [
+  {
+   "point": "P1",
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "Same meaning in other words: all readers quote 'Brain, striatum', and the striatum is the tissue; 'Brain' only names the organ that holds it."
+  },
+  {
+   "point": "P2",
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "The records and the paper name only the cell line NIH-3T3 and never its cell type. Cultured cells do have a cell type, so not_applicable does not fit; the sources just leave it unstated."
+  },
+  {
+   "point": "P3",
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "The records of these 16 mice have no treatment field, and the paper compares only age and cell type: the mice were decapitated and the tissue was used at once for TRAP. The RULE PAGE says a special step that the records never mention counts as not done, so nothing is left open that would call for unknown."
+  },
+  {
+   "point": "P4",
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "Age is an extra label, given only where the study varied it on purpose. It was varied among the mice and not among these three NIH-3T3 libraries, which differ by treatment. Leaving it out says the same as Reader Y's not_applicable."
+  },
+  {
+   "point": "P5",
+   "decision": "change",
+   "status": "quoted",
+   "text": "Drd1::EGFP-L10a on C56BL/6J background",
+   "term": null,
+   "passages": [
+    {
+     "source": "GSM2565655",
+     "field": "Sample_characteristics_ch1",
+     "quote": "strain: Drd1::EGFP-L10a on C56BL/6J background"
+    },
+    {
+     "source": "GSM2565656",
+     "field": "Sample_characteristics_ch1",
+     "quote": "strain: Drd1::EGFP-L10a on C56BL/6J background"
+    },
+    {
+     "source": "GSM2565657",
+     "field": "Sample_characteristics_ch1",
+     "quote": "strain: Drd1::EGFP-L10a on C56BL/6J background"
+    },
+    {
+     "source": "GSM2565658",
+     "field": "Sample_characteristics_ch1",
+     "quote": "strain: Drd1::EGFP-L10a on C56BL/6J background"
+    },
+    {
+     "source": "GSM2565663",
+     "field": "Sample_characteristics_ch1",
+     "quote": "strain: Drd1::EGFP-L10a on C56BL/6J background"
+    },
+    {
+     "source": "GSM2565664",
+     "field": "Sample_characteristics_ch1",
+     "quote": "strain: Drd1::EGFP-L10a on C56BL/6J background"
+    },
+    {
+     "source": "GSM2565665",
+     "field": "Sample_characteristics_ch1",
+     "quote": "strain: Drd1::EGFP-L10a on C56BL/6J background"
+    },
+    {
+     "source": "GSM2565666",
+     "field": "Sample_characteristics_ch1",
+     "quote": "strain: Drd1::EGFP-L10a on C56BL/6J background"
+    }
+   ],
+   "reason": "My first answer cut the quote short. The strain line of each record goes on with 'on C56BL/6J background', which names the inbred background, and I had left that out."
+  },
+  {
+   "point": "P6",
+   "decision": "change",
+   "status": "quoted",
+   "text": "Drd2::EGFP-L10a on C56BL/6J background",
+   "term": null,
+   "passages": [
+    {
+     "source": "GSM2565659",
+     "field": "Sample_characteristics_ch1",
+     "quote": "strain: Drd2::EGFP-L10a on C56BL/6J background"
+    },
+    {
+     "source": "GSM2565660",
+     "field": "Sample_characteristics_ch1",
+     "quote": "strain: Drd2::EGFP-L10a on C56BL/6J background"
+    },
+    {
+     "source": "GSM2565661",
+     "field": "Sample_characteristics_ch1",
+     "quote": "strain: Drd2::EGFP-L10a on C56BL/6J background"
+    },
+    {
+     "source": "GSM2565662",
+     "field": "Sample_characteristics_ch1",
+     "quote": "strain: Drd2::EGFP-L10a on C56BL/6J background"
+    },
+    {
+     "source": "GSM2565667",
+     "field": "Sample_characteristics_ch1",
+     "quote": "strain: Drd2::EGFP-L10a on C56BL/6J background"
+    },
+    {
+     "source": "GSM2565668",
+     "field": "Sample_characteristics_ch1",
+     "quote": "strain: Drd2::EGFP-L10a on C56BL/6J background"
+    },
+    {
+     "source": "GSM2565669",
+     "field": "Sample_characteristics_ch1",
+     "quote": "strain: Drd2::EGFP-L10a on C56BL/6J background"
+    },
+    {
+     "source": "GSM2565670",
+     "field": "Sample_characteristics_ch1",
+     "quote": "strain: Drd2::EGFP-L10a on C56BL/6J background"
+    }
+   ],
+   "reason": "My first answer cut the quote short. The strain line of each record goes on with 'on C56BL/6J background', which names the inbred background, and I had left that out."
+  },
+  {
+   "point": "P7",
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "Strain is an extra label, given only where the study varied it on purpose. The three NIH-3T3 libraries come from one cell line and differ only by treatment, and their records have no strain field. Leaving it out says the same as Reader X's not_applicable."
+  }
+ ]
+}

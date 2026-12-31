@@ -1,0 +1,699 @@
+[
+ {
+  "point": "P1",
+  "label": "tissue",
+  "deciding": false,
+  "libraries": [
+   "GSM2565655",
+   "GSM2565656",
+   "GSM2565657",
+   "GSM2565658",
+   "GSM2565659",
+   "GSM2565660",
+   "GSM2565661",
+   "GSM2565662",
+   "GSM2565663",
+   "GSM2565664",
+   "GSM2565665",
+   "GSM2565666",
+   "GSM2565667",
+   "GSM2565668",
+   "GSM2565669",
+   "GSM2565670"
+  ],
+  "wording_only": true,
+  "said": {
+   "claude": {
+    "label": "tissue",
+    "libraries": null,
+    "status": "quoted",
+    "text": "striatum",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM2565655",
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum"
+     },
+     {
+      "source": "GSM2565656",
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum"
+     },
+     {
+      "source": "GSM2565657",
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum"
+     },
+     {
+      "source": "GSM2565658",
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum"
+     },
+     {
+      "source": "GSM2565659",
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum"
+     },
+     {
+      "source": "GSM2565660",
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum"
+     },
+     {
+      "source": "GSM2565661",
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum"
+     },
+     {
+      "source": "GSM2565662",
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum"
+     },
+     {
+      "source": "GSM2565663",
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum"
+     },
+     {
+      "source": "GSM2565664",
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum"
+     },
+     {
+      "source": "GSM2565665",
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum"
+     },
+     {
+      "source": "GSM2565666",
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum"
+     },
+     {
+      "source": "GSM2565667",
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum"
+     },
+     {
+      "source": "GSM2565668",
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum"
+     },
+     {
+      "source": "GSM2565669",
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum"
+     },
+     {
+      "source": "GSM2565670",
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum"
+     }
+    ],
+    "note": null
+   },
+   "gpt": {
+    "label": "tissue",
+    "libraries": null,
+    "status": "quoted",
+    "text": "Brain, striatum",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM2565655",
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum"
+     },
+     {
+      "source": "pmid:30485811",
+      "field": "[RESULTS > Isolated 3′ UTRs Accumulate in Specific Aged Neuronal Cell Types of the Mouse Striatum]",
+      "quote": "To identify cell-type-specific and age-associated changes in translating mRNAs that might contribute to age-associated degeneration of striatal neurons, we profiled ribosome-associated mRNAs from the two major neuronal cell subtypes of this region:"
+     }
+    ],
+    "note": null
+   },
+   "gemini": {
+    "label": "tissue",
+    "libraries": null,
+    "note": null,
+    "passages": [
+     {
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum",
+      "source": "GSM2565655"
+     },
+     {
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum",
+      "source": "GSM2565656"
+     },
+     {
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum",
+      "source": "GSM2565657"
+     },
+     {
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum",
+      "source": "GSM2565658"
+     },
+     {
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum",
+      "source": "GSM2565659"
+     },
+     {
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum",
+      "source": "GSM2565660"
+     },
+     {
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum",
+      "source": "GSM2565661"
+     },
+     {
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum",
+      "source": "GSM2565662"
+     },
+     {
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum",
+      "source": "GSM2565663"
+     },
+     {
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum",
+      "source": "GSM2565664"
+     },
+     {
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum",
+      "source": "GSM2565665"
+     },
+     {
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum",
+      "source": "GSM2565666"
+     },
+     {
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum",
+      "source": "GSM2565667"
+     },
+     {
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum",
+      "source": "GSM2565668"
+     },
+     {
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum",
+      "source": "GSM2565669"
+     },
+     {
+      "field": "Sample_source_name_ch1",
+      "quote": "Brain, striatum",
+      "source": "GSM2565670"
+     }
+    ],
+    "status": "quoted",
+    "term": null,
+    "text": "Brain, striatum"
+   }
+  }
+ },
+ {
+  "point": "P2",
+  "label": "cell_type",
+  "deciding": false,
+  "libraries": [
+   "GSM3475596",
+   "GSM3475597",
+   "GSM3475598"
+  ],
+  "wording_only": true,
+  "said": {
+   "claude": {
+    "label": "cell_type",
+    "libraries": null,
+    "status": "unknown",
+    "text": null,
+    "term": null,
+    "passages": [],
+    "note": "The sources name only the cell line and not its cell type."
+   },
+   "gpt": {
+    "label": "cell_type",
+    "libraries": null,
+    "status": "unknown",
+    "text": null,
+    "term": null,
+    "passages": [],
+    "note": "The supplied sources identify NIH-3T3 by cell line without specifying a cell type."
+   },
+   "gemini": {
+    "label": "cell_type",
+    "libraries": null,
+    "note": null,
+    "passages": [],
+    "status": "not_applicable",
+    "term": null,
+    "text": null
+   }
+  }
+ },
+ {
+  "point": "P3",
+  "label": "treatment",
+  "deciding": false,
+  "libraries": [
+   "GSM2565655",
+   "GSM2565656",
+   "GSM2565657",
+   "GSM2565658",
+   "GSM2565659",
+   "GSM2565660",
+   "GSM2565661",
+   "GSM2565662",
+   "GSM2565663",
+   "GSM2565664",
+   "GSM2565665",
+   "GSM2565666",
+   "GSM2565667",
+   "GSM2565668",
+   "GSM2565669",
+   "GSM2565670"
+  ],
+  "wording_only": true,
+  "said": {
+   "claude": {
+    "label": "treatment",
+    "libraries": null,
+    "status": "not_applicable",
+    "text": null,
+    "term": null,
+    "passages": [],
+    "note": "The sources describe no treatment of these mice."
+   },
+   "gpt": {
+    "label": "treatment",
+    "libraries": null,
+    "status": "unknown",
+    "text": null,
+    "term": null,
+    "passages": [],
+    "note": "No experimental treatment of the mice is specified. TRAP is the RNA isolation method."
+   },
+   "gemini": {
+    "label": "treatment",
+    "libraries": null,
+    "note": "No treatment was applied; the TRAP-seq experiment compares unmanipulated young and aged transgenic mice.",
+    "passages": [],
+    "status": "not_applicable",
+    "term": null,
+    "text": null
+   }
+  }
+ },
+ {
+  "point": "P4",
+  "label": "age",
+  "deciding": false,
+  "libraries": [
+   "GSM3475596",
+   "GSM3475597",
+   "GSM3475598"
+  ],
+  "wording_only": true,
+  "said": {
+   "claude": null,
+   "gpt": null,
+   "gemini": {
+    "label": "age",
+    "libraries": null,
+    "note": null,
+    "passages": [],
+    "status": "not_applicable",
+    "term": null,
+    "text": null
+   }
+  }
+ },
+ {
+  "point": "P5",
+  "label": "strain",
+  "deciding": false,
+  "libraries": [
+   "GSM2565655",
+   "GSM2565656",
+   "GSM2565657",
+   "GSM2565658",
+   "GSM2565663",
+   "GSM2565664",
+   "GSM2565665",
+   "GSM2565666"
+  ],
+  "wording_only": true,
+  "said": {
+   "claude": {
+    "label": "strain",
+    "libraries": [
+     "GSM2565655",
+     "GSM2565656",
+     "GSM2565657",
+     "GSM2565658",
+     "GSM2565663",
+     "GSM2565664",
+     "GSM2565665",
+     "GSM2565666"
+    ],
+    "status": "quoted",
+    "text": "Drd1::EGFP-L10a",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM2565655",
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd1::EGFP-L10a"
+     },
+     {
+      "source": "GSM2565656",
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd1::EGFP-L10a"
+     },
+     {
+      "source": "GSM2565657",
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd1::EGFP-L10a"
+     },
+     {
+      "source": "GSM2565658",
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd1::EGFP-L10a"
+     },
+     {
+      "source": "GSM2565663",
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd1::EGFP-L10a"
+     },
+     {
+      "source": "GSM2565664",
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd1::EGFP-L10a"
+     },
+     {
+      "source": "GSM2565665",
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd1::EGFP-L10a"
+     },
+     {
+      "source": "GSM2565666",
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd1::EGFP-L10a"
+     }
+    ],
+    "note": "The transgenic line sets the cell type that TRAP picks out."
+   },
+   "gpt": {
+    "label": "strain",
+    "libraries": [
+     "GSM2565655",
+     "GSM2565656",
+     "GSM2565657",
+     "GSM2565658",
+     "GSM2565663",
+     "GSM2565664",
+     "GSM2565665",
+     "GSM2565666"
+    ],
+    "status": "quoted",
+    "text": "Drd1::EGFP-L10a on C56BL/6J background",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM2565655",
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd1::EGFP-L10a on C56BL/6J background"
+     },
+     {
+      "source": "GSM2565663",
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd1::EGFP-L10a on C56BL/6J background"
+     }
+    ],
+    "note": null
+   },
+   "gemini": {
+    "label": "strain",
+    "libraries": [
+     "GSM2565655",
+     "GSM2565656",
+     "GSM2565657",
+     "GSM2565658",
+     "GSM2565663",
+     "GSM2565664",
+     "GSM2565665",
+     "GSM2565666"
+    ],
+    "note": null,
+    "passages": [
+     {
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd1::EGFP-L10a on C56BL/6J background",
+      "source": "GSM2565655"
+     },
+     {
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd1::EGFP-L10a on C56BL/6J background",
+      "source": "GSM2565656"
+     },
+     {
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd1::EGFP-L10a on C56BL/6J background",
+      "source": "GSM2565657"
+     },
+     {
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd1::EGFP-L10a on C56BL/6J background",
+      "source": "GSM2565658"
+     },
+     {
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd1::EGFP-L10a on C56BL/6J background",
+      "source": "GSM2565663"
+     },
+     {
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd1::EGFP-L10a on C56BL/6J background",
+      "source": "GSM2565664"
+     },
+     {
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd1::EGFP-L10a on C56BL/6J background",
+      "source": "GSM2565665"
+     },
+     {
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd1::EGFP-L10a on C56BL/6J background",
+      "source": "GSM2565666"
+     }
+    ],
+    "status": "quoted",
+    "term": null,
+    "text": "Drd1::EGFP-L10a on C56BL/6J background"
+   }
+  }
+ },
+ {
+  "point": "P6",
+  "label": "strain",
+  "deciding": false,
+  "libraries": [
+   "GSM2565659",
+   "GSM2565660",
+   "GSM2565661",
+   "GSM2565662",
+   "GSM2565667",
+   "GSM2565668",
+   "GSM2565669",
+   "GSM2565670"
+  ],
+  "wording_only": true,
+  "said": {
+   "claude": {
+    "label": "strain",
+    "libraries": [
+     "GSM2565659",
+     "GSM2565660",
+     "GSM2565661",
+     "GSM2565662",
+     "GSM2565667",
+     "GSM2565668",
+     "GSM2565669",
+     "GSM2565670"
+    ],
+    "status": "quoted",
+    "text": "Drd2::EGFP-L10a",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM2565659",
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd2::EGFP-L10a"
+     },
+     {
+      "source": "GSM2565660",
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd2::EGFP-L10a"
+     },
+     {
+      "source": "GSM2565661",
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd2::EGFP-L10a"
+     },
+     {
+      "source": "GSM2565662",
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd2::EGFP-L10a"
+     },
+     {
+      "source": "GSM2565667",
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd2::EGFP-L10a"
+     },
+     {
+      "source": "GSM2565668",
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd2::EGFP-L10a"
+     },
+     {
+      "source": "GSM2565669",
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd2::EGFP-L10a"
+     },
+     {
+      "source": "GSM2565670",
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd2::EGFP-L10a"
+     }
+    ],
+    "note": "The transgenic line sets the cell type that TRAP picks out."
+   },
+   "gpt": {
+    "label": "strain",
+    "libraries": [
+     "GSM2565659",
+     "GSM2565660",
+     "GSM2565661",
+     "GSM2565662",
+     "GSM2565667",
+     "GSM2565668",
+     "GSM2565669",
+     "GSM2565670"
+    ],
+    "status": "quoted",
+    "text": "Drd2::EGFP-L10a on C56BL/6J background",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM2565659",
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd2::EGFP-L10a on C56BL/6J background"
+     },
+     {
+      "source": "GSM2565667",
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd2::EGFP-L10a on C56BL/6J background"
+     }
+    ],
+    "note": null
+   },
+   "gemini": {
+    "label": "strain",
+    "libraries": [
+     "GSM2565659",
+     "GSM2565660",
+     "GSM2565661",
+     "GSM2565662",
+     "GSM2565667",
+     "GSM2565668",
+     "GSM2565669",
+     "GSM2565670"
+    ],
+    "note": null,
+    "passages": [
+     {
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd2::EGFP-L10a on C56BL/6J background",
+      "source": "GSM2565659"
+     },
+     {
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd2::EGFP-L10a on C56BL/6J background",
+      "source": "GSM2565660"
+     },
+     {
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd2::EGFP-L10a on C56BL/6J background",
+      "source": "GSM2565661"
+     },
+     {
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd2::EGFP-L10a on C56BL/6J background",
+      "source": "GSM2565662"
+     },
+     {
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd2::EGFP-L10a on C56BL/6J background",
+      "source": "GSM2565667"
+     },
+     {
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd2::EGFP-L10a on C56BL/6J background",
+      "source": "GSM2565668"
+     },
+     {
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd2::EGFP-L10a on C56BL/6J background",
+      "source": "GSM2565669"
+     },
+     {
+      "field": "Sample_characteristics_ch1",
+      "quote": "strain: Drd2::EGFP-L10a on C56BL/6J background",
+      "source": "GSM2565670"
+     }
+    ],
+    "status": "quoted",
+    "term": null,
+    "text": "Drd2::EGFP-L10a on C56BL/6J background"
+   }
+  }
+ },
+ {
+  "point": "P7",
+  "label": "strain",
+  "deciding": false,
+  "libraries": [
+   "GSM3475596",
+   "GSM3475597",
+   "GSM3475598"
+  ],
+  "wording_only": true,
+  "said": {
+   "claude": null,
+   "gpt": null,
+   "gemini": {
+    "label": "strain",
+    "libraries": null,
+    "note": null,
+    "passages": [],
+    "status": "not_applicable",
+    "term": null,
+    "text": null
+   }
+  }
+ }
+]

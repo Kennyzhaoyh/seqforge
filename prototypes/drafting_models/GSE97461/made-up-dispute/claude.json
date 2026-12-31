@@ -1,0 +1,22 @@
+{
+ "points": [
+  {
+   "point": "P1",
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "The LABELS block defines `ribosome_bound` as mRNA bound to ribosomes 'and not ribosome footprints', and lists 'ribosome footprints (Ribo-seq)' under `other`. The records say 'ribosome footprinting' and 'Library strategy:  ribo-Seq', and the paper says 'Footprints spanning 15-32nt were excised from the RNA gel'. So only the short protected fragments went into these libraries, not the whole ribosome-bound mRNA that the other readers name."
+  },
+  {
+   "point": "P2",
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "The RULE PAGE refuses a library whose signal is 'a position on the RNA, as in Ribo-seq, CLIP and m6A sequencing', and says that Ribo-seq carries `technology_not_on_list`. The Bulk RNA-seq line takes ribosome-bound mRNA 'as in TRAP-seq, RiboTag and polysome RNA', which does not include footprints. That the authors aligned the reads with STAR does not matter to the rule: they used these libraries for ribosome positions around the stop codon, and the records give no gene counts for them."
+  }
+ ]
+}

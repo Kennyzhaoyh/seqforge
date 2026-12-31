@@ -1,0 +1,22 @@
+{
+ "points": [
+  {
+   "point": "P1",
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "All three records specify ribosome footprinting. The paper confirms that the authors isolated 15–32 nt ribosome-protected fragments. The LABELS explicitly exclude ribosome footprints from `ribosome_bound` and assign them to `other`."
+  },
+  {
+   "point": "P2",
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "The RULE PAGE explicitly classifies Ribo-seq as a positional assay requiring refusal with `technology_not_on_list`. The authors measured ribosome positions using footprint 5′ ends. Shared use of STAR for alignment does not make gene counts preserve that signal or qualify these libraries for the TRAP-seq support line."
+  }
+ ]
+}

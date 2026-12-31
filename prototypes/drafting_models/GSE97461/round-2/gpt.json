@@ -1,0 +1,110 @@
+{
+ "points": [
+  {
+   "point": "P1",
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "All 16 GEO records say “Brain, striatum”. Both wordings identify the same tissue. The original preserves the complete source wording."
+  },
+  {
+   "point": "P2",
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "GEO and the paper identify NIH-3T3 as a cell line without specifying its cell type. Cell type remains a meaningful attribute of cultured cells, so unknown is appropriate."
+  },
+  {
+   "point": "P3",
+   "decision": "change",
+   "status": "not_applicable",
+   "text": null,
+   "term": null,
+   "passages": [
+    {
+     "source": "GSE97461",
+     "field": "Series_overall_design",
+     "quote": "sequencing of TRAP isolated cell-type specific mRNA from D1 and D2 spiny projection neurons in aged and young mice. 4 Biological replicates per condition. Additional experiments from ribosome profiling of NIH-3T3 cells treated with paraquat, siRNAs to ABCE1 and a control siRNA"
+    },
+    {
+     "source": "pmid:30485811",
+     "field": "STAR★METHODS > EXPERIMENTAL MODEL AND SUBJECT DETAILS > Mouse models",
+     "quote": "Mice were decapitated and brain tissue was immediately dissected and used for TRAP RNA purification as described in Heiman et al., 2008 (Heiman et al., 2008)."
+    }
+   ],
+   "reason": "I overlooked the rule that a special step the records never mention counts as not done. The design assigns treatments exclusively to the NIH-3T3 experiments. The mouse procedures describe tissue collection and RNA purification, with no experimental treatment."
+  },
+  {
+   "point": "P4",
+   "decision": "change",
+   "status": "not_applicable",
+   "text": null,
+   "term": null,
+   "passages": [
+    {
+     "source": "GSE97461",
+     "field": "Series_overall_design",
+     "quote": "sequencing of TRAP isolated cell-type specific mRNA from D1 and D2 spiny projection neurons in aged and young mice. 4 Biological replicates per condition. Additional experiments from ribosome profiling of NIH-3T3 cells treated with paraquat, siRNAs to ABCE1 and a control siRNA"
+    },
+    {
+     "source": "pmid:30485811",
+     "field": "STAR★METHODS > EXPERIMENTAL MODEL AND SUBJECT DETAILS > Cell Lines",
+     "quote": "NIH 3T3 cells were grown at 37°C at 5% CO2 in DMEM supplemented with 10% FBS and 1% penicillin/streptomycin."
+    }
+   ],
+   "reason": "I omitted age because the cell-line experiment had no age comparison. The label instructions include variables deliberately varied in the study. The design establishes age as a mouse-specific variable, so it is explicitly inapplicable to these cultured-cell libraries."
+  },
+  {
+   "point": "P5",
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "All eight GEO strain fields include the C56BL/6J background, which the paper independently confirms. The shortened answer omits documented genetic background information."
+  },
+  {
+   "point": "P6",
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "All eight GEO strain fields give Drd2::EGFP-L10a on C56BL/6J background. The paper confirms both components, so shortening the value would discard documented strain information."
+  },
+  {
+   "point": "P7",
+   "decision": "change",
+   "status": "not_applicable",
+   "text": null,
+   "term": null,
+   "passages": [
+    {
+     "source": "pmid:30485811",
+     "field": "STAR★METHODS > EXPERIMENTAL MODEL AND SUBJECT DETAILS > Mouse models",
+     "quote": "Female BAC transgenic mouse lines Drd1::EGFP-L10a and Drd2::EGFP-L10a on a C56BL/6J background at 6 weeks of age (PN42) and 2-years of age were used for experiments."
+    },
+    {
+     "source": "GSM3475596",
+     "field": "Sample_characteristics_ch1",
+     "quote": "cell line: NIH-3T3"
+    },
+    {
+     "source": "GSM3475597",
+     "field": "Sample_characteristics_ch1",
+     "quote": "cell line: NIH-3T3"
+    },
+    {
+     "source": "GSM3475598",
+     "field": "Sample_characteristics_ch1",
+     "quote": "cell line: NIH-3T3"
+    }
+   ],
+   "reason": "I omitted the study's strain label for these libraries. The mouse-model passage identifies the two deliberately selected transgenic lines, while all three other libraries use the same cultured NIH-3T3 line. The mouse strain comparison is inapplicable to them."
+  }
+ ]
+}

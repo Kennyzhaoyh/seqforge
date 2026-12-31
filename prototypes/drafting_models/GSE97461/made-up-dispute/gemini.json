@@ -1,0 +1,22 @@
+{
+ "points": [
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P1",
+   "reason": "GSM3475596–GSM3475598 are Ribo-seq libraries of 15–32 nt ribosome-protected fragments ('ribosome footprinting' and 'Library strategy:  ribo-Seq' in GEO; 'Footprints spanning 15-32nt were excised from the RNA gel' in STAR Methods > Ribosome Profiling). The LABELS block explicitly excludes ribosome footprints from `ribosome_bound` ('mRNA bound to ribosomes, as in TRAP-seq, RiboTag and polysome RNA, and not ribosome footprints') and places 'ribosome footprints (Ribo-seq)' under `other`.",
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P2",
+   "reason": "The RULE PAGE ('What the library holds') explicitly states to refuse a library whose signal is not a count per gene, naming 'a position on the RNA, as in Ribo-seq, CLIP and m6A sequencing', and under 'Reasons for a refusal' reiterates that Ribo-seq is refused with `technology_not_on_list`. In the SUPPORT LIST, `ribosome_bound` under Bulk RNA-seq applies to ribosome-associated mRNA (TRAP-seq, RiboTag, polysome RNA-seq), not Ribo-seq footprints (which here are 15–32 nt fragments with SMARTer smRNA poly(A) tails used to map ribosome positions rather than quantify gene counts).",
+   "status": null,
+   "term": null,
+   "text": null
+  }
+ ]
+}
