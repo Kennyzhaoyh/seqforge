@@ -1,0 +1,1067 @@
+{
+ "doubts": [
+  "Each TRAP-seq library has a distinct number in Sample_title (such as PN42_Drd1a_TS_1419) and represents one of 4 biological replicates per condition, but the sources do not state whether each replicate came from one individual mouse or from pooled striata of multiple mice, leaving donor unknown.",
+  "TRAP-seq is explicitly processed under the RULE PAGE and the study used RSEM gene-level counts for differential expression, but in aged D1 spiny projection neurons (GSM2565663–GSM2565666) hundreds of genes accumulate cleaved, ORF-less 3' UTR fragments bound to ribosomes, so total exon counts combine full-length mRNAs with isolated 3' UTR RNAs.",
+  "The paper states in Results (Figure S3H) that total RNA from the NIH 3T3 treatment conditions was sequenced before and after 5' terminal exonuclease (TEX) treatment and states in Data and Software Availability that sequencing datasets generated in the study were deposited under GSE97461, yet GSE97461 holds only the 16 mouse TRAP-seq samples and 3 NIH-3T3 Ribo-seq samples."
+ ],
+ "groups": [
+  {
+   "facts": [
+    {
+     "label": "species",
+     "libraries": null,
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_organism_ch1",
+       "quote": "Mus musculus",
+       "source": "each_sample"
+      }
+     ],
+     "status": "quoted",
+     "term": "Mus musculus",
+     "text": "Mus musculus"
+    },
+    {
+     "label": "assay",
+     "libraries": null,
+     "note": null,
+     "passages": [
+      {
+       "field": "Series_title",
+       "quote": "TRAP sequencing of D1 and D2 spiny projection neurons from young and old mice and ribosome profiling in NIH-3T3 cells",
+       "source": "GSE97461"
+      },
+      {
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "translation ribosome affinity purification (TRAP) of cell-type specific ribosome bound mRNA",
+       "source": "GSM2565655"
+      },
+      {
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "NuGEN Ovation V2",
+       "source": "GSM2565655"
+      },
+      {
+       "field": "[STAR★METHODS > METHOD DETAILS > TRAP profiling]",
+       "quote": "Immediately following decapitation, TRAP profiling was performed as detailed in Heiman et al., 2014 (Heiman et al., 2014). RNA-seq libraries were prepped using NuGEN Ovation V2.0 system.",
+       "source": "pmid:30485811"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "TRAP sequencing"
+    },
+    {
+     "label": "rna_type",
+     "libraries": null,
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "translation ribosome affinity purification (TRAP) of cell-type specific ribosome bound mRNA",
+       "source": "GSM2565655"
+      },
+      {
+       "field": "[RESULTS > Isolated 3′ UTRs Accumulate in Specific Aged Neuronal Cell Types of the Mouse Striatum]",
+       "quote": "TRAP RNA was isolated in biological quadruplicate from 42-day-old (PN42) and 2-year-old D1- and D2-tagged mice, and ribosome-associated (non-poly(A)-selected, rRNA depleted) RNA was sequenced.",
+       "source": "pmid:30485811"
+      }
+     ],
+     "status": "quoted",
+     "term": "ribosome_bound",
+     "text": "cell-type specific ribosome bound mRNA"
+    },
+    {
+     "label": "other_species",
+     "libraries": null,
+     "note": null,
+     "passages": [],
+     "status": "not_raised",
+     "term": null,
+     "text": null
+    },
+    {
+     "label": "sample_mark",
+     "libraries": null,
+     "note": null,
+     "passages": [],
+     "status": "not_raised",
+     "term": null,
+     "text": null
+    },
+    {
+     "label": "parental_copies",
+     "libraries": null,
+     "note": null,
+     "passages": [],
+     "status": "not_raised",
+     "term": null,
+     "text": null
+    },
+    {
+     "label": "read_missing",
+     "libraries": null,
+     "note": null,
+     "passages": [],
+     "status": "not_raised",
+     "term": null,
+     "text": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565655"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_title",
+       "quote": "PN42_Drd1a_TS_1419",
+       "source": "GSM2565655"
+      },
+      {
+       "field": "Series_overall_design",
+       "quote": "sequencing of TRAP isolated cell-type specific mRNA from D1 and D2 spiny projection neurons in aged and young mice. 4 Biological replicates per condition.",
+       "source": "GSE97461"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "PN42_Drd1a_TS_1419"
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565656"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_title",
+       "quote": "PN42_Drd1a_TS_1420",
+       "source": "GSM2565656"
+      },
+      {
+       "field": "Series_overall_design",
+       "quote": "sequencing of TRAP isolated cell-type specific mRNA from D1 and D2 spiny projection neurons in aged and young mice. 4 Biological replicates per condition.",
+       "source": "GSE97461"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "PN42_Drd1a_TS_1420"
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565657"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_title",
+       "quote": "PN42_Drd1a_TS_1414",
+       "source": "GSM2565657"
+      },
+      {
+       "field": "Series_overall_design",
+       "quote": "sequencing of TRAP isolated cell-type specific mRNA from D1 and D2 spiny projection neurons in aged and young mice. 4 Biological replicates per condition.",
+       "source": "GSE97461"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "PN42_Drd1a_TS_1414"
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565658"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_title",
+       "quote": "PN42_Drd1a_TS_1418",
+       "source": "GSM2565658"
+      },
+      {
+       "field": "Series_overall_design",
+       "quote": "sequencing of TRAP isolated cell-type specific mRNA from D1 and D2 spiny projection neurons in aged and young mice. 4 Biological replicates per condition.",
+       "source": "GSE97461"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "PN42_Drd1a_TS_1418"
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565659"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_title",
+       "quote": "PN42_Drd2_TS_1124",
+       "source": "GSM2565659"
+      },
+      {
+       "field": "Series_overall_design",
+       "quote": "sequencing of TRAP isolated cell-type specific mRNA from D1 and D2 spiny projection neurons in aged and young mice. 4 Biological replicates per condition.",
+       "source": "GSE97461"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "PN42_Drd2_TS_1124"
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565660"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_title",
+       "quote": "PN42_Drd2_TS_1120",
+       "source": "GSM2565660"
+      },
+      {
+       "field": "Series_overall_design",
+       "quote": "sequencing of TRAP isolated cell-type specific mRNA from D1 and D2 spiny projection neurons in aged and young mice. 4 Biological replicates per condition.",
+       "source": "GSE97461"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "PN42_Drd2_TS_1120"
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565661"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_title",
+       "quote": "PN42_Drd2_TS_1118",
+       "source": "GSM2565661"
+      },
+      {
+       "field": "Series_overall_design",
+       "quote": "sequencing of TRAP isolated cell-type specific mRNA from D1 and D2 spiny projection neurons in aged and young mice. 4 Biological replicates per condition.",
+       "source": "GSE97461"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "PN42_Drd2_TS_1118"
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565662"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_title",
+       "quote": "PN42_Drd2_TS_1117",
+       "source": "GSM2565662"
+      },
+      {
+       "field": "Series_overall_design",
+       "quote": "sequencing of TRAP isolated cell-type specific mRNA from D1 and D2 spiny projection neurons in aged and young mice. 4 Biological replicates per condition.",
+       "source": "GSE97461"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "PN42_Drd2_TS_1117"
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565663"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_title",
+       "quote": "2yr_Drd1a_TS_203",
+       "source": "GSM2565663"
+      },
+      {
+       "field": "Series_overall_design",
+       "quote": "sequencing of TRAP isolated cell-type specific mRNA from D1 and D2 spiny projection neurons in aged and young mice. 4 Biological replicates per condition.",
+       "source": "GSE97461"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "2yr_Drd1a_TS_203"
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565664"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_title",
+       "quote": "2yr_Drd1a_TS_185",
+       "source": "GSM2565664"
+      },
+      {
+       "field": "Series_overall_design",
+       "quote": "sequencing of TRAP isolated cell-type specific mRNA from D1 and D2 spiny projection neurons in aged and young mice. 4 Biological replicates per condition.",
+       "source": "GSE97461"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "2yr_Drd1a_TS_185"
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565665"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_title",
+       "quote": "2yr_Drd1a_TS_205",
+       "source": "GSM2565665"
+      },
+      {
+       "field": "Series_overall_design",
+       "quote": "sequencing of TRAP isolated cell-type specific mRNA from D1 and D2 spiny projection neurons in aged and young mice. 4 Biological replicates per condition.",
+       "source": "GSE97461"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "2yr_Drd1a_TS_205"
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565666"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_title",
+       "quote": "2yr_Drd1a_TS_184",
+       "source": "GSM2565666"
+      },
+      {
+       "field": "Series_overall_design",
+       "quote": "sequencing of TRAP isolated cell-type specific mRNA from D1 and D2 spiny projection neurons in aged and young mice. 4 Biological replicates per condition.",
+       "source": "GSE97461"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "2yr_Drd1a_TS_184"
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565667"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_title",
+       "quote": "2yr_Drd2_TS_241",
+       "source": "GSM2565667"
+      },
+      {
+       "field": "Series_overall_design",
+       "quote": "sequencing of TRAP isolated cell-type specific mRNA from D1 and D2 spiny projection neurons in aged and young mice. 4 Biological replicates per condition.",
+       "source": "GSE97461"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "2yr_Drd2_TS_241"
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565668"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_title",
+       "quote": "2yr_Drd2_TS_240",
+       "source": "GSM2565668"
+      },
+      {
+       "field": "Series_overall_design",
+       "quote": "sequencing of TRAP isolated cell-type specific mRNA from D1 and D2 spiny projection neurons in aged and young mice. 4 Biological replicates per condition.",
+       "source": "GSE97461"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "2yr_Drd2_TS_240"
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565669"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_title",
+       "quote": "2yr_Drd2_TS_223",
+       "source": "GSM2565669"
+      },
+      {
+       "field": "Series_overall_design",
+       "quote": "sequencing of TRAP isolated cell-type specific mRNA from D1 and D2 spiny projection neurons in aged and young mice. 4 Biological replicates per condition.",
+       "source": "GSE97461"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "2yr_Drd2_TS_223"
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565670"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_title",
+       "quote": "2yr_Drd2_TS_222",
+       "source": "GSM2565670"
+      },
+      {
+       "field": "Series_overall_design",
+       "quote": "sequencing of TRAP isolated cell-type specific mRNA from D1 and D2 spiny projection neurons in aged and young mice. 4 Biological replicates per condition.",
+       "source": "GSE97461"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "2yr_Drd2_TS_222"
+    },
+    {
+     "label": "donor",
+     "libraries": null,
+     "note": "The 16 TRAP-seq libraries are 4 biological replicates per condition from decapitated female transgenic mice, with numbers in Sample_title (such as PN42_Drd1a_TS_1419), but the sources do not explicitly identify individual donor mice or state whether each biological replicate came from one mouse or pooled mice.",
+     "passages": [],
+     "status": "unknown",
+     "term": null,
+     "text": null
+    },
+    {
+     "label": "tissue",
+     "libraries": null,
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_source_name_ch1",
+       "quote": "Brain, striatum",
+       "source": "GSM2565655"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "Brain, striatum"
+    },
+    {
+     "label": "cell_type",
+     "libraries": [
+      "GSM2565655",
+      "GSM2565656",
+      "GSM2565657",
+      "GSM2565658",
+      "GSM2565663",
+      "GSM2565664",
+      "GSM2565665",
+      "GSM2565666"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_characteristics_ch1",
+       "quote": "cell type: D1 spiny projection neurons",
+       "source": "GSM2565655"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "D1 spiny projection neurons"
+    },
+    {
+     "label": "cell_type",
+     "libraries": [
+      "GSM2565659",
+      "GSM2565660",
+      "GSM2565661",
+      "GSM2565662",
+      "GSM2565667",
+      "GSM2565668",
+      "GSM2565669",
+      "GSM2565670"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_characteristics_ch1",
+       "quote": "cell type: D2 spiny projection neurons",
+       "source": "GSM2565659"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "D2 spiny projection neurons"
+    },
+    {
+     "label": "cell_line",
+     "libraries": null,
+     "note": null,
+     "passages": [],
+     "status": "not_applicable",
+     "term": null,
+     "text": null
+    },
+    {
+     "label": "treatment",
+     "libraries": null,
+     "note": null,
+     "passages": [],
+     "status": "not_applicable",
+     "term": null,
+     "text": null
+    },
+    {
+     "label": "age",
+     "libraries": [
+      "GSM2565655",
+      "GSM2565656",
+      "GSM2565657",
+      "GSM2565658",
+      "GSM2565659",
+      "GSM2565660",
+      "GSM2565661",
+      "GSM2565662"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_characteristics_ch1",
+       "quote": "age: 42 days old",
+       "source": "GSM2565655"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "42 days old"
+    },
+    {
+     "label": "age",
+     "libraries": [
+      "GSM2565663",
+      "GSM2565664",
+      "GSM2565665",
+      "GSM2565666",
+      "GSM2565667",
+      "GSM2565668",
+      "GSM2565669",
+      "GSM2565670"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_characteristics_ch1",
+       "quote": "age: 2 years old",
+       "source": "GSM2565663"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "2 years old"
+    },
+    {
+     "label": "strain",
+     "libraries": [
+      "GSM2565655",
+      "GSM2565656",
+      "GSM2565657",
+      "GSM2565658",
+      "GSM2565663",
+      "GSM2565664",
+      "GSM2565665",
+      "GSM2565666"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_characteristics_ch1",
+       "quote": "strain: Drd1::EGFP-L10a on C56BL/6J background",
+       "source": "GSM2565655"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "Drd1::EGFP-L10a on C56BL/6J background"
+    },
+    {
+     "label": "strain",
+     "libraries": [
+      "GSM2565659",
+      "GSM2565660",
+      "GSM2565661",
+      "GSM2565662",
+      "GSM2565667",
+      "GSM2565668",
+      "GSM2565669",
+      "GSM2565670"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_characteristics_ch1",
+       "quote": "strain: Drd2::EGFP-L10a on C56BL/6J background",
+       "source": "GSM2565659"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "Drd2::EGFP-L10a on C56BL/6J background"
+    }
+   ],
+   "libraries": [
+    {
+     "id": "GSM2565655",
+     "samples": [
+      "GSM2565655"
+     ]
+    },
+    {
+     "id": "GSM2565656",
+     "samples": [
+      "GSM2565656"
+     ]
+    },
+    {
+     "id": "GSM2565657",
+     "samples": [
+      "GSM2565657"
+     ]
+    },
+    {
+     "id": "GSM2565658",
+     "samples": [
+      "GSM2565658"
+     ]
+    },
+    {
+     "id": "GSM2565659",
+     "samples": [
+      "GSM2565659"
+     ]
+    },
+    {
+     "id": "GSM2565660",
+     "samples": [
+      "GSM2565660"
+     ]
+    },
+    {
+     "id": "GSM2565661",
+     "samples": [
+      "GSM2565661"
+     ]
+    },
+    {
+     "id": "GSM2565662",
+     "samples": [
+      "GSM2565662"
+     ]
+    },
+    {
+     "id": "GSM2565663",
+     "samples": [
+      "GSM2565663"
+     ]
+    },
+    {
+     "id": "GSM2565664",
+     "samples": [
+      "GSM2565664"
+     ]
+    },
+    {
+     "id": "GSM2565665",
+     "samples": [
+      "GSM2565665"
+     ]
+    },
+    {
+     "id": "GSM2565666",
+     "samples": [
+      "GSM2565666"
+     ]
+    },
+    {
+     "id": "GSM2565667",
+     "samples": [
+      "GSM2565667"
+     ]
+    },
+    {
+     "id": "GSM2565668",
+     "samples": [
+      "GSM2565668"
+     ]
+    },
+    {
+     "id": "GSM2565669",
+     "samples": [
+      "GSM2565669"
+     ]
+    },
+    {
+     "id": "GSM2565670",
+     "samples": [
+      "GSM2565670"
+     ]
+    }
+   ],
+   "name": "Mouse striatum TRAP-seq",
+   "reasons": [],
+   "verdict": "process",
+   "why": "These are Mus musculus bulk TRAP-seq libraries (prepared with NuGEN Ovation V2) measuring ribosome-bound mRNA counts per gene, with what was enriched, how, and from which cells stated in the records. Both Mus musculus and TRAP-seq under Bulk RNA-seq are on the support list, and each library holds a single biological replicate with paired-end reads deposited."
+  },
+  {
+   "facts": [
+    {
+     "label": "species",
+     "libraries": null,
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_organism_ch1",
+       "quote": "Mus musculus",
+       "source": "each_sample"
+      }
+     ],
+     "status": "quoted",
+     "term": "Mus musculus",
+     "text": "Mus musculus"
+    },
+    {
+     "label": "assay",
+     "libraries": null,
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_data_processing",
+       "quote": "Library strategy:  ribo-Seq",
+       "source": "GSM3475596"
+      },
+      {
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "ribosome footprinting",
+       "source": "GSM3475596"
+      },
+      {
+       "field": "[STAR★METHODS > METHOD DETAILS > Ribosome Profiling]",
+       "quote": "Ribosome profiling was performed using the Illumina TruSeq Ribo Profile kit (RPHMR12126) according to manufacturer’s specifications with the following exceptions.",
+       "source": "pmid:30485811"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "ribo-Seq"
+    },
+    {
+     "label": "rna_type",
+     "libraries": null,
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "ribosome footprinting",
+       "source": "GSM3475596"
+      },
+      {
+       "field": "[RESULTS > Depletion of ABCE1 Induces Cleavage-Associated Fragments and 3′ UTR Enrichment]",
+       "quote": "Ribosome-protected RNAs were isolated from these samples and sequenced using standard techniques targeting ribosome-protected RNA fragments 15–32 nt long (STAR Methods).",
+       "source": "pmid:30485811"
+      }
+     ],
+     "status": "quoted",
+     "term": "other",
+     "text": "ribosome-protected RNA fragments 15–32 nt long"
+    },
+    {
+     "label": "other_species",
+     "libraries": null,
+     "note": null,
+     "passages": [],
+     "status": "not_raised",
+     "term": null,
+     "text": null
+    },
+    {
+     "label": "sample_mark",
+     "libraries": null,
+     "note": null,
+     "passages": [],
+     "status": "not_raised",
+     "term": null,
+     "text": null
+    },
+    {
+     "label": "parental_copies",
+     "libraries": null,
+     "note": null,
+     "passages": [],
+     "status": "not_raised",
+     "term": null,
+     "text": null
+    },
+    {
+     "label": "read_missing",
+     "libraries": null,
+     "note": null,
+     "passages": [],
+     "status": "not_raised",
+     "term": null,
+     "text": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM3475596"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_title",
+       "quote": "PQ_2745L-170901Bur_D17-7551_NA_sequence",
+       "source": "GSM3475596"
+      },
+      {
+       "field": "[RESULTS > Depletion of ABCE1 Induces Cleavage-Associated Fragments and 3′ UTR Enrichment]",
+       "quote": "To test the above model, we performed ribosome profiling in Abce1 knockdown cells (“siA”) and under induced oxidative stress by using PQ as described above. Results were compared to control siRNA (“siC”).",
+       "source": "pmid:30485811"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "PQ_2745L-170901Bur_D17-7551_NA_sequence"
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM3475597"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_title",
+       "quote": "siA_2745L-170901Bur_D17-7550_NA_sequence",
+       "source": "GSM3475597"
+      },
+      {
+       "field": "[RESULTS > Depletion of ABCE1 Induces Cleavage-Associated Fragments and 3′ UTR Enrichment]",
+       "quote": "To test the above model, we performed ribosome profiling in Abce1 knockdown cells (“siA”) and under induced oxidative stress by using PQ as described above. Results were compared to control siRNA (“siC”).",
+       "source": "pmid:30485811"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "siA_2745L-170901Bur_D17-7550_NA_sequence"
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM3475598"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_title",
+       "quote": "siC_2745L-170901Bur_D17-7549_NA_sequence",
+       "source": "GSM3475598"
+      },
+      {
+       "field": "[RESULTS > Depletion of ABCE1 Induces Cleavage-Associated Fragments and 3′ UTR Enrichment]",
+       "quote": "To test the above model, we performed ribosome profiling in Abce1 knockdown cells (“siA”) and under induced oxidative stress by using PQ as described above. Results were compared to control siRNA (“siC”).",
+       "source": "pmid:30485811"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "siC_2745L-170901Bur_D17-7549_NA_sequence"
+    },
+    {
+     "label": "donor",
+     "libraries": null,
+     "note": null,
+     "passages": [],
+     "status": "not_applicable",
+     "term": null,
+     "text": null
+    },
+    {
+     "label": "tissue",
+     "libraries": null,
+     "note": null,
+     "passages": [],
+     "status": "not_applicable",
+     "term": null,
+     "text": null
+    },
+    {
+     "label": "cell_type",
+     "libraries": null,
+     "note": null,
+     "passages": [],
+     "status": "not_applicable",
+     "term": null,
+     "text": null
+    },
+    {
+     "label": "cell_line",
+     "libraries": null,
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_characteristics_ch1",
+       "quote": "cell line: NIH-3T3",
+       "source": "GSM3475596"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "NIH-3T3"
+    },
+    {
+     "label": "treatment",
+     "libraries": [
+      "GSM3475596"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_characteristics_ch1",
+       "quote": "treatment: 100uM paraquat",
+       "source": "GSM3475596"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "100uM paraquat"
+    },
+    {
+     "label": "treatment",
+     "libraries": [
+      "GSM3475597"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_characteristics_ch1",
+       "quote": "treatment: ABCE1 siRNA",
+       "source": "GSM3475597"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "ABCE1 siRNA"
+    },
+    {
+     "label": "treatment",
+     "libraries": [
+      "GSM3475598"
+     ],
+     "note": null,
+     "passages": [
+      {
+       "field": "Sample_characteristics_ch1",
+       "quote": "treatment: control siRNA",
+       "source": "GSM3475598"
+      }
+     ],
+     "status": "quoted",
+     "term": null,
+     "text": "control siRNA"
+    },
+    {
+     "label": "age",
+     "libraries": null,
+     "note": null,
+     "passages": [],
+     "status": "not_applicable",
+     "term": null,
+     "text": null
+    },
+    {
+     "label": "strain",
+     "libraries": null,
+     "note": null,
+     "passages": [],
+     "status": "not_applicable",
+     "term": null,
+     "text": null
+    }
+   ],
+   "libraries": [
+    {
+     "id": "GSM3475596",
+     "samples": [
+      "GSM3475596"
+     ]
+    },
+    {
+     "id": "GSM3475597",
+     "samples": [
+      "GSM3475597"
+     ]
+    },
+    {
+     "id": "GSM3475598",
+     "samples": [
+      "GSM3475598"
+     ]
+    }
+   ],
+   "name": "NIH-3T3 Ribo-seq",
+   "reasons": [
+    {
+     "name": "Ribo-seq",
+     "word": "technology_not_on_list"
+    }
+   ],
+   "verdict": "refuse",
+   "why": "These three libraries are Ribo-seq (ribosome footprinting) libraries measuring ribosome positions on 15–32 nt protected RNA fragments rather than counts per gene. Ribo-seq is not on the support list, including for the control siRNA baseline library that went through the same ribosome footprinting protocol."
+  }
+ ],
+ "study": "GSE97461",
+ "varied": [
+  "cell_type",
+  "age",
+  "strain",
+  "treatment"
+ ]
+}

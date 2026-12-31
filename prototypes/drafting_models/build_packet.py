@@ -24,7 +24,7 @@ DROP = re.compile(
     r"contact|_date|_status|channel_count|data_row_count|geo_accession|platform_id|series_id|taxid|Sample_relation|sample_id|contributor|supplementary_file"
 )
 DECIDING = ("species", "assay", "rna_type", "other_species", "sample_mark", "parental_copies")
-OTHER = ("biosample", "donor", "tissue", "cell_type", "cell_line", "treatment")
+OTHER = ("biosample", "donor", "tissue", "cell_type", "cell_line", "treatment", "target", "control_type")
 
 
 def records(store, gse):
@@ -104,7 +104,11 @@ def first_reads(run, n=3):
         time.sleep(wait)
         try:
             q = f"https://www.ebi.ac.uk/ena/portal/api/filereport?accession={run}&result=read_run&fields=fastq_ftp&format=json"
-            urls = json.load(urllib.request.urlopen(q, timeout=15))[0]["fastq_ftp"].split(";")
+            rows = json.load(urllib.request.urlopen(q, timeout=15))
+            raw_ftp = (rows[0].get("fastq_ftp") or "") if rows else ""
+            if not raw_ftp:
+                return run, [("(no FASTQ served by ENA)", [])]
+            urls = raw_ftp.split(";")
             out = []
             for u in urls:
                 req = urllib.request.Request("https://" + u, headers={"Range": "bytes=0-65535"})
@@ -149,13 +153,21 @@ def main():
     papers = [_paper(p, held.get(p)) for p in pmids]
     reads = {}
     if "--no-reads" not in sys.argv:
-        # Kept beside the packet, so a second run asks ENA only for what is missing.
         cache = folder / "first_reads.json"
         reads = json.loads(cache.read_text()) if cache.exists() else {}
-        todo = [r["run"] for r in run_rows if r["run"] not in reads or not reads[r["run"]][0][1] or "looked at" not in reads[r["run"]][0][0]]
+        target_rows = run_rows
+        if len(run_rows) > 100:
+            seen_kinds = set()
+            target_rows = []
+            for r in run_rows:
+                kind = (r["strategy"], r["reads_per_spot"], r["mean_read_lengths"])
+                if kind not in seen_kinds:
+                    seen_kinds.add(kind)
+                    target_rows.append(r)
+        todo = [r["run"] for r in target_rows if r["run"] not in reads or (not reads[r["run"]][0][1] and "no FASTQ" not in reads[r["run"]][0][0]) or ("looked at" not in reads[r["run"]][0][0] and "no FASTQ" not in reads[r["run"]][0][0])]
         with ThreadPoolExecutor(2) as pool:
             reads |= dict(pool.map(first_reads, todo))
-        reads = {r["run"]: reads[r["run"]] for r in run_rows}
+        reads = {r["run"]: reads[r["run"]] for r in target_rows if r["run"] in reads}
         cache.write_text(json.dumps(reads))
     files = deposited(gse)
     rule, dropped = rule_page([gse, *gsms])
@@ -179,9 +191,10 @@ def main():
     packet = task + "\n\n" + "\n\n".join(f"<<<<< {k} >>>>>\n{v}" for k, v in parts.items())
     (folder / "packet.txt").write_text(packet)
     (folder / "sources.json").write_text(json.dumps({"study": gse, "samples": gsms, "fields": fields, "runs": run_rows, "papers": papers, "files": files, "reads": reads}, indent=1))
-    print("rule page lines dropped:", dropped, "| samples:", len(gsms), "| characters:", len(packet))
+    print(gse, "| rule page lines dropped:", dropped, "| samples:", len(gsms), "| runs:", len(run_rows), "| characters:", len(packet))
     for k, v in parts.items():
         print(f"  {k}: {len(v):,}")
 
 
-main()
+if __name__ == "__main__":
+    main()

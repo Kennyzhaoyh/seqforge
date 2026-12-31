@@ -1,0 +1,2014 @@
+{
+ "study": "GSE202985",
+ "groups": [
+  {
+   "name": "Poly(A)-selected bulk RNA-seq of human iPSC-derived neurons",
+   "libraries": [
+    {
+     "id": "GSM6145498",
+     "samples": [
+      "GSM6145498"
+     ]
+    },
+    {
+     "id": "GSM6145499",
+     "samples": [
+      "GSM6145499"
+     ]
+    },
+    {
+     "id": "GSM6145500",
+     "samples": [
+      "GSM6145500"
+     ]
+    },
+    {
+     "id": "GSM6145501",
+     "samples": [
+      "GSM6145501"
+     ]
+    },
+    {
+     "id": "GSM6145502",
+     "samples": [
+      "GSM6145502"
+     ]
+    },
+    {
+     "id": "GSM6145503",
+     "samples": [
+      "GSM6145503"
+     ]
+    },
+    {
+     "id": "GSM6145504",
+     "samples": [
+      "GSM6145504"
+     ]
+    },
+    {
+     "id": "GSM6145505",
+     "samples": [
+      "GSM6145505"
+     ]
+    },
+    {
+     "id": "GSM6145506",
+     "samples": [
+      "GSM6145506"
+     ]
+    },
+    {
+     "id": "GSM6145507",
+     "samples": [
+      "GSM6145507"
+     ]
+    },
+    {
+     "id": "GSM6145508",
+     "samples": [
+      "GSM6145508"
+     ]
+    },
+    {
+     "id": "GSM6145509",
+     "samples": [
+      "GSM6145509"
+     ]
+    },
+    {
+     "id": "GSM6145510",
+     "samples": [
+      "GSM6145510"
+     ]
+    },
+    {
+     "id": "GSM6145511",
+     "samples": [
+      "GSM6145511"
+     ]
+    },
+    {
+     "id": "GSM6145512",
+     "samples": [
+      "GSM6145512"
+     ]
+    },
+    {
+     "id": "GSM6145513",
+     "samples": [
+      "GSM6145513"
+     ]
+    },
+    {
+     "id": "GSM6145514",
+     "samples": [
+      "GSM6145514"
+     ]
+    },
+    {
+     "id": "GSM6145515",
+     "samples": [
+      "GSM6145515"
+     ]
+    },
+    {
+     "id": "GSM6145516",
+     "samples": [
+      "GSM6145516"
+     ]
+    },
+    {
+     "id": "GSM6145517",
+     "samples": [
+      "GSM6145517"
+     ]
+    },
+    {
+     "id": "GSM6145518",
+     "samples": [
+      "GSM6145518"
+     ]
+    },
+    {
+     "id": "GSM6145519",
+     "samples": [
+      "GSM6145519"
+     ]
+    },
+    {
+     "id": "GSM6145520",
+     "samples": [
+      "GSM6145520"
+     ]
+    },
+    {
+     "id": "GSM6145521",
+     "samples": [
+      "GSM6145521"
+     ]
+    },
+    {
+     "id": "GSM6145522",
+     "samples": [
+      "GSM6145522"
+     ]
+    },
+    {
+     "id": "GSM6145523",
+     "samples": [
+      "GSM6145523"
+     ]
+    },
+    {
+     "id": "GSM6145524",
+     "samples": [
+      "GSM6145524"
+     ]
+    },
+    {
+     "id": "GSM6145525",
+     "samples": [
+      "GSM6145525"
+     ]
+    },
+    {
+     "id": "GSM6145526",
+     "samples": [
+      "GSM6145526"
+     ]
+    },
+    {
+     "id": "GSM6145527",
+     "samples": [
+      "GSM6145527"
+     ]
+    },
+    {
+     "id": "GSM6145528",
+     "samples": [
+      "GSM6145528"
+     ]
+    },
+    {
+     "id": "GSM6145529",
+     "samples": [
+      "GSM6145529"
+     ]
+    },
+    {
+     "id": "GSM6145530",
+     "samples": [
+      "GSM6145530"
+     ]
+    },
+    {
+     "id": "GSM6145531",
+     "samples": [
+      "GSM6145531"
+     ]
+    },
+    {
+     "id": "GSM6145532",
+     "samples": [
+      "GSM6145532"
+     ]
+    },
+    {
+     "id": "GSM6145533",
+     "samples": [
+      "GSM6145533"
+     ]
+    },
+    {
+     "id": "GSM6145534",
+     "samples": [
+      "GSM6145534"
+     ]
+    },
+    {
+     "id": "GSM6145535",
+     "samples": [
+      "GSM6145535"
+     ]
+    },
+    {
+     "id": "GSM6145536",
+     "samples": [
+      "GSM6145536"
+     ]
+    },
+    {
+     "id": "GSM6145537",
+     "samples": [
+      "GSM6145537"
+     ]
+    },
+    {
+     "id": "GSM6145538",
+     "samples": [
+      "GSM6145538"
+     ]
+    },
+    {
+     "id": "GSM6145539",
+     "samples": [
+      "GSM6145539"
+     ]
+    },
+    {
+     "id": "GSM6145540",
+     "samples": [
+      "GSM6145540"
+     ]
+    },
+    {
+     "id": "GSM6145541",
+     "samples": [
+      "GSM6145541"
+     ]
+    },
+    {
+     "id": "GSM6145542",
+     "samples": [
+      "GSM6145542"
+     ]
+    },
+    {
+     "id": "GSM6145543",
+     "samples": [
+      "GSM6145543"
+     ]
+    },
+    {
+     "id": "GSM6145544",
+     "samples": [
+      "GSM6145544"
+     ]
+    },
+    {
+     "id": "GSM6145545",
+     "samples": [
+      "GSM6145545"
+     ]
+    }
+   ],
+   "verdict": "process",
+   "reasons": [],
+   "why": "All 48 libraries contain poly(A)-selected RNA from human iPSC-derived neurons and fit the supported bulk RNA-seq line. The study sequenced biological replicates separately for gene-level expression, and the CRISPR editing established cell lines before differentiation.",
+   "facts": [
+    {
+     "label": "species",
+     "libraries": null,
+     "status": "quoted",
+     "text": "Homo sapiens",
+     "term": "Homo sapiens",
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_organism_ch1",
+       "quote": "Homo sapiens"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "assay",
+     "libraries": null,
+     "status": "quoted",
+     "text": "RNA-Seq",
+     "term": null,
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_library_strategy",
+       "quote": "RNA-Seq"
+      },
+      {
+       "source": "each_sample",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "RNA was harvested using PureLink RNA mini kits (ThermoFisher). 2 ug of total RNA was used for the construction of sequencing libraries."
+      },
+      {
+       "source": "pmid:35843356",
+       "field": "[Materials and Methods > RNA sequencing]",
+       "quote": "RNA-Seq Library preparation and Illumina HiSeq 2×150bp sequencing was performed by Genewiz, Inc."
+      },
+      {
+       "source": "each_sample",
+       "field": "Sample_data_processing",
+       "quote": "For quantifying gene level transcript abundances, we (pseudo)aligned the trimmed reads to a human reference genome (GRCh38) using Kallisto"
+      }
+     ],
+     "note": "The RNA preparation and gene-level quantification describe ordinary bulk RNA-seq. The paper mentions scRNAseq in connection with previous characterization of the differentiation protocol."
+    },
+    {
+     "label": "rna_type",
+     "libraries": null,
+     "status": "quoted",
+     "text": "Library preparation, Illumina, RNA with PolyA selection (executed by Genewiz)",
+     "term": "whole_cell",
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "Library preparation, Illumina, RNA with PolyA selection (executed by Genewiz)"
+      },
+      {
+       "source": "pmid:35843356",
+       "field": "[Materials and Methods > RNA sequencing]",
+       "quote": "Total RNA of DIV21 iNs was purified using PureLink RNA mini kits (ThermoFisher)."
+      }
+     ],
+     "note": "The starting material was total RNA from induced neurons, followed by poly(A) selection."
+    },
+    {
+     "label": "other_species",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The lentiviruses were used for differentiation and experimental transduction. The study reports quantification against the human reference genome and no measurement of viral genes."
+    },
+    {
+     "label": "sample_mark",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The CRISPR knockout was established in iPSCs before differentiation. The paper describes sample tagging and pooling for proteomics only. No RNA library requires separation by guide, genotype or sample tag."
+    },
+    {
+     "label": "parental_copies",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The comparisons concern APP and HuD genotypes across cultures. The sources describe no requirement for separate parental allele counts."
+    },
+    {
+     "label": "read_missing",
+     "libraries": null,
+     "status": "none",
+     "text": null,
+     "term": null,
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_description",
+       "quote": "2x150 bp"
+      },
+      {
+       "source": "pmid:35843356",
+       "field": "[Results > Canonical pathway and upstream regulator analysis results]",
+       "quote": "In addition, the processed and raw (FASTQ) gene expression data is available through the gene expression omnibus (GSE202985)."
+      },
+      {
+       "source": "SRR19201351",
+       "field": "deposited_files",
+       "quote": "SPL1_R1_001.fastq.gz (1633 MB); SPL1_R2_001.fastq.gz (1687 MB)"
+      },
+      {
+       "source": "SRR19201350",
+       "field": "deposited_files",
+       "quote": "SPL2_R1_001.fastq.gz (1697 MB); SPL2_R2_001.fastq.gz (1759 MB)"
+      },
+      {
+       "source": "SRR19201349",
+       "field": "deposited_files",
+       "quote": "SPL3_R1_001.fastq.gz (1838 MB); SPL3_R2_001.fastq.gz (1911 MB)"
+      },
+      {
+       "source": "SRR19201348",
+       "field": "deposited_files",
+       "quote": "SPL4_R1_001.fastq.gz (1619 MB); SPL4_R2_001.fastq.gz (1673 MB)"
+      },
+      {
+       "source": "SRR19201347",
+       "field": "deposited_files",
+       "quote": "SPL5_R1_001.fastq.gz (1681 MB); SPL5_R2_001.fastq.gz (1745 MB)"
+      },
+      {
+       "source": "SRR19201346",
+       "field": "deposited_files",
+       "quote": "SPL6_R1_001.fastq.gz (1641 MB); SPL6_R2_001.fastq.gz (1698 MB)"
+      },
+      {
+       "source": "SRR19201345",
+       "field": "deposited_files",
+       "quote": "SPL7_R1_001.fastq.gz (1492 MB); SPL7_R2_001.fastq.gz (1531 MB)"
+      },
+      {
+       "source": "SRR19201344",
+       "field": "deposited_files",
+       "quote": "SPL8_R1_001.fastq.gz (1799 MB); SPL8_R2_001.fastq.gz (1870 MB)"
+      },
+      {
+       "source": "SRR19201343",
+       "field": "deposited_files",
+       "quote": "SPL9_R1_001.fastq.gz (1784 MB); SPL9_R2_001.fastq.gz (1833 MB)"
+      },
+      {
+       "source": "SRR19201342",
+       "field": "deposited_files",
+       "quote": "SPL10_R1_001.fastq.gz (1734 MB); SPL10_R2_001.fastq.gz (1790 MB)"
+      },
+      {
+       "source": "SRR19201341",
+       "field": "deposited_files",
+       "quote": "SPL11_R1_001.fastq.gz (1825 MB); SPL11_R2_001.fastq.gz (1896 MB)"
+      },
+      {
+       "source": "SRR19201340",
+       "field": "deposited_files",
+       "quote": "SPL12_R1_001.fastq.gz (1772 MB); SPL12_R2_001.fastq.gz (1828 MB)"
+      },
+      {
+       "source": "SRR19201339",
+       "field": "deposited_files",
+       "quote": "SPL13_R1_001.fastq.gz (1589 MB); SPL13_R2_001.fastq.gz (1647 MB)"
+      },
+      {
+       "source": "SRR19201338",
+       "field": "deposited_files",
+       "quote": "SPL14_R1_001.fastq.gz (1518 MB); SPL14_R2_001.fastq.gz (1568 MB)"
+      },
+      {
+       "source": "SRR19201337",
+       "field": "deposited_files",
+       "quote": "SPL15_R1_001.fastq.gz (1627 MB); SPL15_R2_001.fastq.gz (1660 MB)"
+      },
+      {
+       "source": "SRR19201336",
+       "field": "deposited_files",
+       "quote": "SPL16_R1_001.fastq.gz (1793 MB); SPL16_R2_001.fastq.gz (1857 MB)"
+      },
+      {
+       "source": "SRR19201335",
+       "field": "deposited_files",
+       "quote": "SPL17_R1_001.fastq.gz (1793 MB); SPL17_R2_001.fastq.gz (1858 MB)"
+      },
+      {
+       "source": "SRR19201334",
+       "field": "deposited_files",
+       "quote": "SPL18_R1_001.fastq.gz (1974 MB); SPL18_R2_001.fastq.gz (2049 MB)"
+      },
+      {
+       "source": "SRR19201333",
+       "field": "deposited_files",
+       "quote": "SPL19_R1_001.fastq.gz (1841 MB); SPL19_R2_001.fastq.gz (1919 MB)"
+      },
+      {
+       "source": "SRR19201332",
+       "field": "deposited_files",
+       "quote": "SPL20_R1_001.fastq.gz (2018 MB); SPL20_R2_001.fastq.gz (2094 MB)"
+      },
+      {
+       "source": "SRR19201331",
+       "field": "deposited_files",
+       "quote": "SPL21_R1_001.fastq.gz (2233 MB); SPL21_R2_001.fastq.gz (2321 MB)"
+      },
+      {
+       "source": "SRR19201330",
+       "field": "deposited_files",
+       "quote": "SPL22_R1_001.fastq.gz (1984 MB); SPL22_R2_001.fastq.gz (2068 MB)"
+      },
+      {
+       "source": "SRR19201329",
+       "field": "deposited_files",
+       "quote": "SPL23_R1_001.fastq.gz (1722 MB); SPL23_R2_001.fastq.gz (1769 MB)"
+      },
+      {
+       "source": "SRR19201328",
+       "field": "deposited_files",
+       "quote": "SPL24_R1_001.fastq.gz (2008 MB); SPL24_R2_001.fastq.gz (2086 MB)"
+      },
+      {
+       "source": "SRR19201327",
+       "field": "deposited_files",
+       "quote": "SPL25_R1_001.fastq.gz (1845 MB); SPL25_R2_001.fastq.gz (1904 MB)"
+      },
+      {
+       "source": "SRR19201326",
+       "field": "deposited_files",
+       "quote": "SPL26_R1_001.fastq.gz (1907 MB); SPL26_R2_001.fastq.gz (1969 MB)"
+      },
+      {
+       "source": "SRR19201325",
+       "field": "deposited_files",
+       "quote": "SPL27_R1_001.fastq.gz (1854 MB); SPL27_R2_001.fastq.gz (1916 MB)"
+      },
+      {
+       "source": "SRR19201324",
+       "field": "deposited_files",
+       "quote": "SPL28_R1_001.fastq.gz (2058 MB); SPL28_R2_001.fastq.gz (2124 MB)"
+      },
+      {
+       "source": "SRR19201323",
+       "field": "deposited_files",
+       "quote": "SPL29_R1_001.fastq.gz (1801 MB); SPL29_R2_001.fastq.gz (1862 MB)"
+      },
+      {
+       "source": "SRR19201322",
+       "field": "deposited_files",
+       "quote": "SPL30_R1_001.fastq.gz (1981 MB); SPL30_R2_001.fastq.gz (2048 MB)"
+      },
+      {
+       "source": "SRR19201321",
+       "field": "deposited_files",
+       "quote": "SPL31_R1_001.fastq.gz (1639 MB); SPL31_R2_001.fastq.gz (1677 MB)"
+      },
+      {
+       "source": "SRR19201320",
+       "field": "deposited_files",
+       "quote": "SPL32_R1_001.fastq.gz (1949 MB); SPL32_R2_001.fastq.gz (2019 MB)"
+      },
+      {
+       "source": "SRR19201319",
+       "field": "deposited_files",
+       "quote": "SPL33_R1_001.fastq.gz (1825 MB); SPL33_R2_001.fastq.gz (1869 MB)"
+      },
+      {
+       "source": "SRR19201318",
+       "field": "deposited_files",
+       "quote": "SPL34_R1_001.fastq.gz (2492 MB); SPL34_R2_001.fastq.gz (2554 MB)"
+      },
+      {
+       "source": "SRR19201317",
+       "field": "deposited_files",
+       "quote": "SPL35_R1_001.fastq.gz (1989 MB); SPL35_R2_001.fastq.gz (2049 MB)"
+      },
+      {
+       "source": "SRR19201316",
+       "field": "deposited_files",
+       "quote": "SPL36_R1_001.fastq.gz (1775 MB); SPL36_R2_001.fastq.gz (1814 MB)"
+      },
+      {
+       "source": "SRR19201315",
+       "field": "deposited_files",
+       "quote": "SPL37_R1_001.fastq.gz (1743 MB); SPL37_R2_001.fastq.gz (1789 MB)"
+      },
+      {
+       "source": "SRR19201314",
+       "field": "deposited_files",
+       "quote": "SPL38_R1_001.fastq.gz (1909 MB); SPL38_R2_001.fastq.gz (1961 MB)"
+      },
+      {
+       "source": "SRR19201313",
+       "field": "deposited_files",
+       "quote": "SPL39_R1_001.fastq.gz (1618 MB); SPL39_R2_001.fastq.gz (1649 MB)"
+      },
+      {
+       "source": "SRR19201312",
+       "field": "deposited_files",
+       "quote": "SPL40_R1_001.fastq.gz (2016 MB); SPL40_R2_001.fastq.gz (2076 MB)"
+      },
+      {
+       "source": "SRR19201311",
+       "field": "deposited_files",
+       "quote": "SPL41_R1_001.fastq.gz (2298 MB); SPL41_R2_001.fastq.gz (2336 MB)"
+      },
+      {
+       "source": "SRR19201310",
+       "field": "deposited_files",
+       "quote": "SPL42_R1_001.fastq.gz (2474 MB); SPL42_R2_001.fastq.gz (2530 MB)"
+      },
+      {
+       "source": "SRR19201309",
+       "field": "deposited_files",
+       "quote": "SPL43_R1_001.fastq.gz (2665 MB); SPL43_R2_001.fastq.gz (2733 MB)"
+      },
+      {
+       "source": "SRR19201308",
+       "field": "deposited_files",
+       "quote": "SPL44_R1_001.fastq.gz (2541 MB); SPL44_R2_001.fastq.gz (2595 MB)"
+      },
+      {
+       "source": "SRR19201307",
+       "field": "deposited_files",
+       "quote": "SPL45_R1_001.fastq.gz (2300 MB); SPL45_R2_001.fastq.gz (2351 MB)"
+      },
+      {
+       "source": "SRR19201306",
+       "field": "deposited_files",
+       "quote": "SPL46_R1_001.fastq.gz (2385 MB); SPL46_R2_001.fastq.gz (2437 MB)"
+      },
+      {
+       "source": "SRR19201305",
+       "field": "deposited_files",
+       "quote": "SPL47_R1_001.fastq.gz (2687 MB); SPL47_R2_001.fastq.gz (2730 MB)"
+      },
+      {
+       "source": "SRR19201304",
+       "field": "deposited_files",
+       "quote": "SPL48_R1_001.fastq.gz (2457 MB); SPL48_R2_001.fastq.gz (2504 MB)"
+      }
+     ],
+     "note": "Every run lists both deposited FASTQ mates and two 150-base reads per spot. The first-read access errors provide no evidence that either mate was omitted from the archive."
+    },
+    {
+     "label": "donor",
+     "libraries": null,
+     "status": "quoted",
+     "text": "an early onset AD patient carrying the APP London mutation",
+     "term": null,
+     "passages": [
+      {
+       "source": "pmid:35843356",
+       "field": "[Results > Generation of ELAVL4/HuD knock out, overexpression and rescue induced neurons]",
+       "quote": "Both lines were derived from an early onset AD patient carrying the APP London mutation (Muratore et al., 2014)."
+      },
+      {
+       "source": "pmid:35843356",
+       "field": "[Materials and Methods > Cell culture]",
+       "quote": "Induced pluripotent stem cells (iPSCs) harboring the APP London mutation (V717I) (fAD) and isogenic CRISPR corrected lines (fADcorr) were reported previously"
+      },
+      {
+       "source": "pmid:35843356",
+       "field": "[Results > Generation of ELAVL4/HuD knock out, overexpression and rescue induced neurons]",
+       "quote": "Monoclonal unedited CRISPR control lines (‘CRC’) that had been subjected to the same process were also obtained."
+      }
+     ],
+     "note": "The paper explicitly identifies the common patient origin of the two KO lines. The isogenic source lines and corresponding unedited controls support the same donor assignment for the WT cultures. No patient identifier is supplied."
+    },
+    {
+     "label": "tissue",
+     "libraries": null,
+     "status": "not_applicable",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The sequenced material consisted of neurons differentiated in culture from iPSC lines."
+    },
+    {
+     "label": "cell_type",
+     "libraries": null,
+     "status": "quoted",
+     "text": "iPSC-derived neurons",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145498",
+       "field": "Sample_characteristics_ch1",
+       "quote": "cell type: iPSC-derived neurons"
+      },
+      {
+       "source": "pmid:35843356",
+       "field": "[Introduction]",
+       "quote": "human induced pluripotent stem cell-derived glutamatergic cortical neurons."
+      }
+     ],
+     "note": "The paper specifies glutamatergic cortical neurons."
+    },
+    {
+     "label": "cell_line",
+     "libraries": [
+      "GSM6145498",
+      "GSM6145499",
+      "GSM6145500",
+      "GSM6145501",
+      "GSM6145502",
+      "GSM6145503",
+      "GSM6145504",
+      "GSM6145505",
+      "GSM6145506",
+      "GSM6145507",
+      "GSM6145508",
+      "GSM6145509",
+      "GSM6145510",
+      "GSM6145511",
+      "GSM6145512",
+      "GSM6145513",
+      "GSM6145514",
+      "GSM6145515",
+      "GSM6145516",
+      "GSM6145517",
+      "GSM6145518",
+      "GSM6145519",
+      "GSM6145520",
+      "GSM6145521"
+     ],
+     "status": "quoted",
+     "text": "iPSC 185 fADcorr",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145498",
+       "field": "Sample_source_name_ch1",
+       "quote": "iPSC 185 fADcorr"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "cell_line",
+     "libraries": [
+      "GSM6145522",
+      "GSM6145523",
+      "GSM6145524",
+      "GSM6145525",
+      "GSM6145526",
+      "GSM6145527",
+      "GSM6145528",
+      "GSM6145529",
+      "GSM6145530",
+      "GSM6145531",
+      "GSM6145532",
+      "GSM6145533",
+      "GSM6145534",
+      "GSM6145535",
+      "GSM6145536",
+      "GSM6145537",
+      "GSM6145538",
+      "GSM6145539",
+      "GSM6145540",
+      "GSM6145541",
+      "GSM6145542",
+      "GSM6145543",
+      "GSM6145544",
+      "GSM6145545"
+     ],
+     "status": "quoted",
+     "text": "iPSC 153 fAD",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145522",
+       "field": "Sample_source_name_ch1",
+       "quote": "iPSC 153 fAD"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "app_genotype",
+     "libraries": [
+      "GSM6145498",
+      "GSM6145499",
+      "GSM6145500",
+      "GSM6145501",
+      "GSM6145502",
+      "GSM6145503",
+      "GSM6145504",
+      "GSM6145505",
+      "GSM6145506",
+      "GSM6145507",
+      "GSM6145508",
+      "GSM6145509",
+      "GSM6145510",
+      "GSM6145511",
+      "GSM6145512",
+      "GSM6145513",
+      "GSM6145514",
+      "GSM6145515",
+      "GSM6145516",
+      "GSM6145517",
+      "GSM6145518",
+      "GSM6145519",
+      "GSM6145520",
+      "GSM6145521"
+     ],
+     "status": "quoted",
+     "text": "WT",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145498",
+       "field": "Sample_characteristics_ch1",
+       "quote": "app genotype: WT"
+      }
+     ],
+     "note": "The APP mutation was corrected in the isogenic fADcorr line."
+    },
+    {
+     "label": "app_genotype",
+     "libraries": [
+      "GSM6145522",
+      "GSM6145523",
+      "GSM6145524",
+      "GSM6145525",
+      "GSM6145526",
+      "GSM6145527",
+      "GSM6145528",
+      "GSM6145529",
+      "GSM6145530",
+      "GSM6145531",
+      "GSM6145532",
+      "GSM6145533",
+      "GSM6145534",
+      "GSM6145535",
+      "GSM6145536",
+      "GSM6145537",
+      "GSM6145538",
+      "GSM6145539",
+      "GSM6145540",
+      "GSM6145541",
+      "GSM6145542",
+      "GSM6145543",
+      "GSM6145544",
+      "GSM6145545"
+     ],
+     "status": "quoted",
+     "text": "V717I",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145522",
+       "field": "Sample_characteristics_ch1",
+       "quote": "app genotype: V717I"
+      }
+     ],
+     "note": "This is the APP London mutation."
+    },
+    {
+     "label": "hud_genotype",
+     "libraries": [
+      "GSM6145498",
+      "GSM6145499",
+      "GSM6145500",
+      "GSM6145501",
+      "GSM6145502",
+      "GSM6145503",
+      "GSM6145504",
+      "GSM6145505",
+      "GSM6145506",
+      "GSM6145507",
+      "GSM6145508",
+      "GSM6145509",
+      "GSM6145522",
+      "GSM6145523",
+      "GSM6145524",
+      "GSM6145525",
+      "GSM6145526",
+      "GSM6145527",
+      "GSM6145528",
+      "GSM6145529",
+      "GSM6145530",
+      "GSM6145531",
+      "GSM6145532",
+      "GSM6145533"
+     ],
+     "status": "quoted",
+     "text": "WT",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145498",
+       "field": "Sample_characteristics_ch1",
+       "quote": "hud genotype: WT"
+      }
+     ],
+     "note": "HuD is ELAVL4. The WT genotype is retained in the lentiviral overexpression conditions."
+    },
+    {
+     "label": "hud_genotype",
+     "libraries": [
+      "GSM6145510",
+      "GSM6145511",
+      "GSM6145512",
+      "GSM6145513",
+      "GSM6145514",
+      "GSM6145515",
+      "GSM6145516",
+      "GSM6145517",
+      "GSM6145518",
+      "GSM6145519",
+      "GSM6145520",
+      "GSM6145521",
+      "GSM6145534",
+      "GSM6145535",
+      "GSM6145536",
+      "GSM6145537",
+      "GSM6145538",
+      "GSM6145539",
+      "GSM6145540",
+      "GSM6145541",
+      "GSM6145542",
+      "GSM6145543",
+      "GSM6145544",
+      "GSM6145545"
+     ],
+     "status": "quoted",
+     "text": "KO",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145510",
+       "field": "Sample_characteristics_ch1",
+       "quote": "hud genotype: KO"
+      },
+      {
+       "source": "each_sample",
+       "field": "Sample_treatment_protocol_ch1",
+       "quote": "ELAVL4 KO was generated with CRISPR-Cas9 in iPSCs preceeding neuronal differentiation"
+      },
+      {
+       "source": "pmid:35843356",
+       "field": "[Results > Generation of ELAVL4/HuD knock out, overexpression and rescue induced neurons]",
+       "quote": "Full KO of both mRNA and protein was observed in fADcorr ELAVL4 KO (clone B1c2) and fAD ELAVL4 KO (clone B1c20)"
+      }
+     ],
+     "note": "The KO background persists in the rescue conditions. The paper identifies the fADcorr KO clone as B1c2 and the fAD KO clone as B1c20."
+    },
+    {
+     "label": "disease",
+     "libraries": [
+      "GSM6145498",
+      "GSM6145499",
+      "GSM6145500",
+      "GSM6145501",
+      "GSM6145502",
+      "GSM6145503",
+      "GSM6145504",
+      "GSM6145505",
+      "GSM6145506",
+      "GSM6145507",
+      "GSM6145508",
+      "GSM6145509",
+      "GSM6145510",
+      "GSM6145511",
+      "GSM6145512",
+      "GSM6145513",
+      "GSM6145514",
+      "GSM6145515",
+      "GSM6145516",
+      "GSM6145517",
+      "GSM6145518",
+      "GSM6145519",
+      "GSM6145520",
+      "GSM6145521"
+     ],
+     "status": "quoted",
+     "text": "fAD-corrected",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145498",
+       "field": "Sample_source_name_ch1",
+       "quote": "iPSC 185 fADcorr"
+      },
+      {
+       "source": "pmid:35843356",
+       "field": "[Results > Generation of ELAVL4/HuD knock out, overexpression and rescue induced neurons]",
+       "quote": "One line harbored the APPV717I mutation (to be referred to as ‘fAD’), while in the second, isogenic line, the mutation was corrected to wild type (WT) APP (referred to as fAD-corrected or ‘fADcorr’) (Muratore et al., 2017)."
+      }
+     ],
+     "note": "This describes the corrected cellular disease model. The donor had early onset AD."
+    },
+    {
+     "label": "disease",
+     "libraries": [
+      "GSM6145522",
+      "GSM6145523",
+      "GSM6145524",
+      "GSM6145525",
+      "GSM6145526",
+      "GSM6145527",
+      "GSM6145528",
+      "GSM6145529",
+      "GSM6145530",
+      "GSM6145531",
+      "GSM6145532",
+      "GSM6145533",
+      "GSM6145534",
+      "GSM6145535",
+      "GSM6145536",
+      "GSM6145537",
+      "GSM6145538",
+      "GSM6145539",
+      "GSM6145540",
+      "GSM6145541",
+      "GSM6145542",
+      "GSM6145543",
+      "GSM6145544",
+      "GSM6145545"
+     ],
+     "status": "quoted",
+     "text": "familial AD (fAD)",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145522",
+       "field": "Sample_source_name_ch1",
+       "quote": "iPSC 153 fAD"
+      },
+      {
+       "source": "pmid:35843356",
+       "field": "[abstract]",
+       "quote": "All these observations were made in familial AD (fAD) and fAD-corrected neurons."
+      },
+      {
+       "source": "pmid:35843356",
+       "field": "[Materials and Methods > Cell culture]",
+       "quote": "Induced pluripotent stem cells (iPSCs) harboring the APP London mutation (V717I) (fAD) and isogenic CRISPR corrected lines (fADcorr) were reported previously"
+      }
+     ],
+     "note": "This describes the cellular disease model carrying the APP mutation."
+    },
+    {
+     "label": "treatment",
+     "libraries": [
+      "GSM6145498",
+      "GSM6145499",
+      "GSM6145500",
+      "GSM6145510",
+      "GSM6145511",
+      "GSM6145512",
+      "GSM6145522",
+      "GSM6145523",
+      "GSM6145524",
+      "GSM6145534",
+      "GSM6145535",
+      "GSM6145536"
+     ],
+     "status": "not_applicable",
+     "text": null,
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145498",
+       "field": "Sample_characteristics_ch1",
+       "quote": "lentivirus: No"
+      }
+     ],
+     "note": "These are the media-only conditions without experimental lentivirus. The shared differentiation procedure applies to all cultures, and the pre-existing knockout is recorded under hud_genotype."
+    },
+    {
+     "label": "treatment",
+     "libraries": [
+      "GSM6145501",
+      "GSM6145502",
+      "GSM6145503",
+      "GSM6145513",
+      "GSM6145514",
+      "GSM6145515",
+      "GSM6145525",
+      "GSM6145526",
+      "GSM6145527",
+      "GSM6145537",
+      "GSM6145538",
+      "GSM6145539"
+     ],
+     "status": "quoted",
+     "text": "Empty vector",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145501",
+       "field": "Sample_characteristics_ch1",
+       "quote": "lentivirus: Empty vector"
+      }
+     ],
+     "note": "Empty lentiviral vector control."
+    },
+    {
+     "label": "treatment",
+     "libraries": [
+      "GSM6145504",
+      "GSM6145505",
+      "GSM6145506",
+      "GSM6145516",
+      "GSM6145517",
+      "GSM6145518",
+      "GSM6145528",
+      "GSM6145529",
+      "GSM6145530",
+      "GSM6145540",
+      "GSM6145541",
+      "GSM6145542"
+     ],
+     "status": "quoted",
+     "text": "HuD tv2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145504",
+       "field": "Sample_characteristics_ch1",
+       "quote": "lentivirus: HuD tv2"
+      },
+      {
+       "source": "each_sample",
+       "field": "Sample_treatment_protocol_ch1",
+       "quote": "ELAVL4 OE and rescue experiments were perfomed using lentivirus containing cDNA for ELAVL4 splice variant 1 (Origene #RC218612) or splice variant 2 (Genscript #OHu28682D)"
+      },
+      {
+       "source": "pmid:35843356",
+       "field": "[abstract]",
+       "quote": "Overexpression of ELAVL4 in wild-type neurons and rescue experiments in ELAVL4 KO cells showed opposite effects and also led to a reduction of the extracellular amyloid-beta (Aβ)42/40 ratio."
+      }
+     ],
+     "note": "Lentiviral ELAVL4 splice variant 2 provides overexpression in HuD WT neurons and rescue in HuD KO neurons."
+    },
+    {
+     "label": "treatment",
+     "libraries": [
+      "GSM6145507",
+      "GSM6145508",
+      "GSM6145509",
+      "GSM6145519",
+      "GSM6145520",
+      "GSM6145521",
+      "GSM6145531",
+      "GSM6145532",
+      "GSM6145533",
+      "GSM6145543",
+      "GSM6145544",
+      "GSM6145545"
+     ],
+     "status": "quoted",
+     "text": "HuD tv1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145507",
+       "field": "Sample_characteristics_ch1",
+       "quote": "lentivirus: HuD tv1"
+      },
+      {
+       "source": "each_sample",
+       "field": "Sample_treatment_protocol_ch1",
+       "quote": "ELAVL4 OE and rescue experiments were perfomed using lentivirus containing cDNA for ELAVL4 splice variant 1 (Origene #RC218612) or splice variant 2 (Genscript #OHu28682D)"
+      },
+      {
+       "source": "pmid:35843356",
+       "field": "[abstract]",
+       "quote": "Overexpression of ELAVL4 in wild-type neurons and rescue experiments in ELAVL4 KO cells showed opposite effects and also led to a reduction of the extracellular amyloid-beta (Aβ)42/40 ratio."
+      }
+     ],
+     "note": "Lentiviral ELAVL4 splice variant 1 provides overexpression in HuD WT neurons and rescue in HuD KO neurons."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145498"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD wt, media, biol rep1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145498",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD wt, media, biol rep1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145499"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD wt, media, biol rep2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145499",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD wt, media, biol rep2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145500"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD wt, media, biol rep3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145500",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD wt, media, biol rep3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145501"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD wt, empty vector, biol rep1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145501",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD wt, empty vector, biol rep1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145502"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD wt, empty vector, biol rep2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145502",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD wt, empty vector, biol rep2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145503"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD wt, empty vector, biol rep3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145503",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD wt, empty vector, biol rep3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145504"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD wt, HuD tv2, biol rep1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145504",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD wt, HuD tv2, biol rep1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145505"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD wt, HuD tv2, biol rep2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145505",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD wt, HuD tv2, biol rep2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145506"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD wt, HuD tv2, biol rep3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145506",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD wt, HuD tv2, biol rep3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145507"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD wt, HuD tv1, biol rep1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145507",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD wt, HuD tv1, biol rep1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145508"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD wt, HuD tv1, biol rep2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145508",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD wt, HuD tv1, biol rep2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145509"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD wt, HuD tv1, biol rep3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145509",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD wt, HuD tv1, biol rep3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145510"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD KO, media, biol rep1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145510",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD KO, media, biol rep1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145511"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD KO, media, biol rep2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145511",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD KO, media, biol rep2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145512"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD KO, media, biol rep3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145512",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD KO, media, biol rep3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145513"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD KO, empty vector, biol rep1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145513",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD KO, empty vector, biol rep1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145514"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD KO, empty vector, biol rep2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145514",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD KO, empty vector, biol rep2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145515"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD KO, empty vector, biol rep3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145515",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD KO, empty vector, biol rep3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145516"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD KO, HuD tv2, biol rep1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145516",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD KO, HuD tv2, biol rep1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145517"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD KO, HuD tv2, biol rep2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145517",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD KO, HuD tv2, biol rep2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145518"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD KO, HuD tv2, biol rep3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145518",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD KO, HuD tv2, biol rep3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145519"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD KO, HuD tv1, biol rep1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145519",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD KO, HuD tv1, biol rep1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145520"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD KO, HuD tv1, biol rep2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145520",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD KO, HuD tv1, biol rep2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145521"
+     ],
+     "status": "quoted",
+     "text": "iN, APP wt, HuD KO, HuD tv1, biol rep3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145521",
+       "field": "Sample_title",
+       "quote": "iN, APP wt, HuD KO, HuD tv1, biol rep3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145522"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD wt, media, biol rep1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145522",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD wt, media, biol rep1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145523"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD wt, media, biol rep2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145523",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD wt, media, biol rep2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145524"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD wt, media, biol rep3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145524",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD wt, media, biol rep3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145525"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD wt, empty vector, biol rep1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145525",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD wt, empty vector, biol rep1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145526"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD wt, empty vector, biol rep2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145526",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD wt, empty vector, biol rep2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145527"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD wt, empty vector, biol rep3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145527",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD wt, empty vector, biol rep3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145528"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD wt, HuD tv2, biol rep1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145528",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD wt, HuD tv2, biol rep1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145529"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD wt, HuD tv2, biol rep2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145529",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD wt, HuD tv2, biol rep2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145530"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD wt, HuD tv2, biol rep3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145530",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD wt, HuD tv2, biol rep3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145531"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD wt, HuD tv1, biol rep1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145531",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD wt, HuD tv1, biol rep1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145532"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD wt, HuD tv1, biol rep2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145532",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD wt, HuD tv1, biol rep2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145533"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD wt, HuD tv1, biol rep3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145533",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD wt, HuD tv1, biol rep3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145534"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD KO, media, biol rep1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145534",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD KO, media, biol rep1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145535"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD KO, media, biol rep2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145535",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD KO, media, biol rep2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145536"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD KO, media, biol rep3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145536",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD KO, media, biol rep3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145537"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD KO, empty vector, biol rep1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145537",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD KO, empty vector, biol rep1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145538"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD KO, empty vector, biol rep2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145538",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD KO, empty vector, biol rep2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145539"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD KO, empty vector, biol rep3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145539",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD KO, empty vector, biol rep3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145540"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD KO, HuD tv2, biol rep1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145540",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD KO, HuD tv2, biol rep1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145541"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD KO, HuD tv2, biol rep2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145541",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD KO, HuD tv2, biol rep2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145542"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD KO, HuD tv2, biol rep3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145542",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD KO, HuD tv2, biol rep3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145543"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD KO, HuD tv1, biol rep1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145543",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD KO, HuD tv1, biol rep1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145544"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD KO, HuD tv1, biol rep2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145544",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD KO, HuD tv1, biol rep2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM6145545"
+     ],
+     "status": "quoted",
+     "text": "iN, APP V717I, HuD KO, HuD tv1, biol rep3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM6145545",
+       "field": "Sample_title",
+       "quote": "iN, APP V717I, HuD KO, HuD tv1, biol rep3"
+      }
+     ],
+     "note": null
+    }
+   ]
+  }
+ ],
+ "varied": [
+  "cell_line",
+  "app_genotype",
+  "hud_genotype",
+  "disease",
+  "treatment"
+ ],
+ "doubts": [
+  "First-read inspection failed for 13 runs, SRR19201346–SRR19201351, SRR19201343–SRR19201344, SRR19201340–SRR19201341, SRR19201318, SRR19201306 and SRR19201304. Both FASTQ mates are listed for every run. The supplied access errors do not establish a missing deposited read.",
+  "The paper describes a common patient origin and isogenic correction without providing a donor identifier. The numbers 185 and 153 are recorded as cell-line identifiers.",
+  "The media-only samples have no experimental lentiviral treatment. The shared neuronal differentiation protocol itself uses lentiviruses, and the KO procedure precedes differentiation. These distinctions are reflected in the treatment and genotype labels."
+ ]
+}

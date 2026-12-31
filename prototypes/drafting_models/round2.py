@@ -7,7 +7,7 @@ import json
 import sys
 from pathlib import Path
 
-from answers import DECIDING, MODELS, compare, finder, flat, key, read_log, same_partition
+from answers import DECIDING, MODELS, compare, finder, key, read_log, same_partition
 
 RULES = """# Second round
 
@@ -58,10 +58,13 @@ def main():
     answers = {m: read_log(study / "round-1" / m)[0] for m in MODELS}
     todo = points(answers)
     if what == "write":
-        packet = (study / "packet.txt").read_text()
-        blocks = packet[packet.index("<<<<< RULE PAGE >>>>>"):]
         (study / "round-2").mkdir(exist_ok=True)
         (study / "round-2" / "points.json").write_text(json.dumps(todo, indent=1, ensure_ascii=False))
+        if not todo:
+            print("0 points — all three models agreed on everything; no second round needed.")
+            return
+        packet = (study / "packet.txt").read_text()
+        blocks = packet[packet.index("<<<<< RULE PAGE >>>>>"):]
         for m in MODELS:
             others = [o for o in MODELS if o != m]
             text = [RULES]
@@ -70,6 +73,9 @@ def main():
                 text += [f"## {p['point']}: `{p['label']}` of {len(p['libraries'])} libraries: {', '.join(p['libraries'])}", "You:", shown(p["said"][m]), "Reader X:", shown(p["said"][x]), "Reader Y:", shown(p["said"][y]), ""]
             (study / "round-2" / f"packet-{m}.txt").write_text("\n".join(text) + "\n\n" + blocks)
         print(len(todo), "points,", sum(p["deciding"] for p in todo), "about a deciding fact, a verdict or its reasons,", sum(p["wording_only"] for p in todo), "with the same split of the libraries")
+        return
+    if not todo:
+        print("0 points — no second round.")
         return
     src = json.loads((study / "sources.json").read_text())
     find = finder(src)
@@ -87,7 +93,8 @@ def main():
             first = p["said"][m]
             if r and r["decision"] == "change":
                 bad = [q["quote"][:60] for q in r["passages"] if find(q) != "ok"]
-                after[m] = key(p["label"], {"status": r["status"] or "", "text": r["text"], "term": r["term"] or (r["text"] if p["label"] in ("verdict", "reasons") else None)})
+                changed_fact = None if (r["status"] is None and r["text"] is None and r["term"] is None) else {"label": p["label"], "status": r["status"] or "", "text": r["text"], "term": r["term"] or (r["text"] if p["label"] in ("verdict", "reasons") else None)}
+                after[m] = key(p["label"], changed_fact)
                 print(f"   {m}: {key(p['label'], first)!r} -> {after[m]!r}" + (f" QUOTE NOT FOUND {bad}" if bad else "") + f" | {r['reason'][:260]}")
             else:
                 after[m] = key(p["label"], first)
@@ -96,4 +103,5 @@ def main():
         print("   =>", "settled" if settled else "STILL OPEN")
 
 
-main()
+if __name__ == "__main__":
+    main()

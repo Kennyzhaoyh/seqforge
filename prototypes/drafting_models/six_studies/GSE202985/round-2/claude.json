@@ -1,0 +1,104 @@
+{
+ "points": [
+  {
+   "point": "P1",
+   "same_meaning": true,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "The difference is only in how the label name is written. The other two give the same value, 'WT', from the same line under `app_genotype` (P5). The record itself writes 'app genotype: WT', so my name follows the source."
+  },
+  {
+   "point": "P2",
+   "same_meaning": true,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "The difference is only in how the label name is written. The other two give the same value, 'V717I', from the same line under `app_genotype` (P6). The record writes 'app genotype: V717I'."
+  },
+  {
+   "point": "P3",
+   "same_meaning": true,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "The difference is only in how the label name is written. The other two give the same value, 'WT', from the same line under `hud_genotype` (P7). The record writes 'hud genotype: WT'."
+  },
+  {
+   "point": "P4",
+   "same_meaning": true,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "The difference is only in how the label name is written. The other two give the same value, 'KO', from the same line under `hud_genotype` (P8). The record writes 'hud genotype: KO'."
+  },
+  {
+   "point": "P5",
+   "same_meaning": true,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "I stated this fact as `app genotype` = 'WT' (P1), with the same passage. `app_genotype` is the same label with an underscore, and stating it again would only duplicate it."
+  },
+  {
+   "point": "P6",
+   "same_meaning": true,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "I stated this fact as `app genotype` = 'V717I' (P2), with the same passage. `app_genotype` is the same label with an underscore, and stating it again would only duplicate it."
+  },
+  {
+   "point": "P7",
+   "same_meaning": true,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "I stated this fact as `hud genotype` = 'WT' (P3), with the same passage. `hud_genotype` is the same label with an underscore, and stating it again would only duplicate it."
+  },
+  {
+   "point": "P8",
+   "same_meaning": true,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "I stated this fact as `hud genotype` = 'KO' (P4), with the same passage. The extra passages about CRISPR-Cas9 and the clones support the same value and do not change it."
+  },
+  {
+   "point": "P9",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "'fAD-corrected' names a corrected APP genotype and not a disease. The paper says the mutation 'was corrected to wild type (WT) APP (referred to as fAD-corrected or ‘fADcorr’)', which `app genotype` = 'WT' and the cell line name already record. The paper also says 'Both lines were derived from an early onset AD patient', so the study varied the APP allele and not the disease of the donor. No record has a disease field."
+  },
+  {
+   "point": "P10",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "In this study 'fAD' is the name of the line that carries the mutation: 'One line harbored the APPV717I mutation (to be referred to as ‘fAD’)'. `app genotype` = 'V717I' and the cell line 'iPSC 153 fAD' already record that. Both lines come from the same early onset AD patient, so a `disease` label on only these 24 libraries would suggest a difference between donors that does not exist. The LABELS list asks for other labels only when the study varied them on purpose, and what it varied here is the APP genotype."
+  }
+ ]
+}

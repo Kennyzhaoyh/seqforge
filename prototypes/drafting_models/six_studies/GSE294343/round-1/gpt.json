@@ -1,0 +1,977 @@
+{
+ "study": "GSE294343",
+ "groups": [
+  {
+   "name": "Human fetal brain 10x Chromium 3′ v3.1 gene expression",
+   "libraries": [
+    {
+     "id": "GSM8902715",
+     "samples": [
+      "GSM8902715"
+     ]
+    },
+    {
+     "id": "GSM8902716",
+     "samples": [
+      "GSM8902716"
+     ]
+    },
+    {
+     "id": "GSM8902717",
+     "samples": [
+      "GSM8902717"
+     ]
+    },
+    {
+     "id": "GSM8902718",
+     "samples": [
+      "GSM8902718"
+     ]
+    },
+    {
+     "id": "GSM8902719",
+     "samples": [
+      "GSM8902719"
+     ]
+    },
+    {
+     "id": "GSM8902720",
+     "samples": [
+      "GSM8902720"
+     ]
+    },
+    {
+     "id": "GSM8902721",
+     "samples": [
+      "GSM8902721"
+     ]
+    },
+    {
+     "id": "GSM8902722",
+     "samples": [
+      "GSM8902722"
+     ]
+    },
+    {
+     "id": "GSM8902723",
+     "samples": [
+      "GSM8902723"
+     ]
+    },
+    {
+     "id": "GSM8902724",
+     "samples": [
+      "GSM8902724"
+     ]
+    },
+    {
+     "id": "GSM8902725",
+     "samples": [
+      "GSM8902725"
+     ]
+    },
+    {
+     "id": "GSM8902726",
+     "samples": [
+      "GSM8902726"
+     ]
+    },
+    {
+     "id": "GSM8902727",
+     "samples": [
+      "GSM8902727"
+     ]
+    },
+    {
+     "id": "GSM8902728",
+     "samples": [
+      "GSM8902728"
+     ]
+    },
+    {
+     "id": "GSM8902729",
+     "samples": [
+      "GSM8902729"
+     ]
+    },
+    {
+     "id": "GSM8902730",
+     "samples": [
+      "GSM8902730"
+     ]
+    },
+    {
+     "id": "GSM8902731",
+     "samples": [
+      "GSM8902731"
+     ]
+    },
+    {
+     "id": "GSM8902732",
+     "samples": [
+      "GSM8902732"
+     ]
+    },
+    {
+     "id": "GSM8902733",
+     "samples": [
+      "GSM8902733"
+     ]
+    },
+    {
+     "id": "GSM8902734",
+     "samples": [
+      "GSM8902734"
+     ]
+    },
+    {
+     "id": "GSM8902735",
+     "samples": [
+      "GSM8902735"
+     ]
+    },
+    {
+     "id": "GSM8902736",
+     "samples": [
+      "GSM8902736"
+     ]
+    },
+    {
+     "id": "GSM8902737",
+     "samples": [
+      "GSM8902737"
+     ]
+    },
+    {
+     "id": "GSM8902738",
+     "samples": [
+      "GSM8902738"
+     ]
+    },
+    {
+     "id": "GSM8902739",
+     "samples": [
+      "GSM8902739"
+     ]
+    },
+    {
+     "id": "GSM8902740",
+     "samples": [
+      "GSM8902740"
+     ]
+    },
+    {
+     "id": "GSM8902741",
+     "samples": [
+      "GSM8902741"
+     ]
+    },
+    {
+     "id": "GSM8902742",
+     "samples": [
+      "GSM8902742"
+     ]
+    },
+    {
+     "id": "GSM8902743",
+     "samples": [
+      "GSM8902743"
+     ]
+    },
+    {
+     "id": "GSM8902744",
+     "samples": [
+      "GSM8902744"
+     ]
+    },
+    {
+     "id": "GSM8902745",
+     "samples": [
+      "GSM8902745"
+     ]
+    },
+    {
+     "id": "GSM8902746",
+     "samples": [
+      "GSM8902746"
+     ]
+    },
+    {
+     "id": "GSM8902747",
+     "samples": [
+      "GSM8902747"
+     ]
+    },
+    {
+     "id": "GSM8902748",
+     "samples": [
+      "GSM8902748"
+     ]
+    },
+    {
+     "id": "GSM8902749",
+     "samples": [
+      "GSM8902749"
+     ]
+    },
+    {
+     "id": "GSM8902750",
+     "samples": [
+      "GSM8902750"
+     ]
+    },
+    {
+     "id": "GSM8902751",
+     "samples": [
+      "GSM8902751"
+     ]
+    }
+   ],
+   "verdict": "process",
+   "reasons": [],
+   "why": "All 37 libraries profile polyA RNA from human fetal brain cells using the supported 10x Chromium 3′ v3.1 gene expression technology. Every run lists both read mates, and the records raise no requirement to separate samples within a library or count parental copies separately.",
+   "facts": [
+    {
+     "label": "species",
+     "libraries": null,
+     "status": "quoted",
+     "text": "Homo sapiens",
+     "term": "Homo sapiens",
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_organism_ch1",
+       "quote": "Homo sapiens"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "assay",
+     "libraries": null,
+     "status": "quoted",
+     "text": "Chromium Single Cell 3′ Library & Gel Bead Kit v3.1 (PN-1000121)",
+     "term": null,
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "Single cell sequencing libraries were prepared using the Chromium Single Cell 3′ Library & Gel Bead Kit v3.1 (PN-1000121), Chromium Single Cell 3′ Chip kit v3.1 (PN-1000127) and Single Index Kit T Set A (PN-1000213)."
+      },
+      {
+       "source": "GSE294343",
+       "field": "Series_overall_design",
+       "quote": "Libraries were prepared using scRNA-seq 10x Genomics kit."
+      },
+      {
+       "source": "each_sample",
+       "field": "Sample_library_strategy",
+       "quote": "RNA-Seq"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "rna_type",
+     "libraries": null,
+     "status": "quoted",
+     "text": "polyA RNA",
+     "term": "whole_cell",
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_molecule_ch1",
+       "quote": "polyA RNA"
+      },
+      {
+       "source": "each_sample",
+       "field": "Sample_library_source",
+       "quote": "transcriptomic single cell"
+      },
+      {
+       "source": "GSE294343",
+       "field": "Series_overall_design",
+       "quote": "Single-cells were extracted from both lateral ganglionic eminence and brain cortex of human Huntington's disease fetal brain at 16 post-conceptional weeks alongside control samples with similar developmental stage."
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "other_species",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The series discusses complementary mouse experiments. No record describes mouse material mixed into these human libraries."
+    },
+    {
+     "label": "sample_mark",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The protocol describes single indexing. No source describes a sample mark within a library or genotype-based separation of pooled cells."
+    },
+    {
+     "label": "parental_copies",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The HD and CTR genotypes define comparison groups. No source describes allele-specific expression analysis of these libraries."
+    },
+    {
+     "label": "read_missing",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "All 37 SRA runs list two reads per spot and deposited FASTQ files for both mates. The failed read previews do not establish an archive omission."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM8902715",
+      "GSM8902716",
+      "GSM8902717",
+      "GSM8902718"
+     ],
+     "status": "inferred",
+     "text": "hCTR_LGE_01",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM8902715",
+       "field": "Sample_title",
+       "quote": "hCTR, LGE, rep1"
+      },
+      {
+       "source": "GSM8902715",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_LGE_01_lib01"
+      },
+      {
+       "source": "GSM8902716",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_LGE_01_lib02"
+      },
+      {
+       "source": "GSM8902717",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_LGE_01_lib03"
+      },
+      {
+       "source": "GSM8902718",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_LGE_01_lib04"
+      }
+     ],
+     "note": "The four libraries share the control LGE replicate 1 identifier and differ only in library number."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM8902719",
+      "GSM8902720",
+      "GSM8902721",
+      "GSM8902722"
+     ],
+     "status": "inferred",
+     "text": "hCTR_LGE_04",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM8902719",
+       "field": "Sample_title",
+       "quote": "hCTR, LGE, rep4"
+      },
+      {
+       "source": "GSM8902719",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_LGE_04_lib01"
+      },
+      {
+       "source": "GSM8902720",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_LGE_04_lib02"
+      },
+      {
+       "source": "GSM8902721",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_LGE_04_lib03"
+      },
+      {
+       "source": "GSM8902722",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_LGE_04_lib04"
+      }
+     ],
+     "note": "The four libraries share the control LGE replicate 4 identifier and differ only in library number."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM8902723",
+      "GSM8902724",
+      "GSM8902725"
+     ],
+     "status": "inferred",
+     "text": "hCTR_LGE_05",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM8902723",
+       "field": "Sample_title",
+       "quote": "hCTR, LGE, rep5"
+      },
+      {
+       "source": "GSM8902723",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_LGE_05_lib01"
+      },
+      {
+       "source": "GSM8902724",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_LGE_05_lib02"
+      },
+      {
+       "source": "GSM8902725",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_LGE_05_lib03"
+      }
+     ],
+     "note": "The three libraries share the control LGE replicate 5 identifier and differ only in library number."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM8902726",
+      "GSM8902727"
+     ],
+     "status": "inferred",
+     "text": "hHD_LGE",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM8902726",
+       "field": "Sample_description",
+       "quote": "Library name: hHD_LGE_lib01"
+      },
+      {
+       "source": "GSM8902727",
+       "field": "Sample_description",
+       "quote": "Library name: hHD_LGE_lib02"
+      },
+      {
+       "source": "GSE294343",
+       "field": "Series_summary",
+       "quote": "the lateral ganglionic eminence (LGE) and cortex from a rare, anatomically intact human HD fetal brain, alongside matched controls."
+      }
+     ],
+     "note": "Both numbered libraries identify the LGE of the single HD fetus described in the series."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM8902728",
+      "GSM8902729",
+      "GSM8902730",
+      "GSM8902731"
+     ],
+     "status": "inferred",
+     "text": "hCTR_CX_01",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM8902728",
+       "field": "Sample_title",
+       "quote": "hCTR, CX, rep1"
+      },
+      {
+       "source": "GSM8902728",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_CX_01_lib01"
+      },
+      {
+       "source": "GSM8902729",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_CX_01_lib02"
+      },
+      {
+       "source": "GSM8902730",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_CX_01_lib03"
+      },
+      {
+       "source": "GSM8902731",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_CX_01_lib04"
+      }
+     ],
+     "note": "The four libraries share the control cortex replicate 1 identifier and differ only in library number."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM8902732",
+      "GSM8902733",
+      "GSM8902734",
+      "GSM8902735"
+     ],
+     "status": "inferred",
+     "text": "hCTR_CX_02",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM8902732",
+       "field": "Sample_title",
+       "quote": "hCTR, CX, rep2"
+      },
+      {
+       "source": "GSM8902732",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_CX_02_lib01"
+      },
+      {
+       "source": "GSM8902733",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_CX_02_lib02"
+      },
+      {
+       "source": "GSM8902734",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_CX_02_lib03"
+      },
+      {
+       "source": "GSM8902735",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_CX_02_lib04"
+      }
+     ],
+     "note": "The four libraries share the control cortex replicate 2 identifier and differ only in library number."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM8902736",
+      "GSM8902737",
+      "GSM8902738",
+      "GSM8902739"
+     ],
+     "status": "inferred",
+     "text": "hCTR_CX_03",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM8902736",
+       "field": "Sample_title",
+       "quote": "hCTR, CX, rep3"
+      },
+      {
+       "source": "GSM8902736",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_CX_03_lib01"
+      },
+      {
+       "source": "GSM8902737",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_CX_03_lib02"
+      },
+      {
+       "source": "GSM8902738",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_CX_03_lib03"
+      },
+      {
+       "source": "GSM8902739",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_CX_03_lib04"
+      }
+     ],
+     "note": "The four libraries share the control cortex replicate 3 identifier and differ only in library number."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM8902740",
+      "GSM8902741",
+      "GSM8902742",
+      "GSM8902743"
+     ],
+     "status": "inferred",
+     "text": "hCTR_CX_04",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM8902740",
+       "field": "Sample_title",
+       "quote": "hCTR, CX, rep4"
+      },
+      {
+       "source": "GSM8902740",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_CX_04_lib01"
+      },
+      {
+       "source": "GSM8902741",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_CX_04_lib02"
+      },
+      {
+       "source": "GSM8902742",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_CX_04_lib03"
+      },
+      {
+       "source": "GSM8902743",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_CX_04_lib04"
+      }
+     ],
+     "note": "The four libraries share the control cortex replicate 4 identifier and differ only in library number."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM8902744",
+      "GSM8902745",
+      "GSM8902746",
+      "GSM8902747"
+     ],
+     "status": "inferred",
+     "text": "hCTR_CX_05",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM8902744",
+       "field": "Sample_title",
+       "quote": "hCTR, CX, rep5"
+      },
+      {
+       "source": "GSM8902744",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_CX_05_lib01"
+      },
+      {
+       "source": "GSM8902745",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_CX_05_lib02"
+      },
+      {
+       "source": "GSM8902746",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_CX_05_lib03"
+      },
+      {
+       "source": "GSM8902747",
+       "field": "Sample_description",
+       "quote": "Library name: hCTR_CX_05_lib04"
+      }
+     ],
+     "note": "The four libraries share the control cortex replicate 5 identifier and differ only in library number."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM8902748",
+      "GSM8902749",
+      "GSM8902750",
+      "GSM8902751"
+     ],
+     "status": "inferred",
+     "text": "hHD_CX",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM8902748",
+       "field": "Sample_description",
+       "quote": "Library name: hHD_CX_lib01"
+      },
+      {
+       "source": "GSM8902749",
+       "field": "Sample_description",
+       "quote": "Library name: hHD_CX_lib02"
+      },
+      {
+       "source": "GSM8902750",
+       "field": "Sample_description",
+       "quote": "Library name: hHD_CX_lib03"
+      },
+      {
+       "source": "GSM8902751",
+       "field": "Sample_description",
+       "quote": "Library name: hHD_CX_lib04"
+      },
+      {
+       "source": "GSE294343",
+       "field": "Series_summary",
+       "quote": "the lateral ganglionic eminence (LGE) and cortex from a rare, anatomically intact human HD fetal brain, alongside matched controls."
+      }
+     ],
+     "note": "All four numbered libraries identify the cortex of the single HD fetus described in the series."
+    },
+    {
+     "label": "donor",
+     "libraries": [
+      "GSM8902715",
+      "GSM8902716",
+      "GSM8902717",
+      "GSM8902718",
+      "GSM8902719",
+      "GSM8902720",
+      "GSM8902721",
+      "GSM8902722",
+      "GSM8902723",
+      "GSM8902724",
+      "GSM8902725",
+      "GSM8902728",
+      "GSM8902729",
+      "GSM8902730",
+      "GSM8902731",
+      "GSM8902732",
+      "GSM8902733",
+      "GSM8902734",
+      "GSM8902735",
+      "GSM8902736",
+      "GSM8902737",
+      "GSM8902738",
+      "GSM8902739",
+      "GSM8902740",
+      "GSM8902741",
+      "GSM8902742",
+      "GSM8902743",
+      "GSM8902744",
+      "GSM8902745",
+      "GSM8902746",
+      "GSM8902747"
+     ],
+     "status": "unknown",
+     "text": null,
+     "term": null,
+     "passages": [
+      {
+       "source": "GSE294343",
+       "field": "Series_overall_design",
+       "quote": "alongside control samples with similar developmental stage."
+      }
+     ],
+     "note": "The records identify control replicates but do not explicitly map those identifiers to individual fetal donors across the two regions."
+    },
+    {
+     "label": "donor",
+     "libraries": [
+      "GSM8902726",
+      "GSM8902727",
+      "GSM8902748",
+      "GSM8902749",
+      "GSM8902750",
+      "GSM8902751"
+     ],
+     "status": "quoted",
+     "text": "a rare, anatomically intact human HD fetal brain",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSE294343",
+       "field": "Series_summary",
+       "quote": "To address this, we performed single-cell transcriptomic profiling of the lateral ganglionic eminence (LGE) and cortex from a rare, anatomically intact human HD fetal brain, alongside matched controls."
+      }
+     ],
+     "note": "The series describes one HD fetus contributing both regions. It supplies no individual donor code."
+    },
+    {
+     "label": "tissue",
+     "libraries": [
+      "GSM8902715",
+      "GSM8902716",
+      "GSM8902717",
+      "GSM8902718",
+      "GSM8902719",
+      "GSM8902720",
+      "GSM8902721",
+      "GSM8902722",
+      "GSM8902723",
+      "GSM8902724",
+      "GSM8902725",
+      "GSM8902726",
+      "GSM8902727"
+     ],
+     "status": "quoted",
+     "text": "Lateral Ganglionic Eminence",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM8902715",
+       "field": "Sample_source_name_ch1",
+       "quote": "Lateral Ganglionic Eminence"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "tissue",
+     "libraries": [
+      "GSM8902728",
+      "GSM8902729",
+      "GSM8902730",
+      "GSM8902731",
+      "GSM8902732",
+      "GSM8902733",
+      "GSM8902734",
+      "GSM8902735",
+      "GSM8902736",
+      "GSM8902737",
+      "GSM8902738",
+      "GSM8902739",
+      "GSM8902740",
+      "GSM8902741",
+      "GSM8902742",
+      "GSM8902743",
+      "GSM8902744",
+      "GSM8902745",
+      "GSM8902746",
+      "GSM8902747",
+      "GSM8902748",
+      "GSM8902749",
+      "GSM8902750",
+      "GSM8902751"
+     ],
+     "status": "quoted",
+     "text": "Brain Cortex",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM8902728",
+       "field": "Sample_source_name_ch1",
+       "quote": "Brain Cortex"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "cell_type",
+     "libraries": null,
+     "status": "unknown",
+     "text": null,
+     "term": null,
+     "passages": [
+      {
+       "source": "GSE294343",
+       "field": "Series_overall_design",
+       "quote": "Single-cells were extracted from both lateral ganglionic eminence and brain cortex of human Huntington's disease fetal brain at 16 post-conceptional weeks alongside control samples with similar developmental stage."
+      }
+     ],
+     "note": "The libraries are identified by brain region. The series reports findings about neural progenitors but does not assign a specific cell type or complete cell-type composition to each library."
+    },
+    {
+     "label": "cell_line",
+     "libraries": null,
+     "status": "not_applicable",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The cells came directly from human fetal brain tissue."
+    },
+    {
+     "label": "treatment",
+     "libraries": null,
+     "status": "not_applicable",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "No experimental treatment of the fetal tissue is described."
+    },
+    {
+     "label": "genotype",
+     "libraries": [
+      "GSM8902715",
+      "GSM8902716",
+      "GSM8902717",
+      "GSM8902718",
+      "GSM8902719",
+      "GSM8902720",
+      "GSM8902721",
+      "GSM8902722",
+      "GSM8902723",
+      "GSM8902724",
+      "GSM8902725",
+      "GSM8902728",
+      "GSM8902729",
+      "GSM8902730",
+      "GSM8902731",
+      "GSM8902732",
+      "GSM8902733",
+      "GSM8902734",
+      "GSM8902735",
+      "GSM8902736",
+      "GSM8902737",
+      "GSM8902738",
+      "GSM8902739",
+      "GSM8902740",
+      "GSM8902741",
+      "GSM8902742",
+      "GSM8902743",
+      "GSM8902744",
+      "GSM8902745",
+      "GSM8902746",
+      "GSM8902747"
+     ],
+     "status": "quoted",
+     "text": "CTR",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM8902715",
+       "field": "Sample_characteristics_ch1",
+       "quote": "genotype: CTR"
+      }
+     ],
+     "note": "The control group."
+    },
+    {
+     "label": "genotype",
+     "libraries": [
+      "GSM8902726",
+      "GSM8902727",
+      "GSM8902748",
+      "GSM8902749",
+      "GSM8902750",
+      "GSM8902751"
+     ],
+     "status": "quoted",
+     "text": "HD",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM8902726",
+       "field": "Sample_characteristics_ch1",
+       "quote": "genotype: HD"
+      },
+      {
+       "source": "GSE294343",
+       "field": "Series_summary",
+       "quote": "Huntington’s disease (HD) is an autosomal dominant neurodegenerative disorder caused by a CAG repeat expansion in the HTT gene."
+      }
+     ],
+     "note": "The Huntington’s disease case."
+    }
+   ]
+  }
+ ],
+ "varied": [
+  "tissue",
+  "genotype"
+ ],
+ "doubts": [
+  "The ten biosample groupings follow the shared tissue and replicate identifiers in the library names. The sources do not explicitly describe the physical division of each specimen among libraries.",
+  "Matching control replicate numbers across regions suggest shared donors, but no donor key is supplied. GEO rep5 corresponds to CTRL_06 in the deposited filenames for both regions.",
+  "The two HD LGE libraries have GEO library numbers 01 and 02, while their deposited filenames use LGE_3 and LGE_4. The files agree on HD status and tissue.",
+  "Mean first-read lengths range from 26 to 27 bases. The supplied support list specifies no minimum read length for v3.1, and the records do not establish loss of a required barcode.",
+  "Eight run previews failed with URLError and the processed-file listing failed with HTTPError. Both FASTQ mates are nevertheless listed for every run.",
+  "The series describes developmental-stage matching. Exact ages are unavailable for several controls, and age does not appear to be an intended comparison."
+ ]
+}

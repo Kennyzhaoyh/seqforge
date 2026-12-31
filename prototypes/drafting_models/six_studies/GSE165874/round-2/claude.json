@@ -1,0 +1,74 @@
+{
+ "points": [
+  {
+   "point": "P1",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "The records fill this field for each of the 9 libraries with 'treatment: Control', and the treatment protocol says that control samples were cultured in the same incubator without cyclic tensile strain. Treatment is the variable of the experiment, so it applies to its control arm and has a stated value. Reader X's not_applicable would drop that value."
+  },
+  {
+   "point": "P2",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "The record does say 'technical replicate: 1', but technical_replicate is not in the label list, and the list adds only labels that the study varied on purpose, such as age, sex or dose. A replicate number is an index of repeats under the same condition and not a condition that was varied. Reader X's quote is accurate, but the label is not asked for."
+  },
+  {
+   "point": "P3",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "The record does say 'technical replicate: 2', but this numbers a repeat of the same line and treatment. The label list adds only labels that the study varied on purpose, and a replicate index is not one. Reader Y's quote is accurate, but the label is not asked for."
+  },
+  {
+   "point": "P4",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "The record does say 'technical replicate: 3', but this numbers a repeat of the same line and treatment. The label list adds only labels that the study varied on purpose, and a replicate index is not one. Reader X's quote is accurate, but the label is not asked for."
+  },
+  {
+   "point": "P5",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "The record does say 'Sex: F', but the label list asks for sex only when the study varied it on purpose. The overall design names control against cyclic tensile strain in 3 individuals, and neither the summary nor the design compares the sexes. Sex here only follows from which individual the cell line NA18855 came from."
+  },
+  {
+   "point": "P6",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "The record does say 'Sex: M', but the label list asks for sex only when the study varied it on purpose. The design varies strain treatment and individual, and no passage names sex as a factor. The value only follows from the cell lines NA18856 and NA19160."
+  },
+  {
+   "point": "P7",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "The record does say 'Sex: pooled male and female', but this only describes which cell lines share the GEM well. The label list asks for sex only when the study varied it on purpose, and the summary and design name strain treatment and individual, not sex."
+  }
+ ]
+}

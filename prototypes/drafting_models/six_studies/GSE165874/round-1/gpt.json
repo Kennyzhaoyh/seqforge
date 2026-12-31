@@ -1,0 +1,1273 @@
+{
+ "study": "GSE165874",
+ "groups": [
+  {
+   "name": "Bulk RNA-seq of individual chondrogenic cell lines",
+   "libraries": [
+    {
+     "id": "GSM5051891",
+     "samples": [
+      "GSM5051891"
+     ]
+    },
+    {
+     "id": "GSM5051892",
+     "samples": [
+      "GSM5051892"
+     ]
+    },
+    {
+     "id": "GSM5051893",
+     "samples": [
+      "GSM5051893"
+     ]
+    },
+    {
+     "id": "GSM5051894",
+     "samples": [
+      "GSM5051894"
+     ]
+    },
+    {
+     "id": "GSM5051895",
+     "samples": [
+      "GSM5051895"
+     ]
+    },
+    {
+     "id": "GSM5051896",
+     "samples": [
+      "GSM5051896"
+     ]
+    },
+    {
+     "id": "GSM5051897",
+     "samples": [
+      "GSM5051897"
+     ]
+    },
+    {
+     "id": "GSM5051898",
+     "samples": [
+      "GSM5051898"
+     ]
+    },
+    {
+     "id": "GSM5051899",
+     "samples": [
+      "GSM5051899"
+     ]
+    },
+    {
+     "id": "GSM5051900",
+     "samples": [
+      "GSM5051900"
+     ]
+    },
+    {
+     "id": "GSM5051901",
+     "samples": [
+      "GSM5051901"
+     ]
+    },
+    {
+     "id": "GSM5051902",
+     "samples": [
+      "GSM5051902"
+     ]
+    },
+    {
+     "id": "GSM5051903",
+     "samples": [
+      "GSM5051903"
+     ]
+    },
+    {
+     "id": "GSM5051904",
+     "samples": [
+      "GSM5051904"
+     ]
+    },
+    {
+     "id": "GSM5051905",
+     "samples": [
+      "GSM5051905"
+     ]
+    },
+    {
+     "id": "GSM5051906",
+     "samples": [
+      "GSM5051906"
+     ]
+    },
+    {
+     "id": "GSM5051907",
+     "samples": [
+      "GSM5051907"
+     ]
+    },
+    {
+     "id": "GSM5051908",
+     "samples": [
+      "GSM5051908"
+     ]
+    }
+   ],
+   "verdict": "process",
+   "reasons": [],
+   "why": "These are ordinary human bulk RNA-seq libraries prepared with TruSeq from cultured cells, with a separate library for each cell line, treatment and replicate. The support list accepts this assay and species.",
+   "facts": [
+    {
+     "label": "species",
+     "libraries": null,
+     "status": "quoted",
+     "text": "Homo sapiens",
+     "term": "Homo sapiens",
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_organism_ch1",
+       "quote": "Homo sapiens"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "assay",
+     "libraries": null,
+     "status": "quoted",
+     "text": "RNA-Seq",
+     "term": null,
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_library_strategy",
+       "quote": "RNA-Seq"
+      },
+      {
+       "source": "GSM5051891",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "Illumina TruSeq RNA Sample Preparation Kit v2 (RS-122-2001 & -2002, Illumina)"
+      },
+      {
+       "source": "GSE165874",
+       "field": "Series_overall_design",
+       "quote": "Three replicates of three individuals were conducted, with bulk RNA sequencing conducted from samples from each replicate and single cell RNA sequencing conducted for one of the three replicates."
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "rna_type",
+     "libraries": null,
+     "status": "quoted",
+     "text": "total RNA",
+     "term": "whole_cell",
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_molecule_ch1",
+       "quote": "total RNA"
+      },
+      {
+       "source": "GSM5051891",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "RNA was extracted from cells following CTS or control treatments using the ZR-Duet™ DNA/RNA MiniPrep kit (Zymo D7001)."
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "other_species",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": null
+    },
+    {
+     "label": "sample_mark",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The shared Demuxlet description concerns single-cell droplets. The bulk records identify individual cell lines, treatments and replicates separately."
+    },
+    {
+     "label": "parental_copies",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": null
+    },
+    {
+     "label": "read_missing",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "Every bulk run lists a deposited R1 FASTQ and mean read lengths of 50,0. Nothing establishes that another read is required for these bulk libraries."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM5051891"
+     ],
+     "status": "quoted",
+     "text": "NA18855 Control Replicate 1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051891",
+       "field": "Sample_title",
+       "quote": "NA18855 Control Replicate 1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM5051892"
+     ],
+     "status": "quoted",
+     "text": "NA18855 Control Replicate 2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051892",
+       "field": "Sample_title",
+       "quote": "NA18855 Control Replicate 2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM5051893"
+     ],
+     "status": "quoted",
+     "text": "NA18855 Control Replicate 3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051893",
+       "field": "Sample_title",
+       "quote": "NA18855 Control Replicate 3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM5051894"
+     ],
+     "status": "quoted",
+     "text": "NA18855 Strain Replicate 1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051894",
+       "field": "Sample_title",
+       "quote": "NA18855 Strain Replicate 1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM5051895"
+     ],
+     "status": "quoted",
+     "text": "NA18855 Strain Replicate 2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051895",
+       "field": "Sample_title",
+       "quote": "NA18855 Strain Replicate 2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM5051896"
+     ],
+     "status": "quoted",
+     "text": "NA18855 Strain Replicate 3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051896",
+       "field": "Sample_title",
+       "quote": "NA18855 Strain Replicate 3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM5051897"
+     ],
+     "status": "quoted",
+     "text": "NA18856 Control Replicate 1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051897",
+       "field": "Sample_title",
+       "quote": "NA18856 Control Replicate 1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM5051898"
+     ],
+     "status": "quoted",
+     "text": "NA18856 Control Replicate 2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051898",
+       "field": "Sample_title",
+       "quote": "NA18856 Control Replicate 2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM5051899"
+     ],
+     "status": "quoted",
+     "text": "NA18856 Control Replicate 3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051899",
+       "field": "Sample_title",
+       "quote": "NA18856 Control Replicate 3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM5051900"
+     ],
+     "status": "quoted",
+     "text": "NA18856 Strain Replicate 1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051900",
+       "field": "Sample_title",
+       "quote": "NA18856 Strain Replicate 1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM5051901"
+     ],
+     "status": "quoted",
+     "text": "NA18856 Strain Replicate 2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051901",
+       "field": "Sample_title",
+       "quote": "NA18856 Strain Replicate 2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM5051902"
+     ],
+     "status": "quoted",
+     "text": "NA18856 Strain Replicate 3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051902",
+       "field": "Sample_title",
+       "quote": "NA18856 Strain Replicate 3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM5051903"
+     ],
+     "status": "quoted",
+     "text": "NA19160 Control Replicate 1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051903",
+       "field": "Sample_title",
+       "quote": "NA19160 Control Replicate 1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM5051904"
+     ],
+     "status": "quoted",
+     "text": "NA19160 Control Replicate 2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051904",
+       "field": "Sample_title",
+       "quote": "NA19160 Control Replicate 2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM5051905"
+     ],
+     "status": "quoted",
+     "text": "NA19160 Control Replicate 3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051905",
+       "field": "Sample_title",
+       "quote": "NA19160 Control Replicate 3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM5051906"
+     ],
+     "status": "quoted",
+     "text": "NA19160 Strain Replicate 1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051906",
+       "field": "Sample_title",
+       "quote": "NA19160 Strain Replicate 1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM5051907"
+     ],
+     "status": "quoted",
+     "text": "NA19160 Strain Replicate 2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051907",
+       "field": "Sample_title",
+       "quote": "NA19160 Strain Replicate 2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM5051908"
+     ],
+     "status": "quoted",
+     "text": "NA19160 Strain Replicate 3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051908",
+       "field": "Sample_title",
+       "quote": "NA19160 Strain Replicate 3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "donor",
+     "libraries": [
+      "GSM5051891",
+      "GSM5051892",
+      "GSM5051893",
+      "GSM5051894",
+      "GSM5051895",
+      "GSM5051896"
+     ],
+     "status": "inferred",
+     "text": "NA18855",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051891",
+       "field": "Sample_characteristics_ch1",
+       "quote": "cell line: NA18855"
+      },
+      {
+       "source": "GSE165874",
+       "field": "Series_overall_design",
+       "quote": "We collected RNA-seq data from iPSC-derived chondrogenic cells under control conditions and following cyclic tensile strain in 3 individuals."
+      }
+     ],
+     "note": "The three cell-line identifiers correspond to the three individuals in the replicated design. NA18855 identifies this donor through the derived line."
+    },
+    {
+     "label": "donor",
+     "libraries": [
+      "GSM5051897",
+      "GSM5051898",
+      "GSM5051899",
+      "GSM5051900",
+      "GSM5051901",
+      "GSM5051902"
+     ],
+     "status": "inferred",
+     "text": "NA18856",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051897",
+       "field": "Sample_characteristics_ch1",
+       "quote": "cell line: NA18856"
+      },
+      {
+       "source": "GSE165874",
+       "field": "Series_overall_design",
+       "quote": "We collected RNA-seq data from iPSC-derived chondrogenic cells under control conditions and following cyclic tensile strain in 3 individuals."
+      }
+     ],
+     "note": "The three cell-line identifiers correspond to the three individuals in the replicated design. NA18856 identifies this donor through the derived line."
+    },
+    {
+     "label": "donor",
+     "libraries": [
+      "GSM5051903",
+      "GSM5051904",
+      "GSM5051905",
+      "GSM5051906",
+      "GSM5051907",
+      "GSM5051908"
+     ],
+     "status": "inferred",
+     "text": "NA19160",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051903",
+       "field": "Sample_characteristics_ch1",
+       "quote": "cell line: NA19160"
+      },
+      {
+       "source": "GSE165874",
+       "field": "Series_overall_design",
+       "quote": "We collected RNA-seq data from iPSC-derived chondrogenic cells under control conditions and following cyclic tensile strain in 3 individuals."
+      }
+     ],
+     "note": "The three cell-line identifiers correspond to the three individuals in the replicated design. NA19160 identifies this donor through the derived line."
+    },
+    {
+     "label": "tissue",
+     "libraries": null,
+     "status": "not_applicable",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The sequenced material was differentiated cell culture."
+    },
+    {
+     "label": "cell_type",
+     "libraries": null,
+     "status": "quoted",
+     "text": "iPSC-derived chondrogenic cells",
+     "term": null,
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_source_name_ch1",
+       "quote": "iPSC-derived chondrogenic cells"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "cell_line",
+     "libraries": [
+      "GSM5051891",
+      "GSM5051892",
+      "GSM5051893",
+      "GSM5051894",
+      "GSM5051895",
+      "GSM5051896"
+     ],
+     "status": "quoted",
+     "text": "NA18855",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051891",
+       "field": "Sample_characteristics_ch1",
+       "quote": "cell line: NA18855"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "cell_line",
+     "libraries": [
+      "GSM5051897",
+      "GSM5051898",
+      "GSM5051899",
+      "GSM5051900",
+      "GSM5051901",
+      "GSM5051902"
+     ],
+     "status": "quoted",
+     "text": "NA18856",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051897",
+       "field": "Sample_characteristics_ch1",
+       "quote": "cell line: NA18856"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "cell_line",
+     "libraries": [
+      "GSM5051903",
+      "GSM5051904",
+      "GSM5051905",
+      "GSM5051906",
+      "GSM5051907",
+      "GSM5051908"
+     ],
+     "status": "quoted",
+     "text": "NA19160",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051903",
+       "field": "Sample_characteristics_ch1",
+       "quote": "cell line: NA19160"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "treatment",
+     "libraries": [
+      "GSM5051891",
+      "GSM5051892",
+      "GSM5051893",
+      "GSM5051897",
+      "GSM5051898",
+      "GSM5051899",
+      "GSM5051903",
+      "GSM5051904",
+      "GSM5051905"
+     ],
+     "status": "quoted",
+     "text": "Control",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051891",
+       "field": "Sample_characteristics_ch1",
+       "quote": "treatment: Control"
+      },
+      {
+       "source": "each_sample",
+       "field": "Sample_treatment_protocol_ch1",
+       "quote": "Control samples were cultured in the same incubator without cyclic tensile strain."
+      }
+     ],
+     "note": "This is the explicitly designated control condition of the strain experiment."
+    },
+    {
+     "label": "treatment",
+     "libraries": [
+      "GSM5051894",
+      "GSM5051895",
+      "GSM5051896",
+      "GSM5051900",
+      "GSM5051901",
+      "GSM5051902",
+      "GSM5051906",
+      "GSM5051907",
+      "GSM5051908"
+     ],
+     "status": "quoted",
+     "text": "Cyclic Tensile Strain",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051894",
+       "field": "Sample_characteristics_ch1",
+       "quote": "treatment: Cyclic Tensile Strain"
+      },
+      {
+       "source": "each_sample",
+       "field": "Sample_treatment_protocol_ch1",
+       "quote": "Specifically, 2.5% elongation (15kPa) of CTS was applied to the cells at a rate of 0.5 Hz for 24 hours."
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "technical_replicate",
+     "libraries": [
+      "GSM5051891",
+      "GSM5051894",
+      "GSM5051897",
+      "GSM5051900",
+      "GSM5051903",
+      "GSM5051906"
+     ],
+     "status": "quoted",
+     "text": "1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051891",
+       "field": "Sample_characteristics_ch1",
+       "quote": "technical replicate: 1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "technical_replicate",
+     "libraries": [
+      "GSM5051892",
+      "GSM5051895",
+      "GSM5051898",
+      "GSM5051901",
+      "GSM5051904",
+      "GSM5051907"
+     ],
+     "status": "quoted",
+     "text": "2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051892",
+       "field": "Sample_characteristics_ch1",
+       "quote": "technical replicate: 2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "technical_replicate",
+     "libraries": [
+      "GSM5051893",
+      "GSM5051896",
+      "GSM5051899",
+      "GSM5051902",
+      "GSM5051905",
+      "GSM5051908"
+     ],
+     "status": "quoted",
+     "text": "3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051893",
+       "field": "Sample_characteristics_ch1",
+       "quote": "technical replicate: 3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "sex",
+     "libraries": [
+      "GSM5051891",
+      "GSM5051892",
+      "GSM5051893",
+      "GSM5051894",
+      "GSM5051895",
+      "GSM5051896"
+     ],
+     "status": "quoted",
+     "text": "F",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051891",
+       "field": "Sample_characteristics_ch1",
+       "quote": "Sex: F"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "sex",
+     "libraries": [
+      "GSM5051897",
+      "GSM5051898",
+      "GSM5051899",
+      "GSM5051900",
+      "GSM5051901",
+      "GSM5051902",
+      "GSM5051903",
+      "GSM5051904",
+      "GSM5051905",
+      "GSM5051906",
+      "GSM5051907",
+      "GSM5051908"
+     ],
+     "status": "quoted",
+     "text": "M",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051897",
+       "field": "Sample_characteristics_ch1",
+       "quote": "Sex: M"
+      }
+     ],
+     "note": null
+    }
+   ]
+  },
+  {
+   "name": "Multiplexed 10x Chromium single-cell gene expression",
+   "libraries": [
+    {
+     "id": "GSM5051909",
+     "samples": [
+      "GSM5051909"
+     ]
+    },
+    {
+     "id": "GSM5051910",
+     "samples": [
+      "GSM5051910"
+     ]
+    }
+   ],
+   "verdict": "refuse",
+   "reasons": [
+    {
+     "word": "mark_in_genotype",
+     "name": null
+    }
+   ],
+   "why": "Each GEM well combines cells from multiple individuals under different treatment conditions. The study uses Demuxlet and donor genotypes to recover sample identity, which the standard pipeline cannot preserve.",
+   "facts": [
+    {
+     "label": "species",
+     "libraries": null,
+     "status": "quoted",
+     "text": "Homo sapiens",
+     "term": "Homo sapiens",
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_organism_ch1",
+       "quote": "Homo sapiens"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "assay",
+     "libraries": null,
+     "status": "quoted",
+     "text": "10x Genomics Chromium Single Cell",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051909",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "Single cell cDNA libraries were established following the 10x Genomics Chromium Single Cell protocol."
+      },
+      {
+       "source": "GSM5051909",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "In brief, the RNA of the captured cells was released by lysis, barcoded via a reverse transcription process, and amplified to produce a gene expression library."
+      }
+     ],
+     "note": "The records identify Chromium single-cell gene expression without specifying the end chemistry or kit version. Genotype multiplexing determines the verdict regardless of that distinction."
+    },
+    {
+     "label": "rna_type",
+     "libraries": null,
+     "status": "quoted",
+     "text": "total RNA",
+     "term": "whole_cell",
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_molecule_ch1",
+       "quote": "total RNA"
+      },
+      {
+       "source": "GSM5051909",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "In brief, the RNA of the captured cells was released by lysis, barcoded via a reverse transcription process, and amplified to produce a gene expression library."
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "other_species",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": null
+    },
+    {
+     "label": "sample_mark",
+     "libraries": null,
+     "status": "quoted",
+     "text": "Demuxlet was used to deconvolute sample identity of individual cell droplets and detect multiplets in multiplexed samples with default parameters.",
+     "term": "genotype",
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_data_processing",
+       "quote": "Demuxlet was used to deconvolute sample identity of individual cell droplets and detect multiplets in multiplexed samples with default parameters."
+      },
+      {
+       "source": "each_sample",
+       "field": "Sample_data_processing",
+       "quote": "Previously collected and imputed genotype data for the three Yoruba individuals from the HapMap and 1000 Genomes Project were used as input for demuxlet to generate the demuxlet.best files."
+      },
+      {
+       "source": "GSM5051909",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "One GEM well of a Chromium single cell chip was used targeting a collection of 5000 cells contained NA19160 control, NA18856 control, and NA18855 strain-treatment cells combined in equal proportions."
+      },
+      {
+       "source": "GSM5051910",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "One GEM well of a Chromium single cell chip was used targeting a collection of 5000 cells contained NA19160 strain-treatment and NA18855 control cells in equal proportions."
+      },
+      {
+       "source": "files",
+       "field": "Name",
+       "quote": "GSM5051909_ANT1_demuxlet.best.txt.gz"
+      },
+      {
+       "source": "files",
+       "field": "Name",
+       "quote": "GSM5051910_ANT2_demuxlet.best.txt.gz"
+      }
+     ],
+     "note": "Each well contains a different treatment assignment for each contributing donor. Genotype identifies the donor and thereby the treatment within that well."
+    },
+    {
+     "label": "parental_copies",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The reported genotype analysis assigns cells to individuals. No source describes separate expression counts for parental copies."
+    },
+    {
+     "label": "read_missing",
+     "libraries": null,
+     "status": "none",
+     "text": null,
+     "term": null,
+     "passages": [
+      {
+       "source": "SRR13600604",
+       "field": "mean_read_lengths",
+       "quote": "8,28,100"
+      },
+      {
+       "source": "SRR13600604",
+       "field": "deposited_files",
+       "quote": "YG-AH-2S-ANT-1_S1_L008_I1_001.fastq.gz (1271 MB); YG-AH-2S-ANT-1_S1_L008_R1_001.fastq.gz (3982 MB); YG-AH-2S-ANT-1_S1_L008_R2_001.fastq.gz (14803 MB)"
+      },
+      {
+       "source": "SRR13600605",
+       "field": "mean_read_lengths",
+       "quote": "8,28,100"
+      },
+      {
+       "source": "SRR13600605",
+       "field": "deposited_files",
+       "quote": "YG-AH-2S-ANT-2_S2_L008_I1_001.fastq.gz (1247 MB); YG-AH-2S-ANT-2_S2_L008_R1_001.fastq.gz (3765 MB); YG-AH-2S-ANT-2_S2_L008_R2_001.fastq.gz (13813 MB)"
+      }
+     ],
+     "note": "The depositor supplied I1, R1 and R2 FASTQs for each well. The first-read previews show only the 100-base read."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM5051909"
+     ],
+     "status": "quoted",
+     "text": "Single Cell GEM well 1 (NA19160, NA18855, NA18856)",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051909",
+       "field": "Sample_title",
+       "quote": "Single Cell GEM well 1 (NA19160, NA18855, NA18856)"
+      },
+      {
+       "source": "GSM5051909",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "One GEM well of a Chromium single cell chip was used targeting a collection of 5000 cells contained NA19160 control, NA18856 control, and NA18855 strain-treatment cells combined in equal proportions."
+      }
+     ],
+     "note": "The library was made from this three-way pool."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM5051910"
+     ],
+     "status": "quoted",
+     "text": "Single Cell GEM well 2 (NA19160, NA18855)",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051910",
+       "field": "Sample_title",
+       "quote": "Single Cell GEM well 2 (NA19160, NA18855)"
+      },
+      {
+       "source": "GSM5051910",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "One GEM well of a Chromium single cell chip was used targeting a collection of 5000 cells contained NA19160 strain-treatment and NA18855 control cells in equal proportions."
+      }
+     ],
+     "note": "The library was made from this two-way pool."
+    },
+    {
+     "label": "donor",
+     "libraries": [
+      "GSM5051909"
+     ],
+     "status": "inferred",
+     "text": "NA19160, NA18855, NA18856",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051909",
+       "field": "Sample_characteristics_ch1",
+       "quote": "cell line: NA19160, NA18855, NA18856"
+      },
+      {
+       "source": "each_sample",
+       "field": "Sample_data_processing",
+       "quote": "Previously collected and imputed genotype data for the three Yoruba individuals from the HapMap and 1000 Genomes Project were used as input for demuxlet to generate the demuxlet.best files."
+      }
+     ],
+     "note": "The three named lines represent the three individuals whose genotypes distinguish cells in the study. All three contributed to this well."
+    },
+    {
+     "label": "donor",
+     "libraries": [
+      "GSM5051910"
+     ],
+     "status": "inferred",
+     "text": "NA19160, NA18855",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051910",
+       "field": "Sample_characteristics_ch1",
+       "quote": "cell line: NA19160, NA18855"
+      },
+      {
+       "source": "GSM5051910",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "One GEM well of a Chromium single cell chip was used targeting a collection of 5000 cells contained NA19160 strain-treatment and NA18855 control cells in equal proportions."
+      },
+      {
+       "source": "each_sample",
+       "field": "Sample_data_processing",
+       "quote": "Previously collected and imputed genotype data for the three Yoruba individuals from the HapMap and 1000 Genomes Project were used as input for demuxlet to generate the demuxlet.best files."
+      }
+     ],
+     "note": "The line identifiers identify the contributing individuals. The well-specific protocol limits this pool to two of the three study donors."
+    },
+    {
+     "label": "tissue",
+     "libraries": null,
+     "status": "not_applicable",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The sequenced material was differentiated cell culture."
+    },
+    {
+     "label": "cell_type",
+     "libraries": null,
+     "status": "quoted",
+     "text": "iPSC-derived chondrogenic cells",
+     "term": null,
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_source_name_ch1",
+       "quote": "iPSC-derived chondrogenic cells"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "cell_line",
+     "libraries": [
+      "GSM5051909"
+     ],
+     "status": "quoted",
+     "text": "NA19160, NA18855, NA18856",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051909",
+       "field": "Sample_characteristics_ch1",
+       "quote": "cell line: NA19160, NA18855, NA18856"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "cell_line",
+     "libraries": [
+      "GSM5051910"
+     ],
+     "status": "quoted",
+     "text": "NA19160, NA18855",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051910",
+       "field": "Sample_characteristics_ch1",
+       "quote": "cell line: NA19160, NA18855"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "treatment",
+     "libraries": null,
+     "status": "quoted",
+     "text": "Control, Cyclic Tensile Strain",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051909",
+       "field": "Sample_characteristics_ch1",
+       "quote": "treatment: Control, Cyclic Tensile Strain"
+      },
+      {
+       "source": "each_sample",
+       "field": "Sample_treatment_protocol_ch1",
+       "quote": "Specifically, 2.5% elongation (15kPa) of CTS was applied to the cells at a rate of 0.5 Hz for 24 hours."
+      },
+      {
+       "source": "each_sample",
+       "field": "Sample_treatment_protocol_ch1",
+       "quote": "Control samples were cultured in the same incubator without cyclic tensile strain."
+      },
+      {
+       "source": "GSM5051909",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "NA19160 control, NA18856 control, and NA18855 strain-treatment cells combined in equal proportions."
+      },
+      {
+       "source": "GSM5051910",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "NA19160 strain-treatment and NA18855 control cells in equal proportions."
+      }
+     ],
+     "note": "Both treatments occur in each well. Well 1 contains control NA19160 and NA18856 plus strained NA18855. Well 2 contains strained NA19160 plus control NA18855."
+    },
+    {
+     "label": "technical_replicate",
+     "libraries": null,
+     "status": "quoted",
+     "text": "1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051909",
+       "field": "Sample_characteristics_ch1",
+       "quote": "technical replicate: 1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "sex",
+     "libraries": null,
+     "status": "quoted",
+     "text": "pooled male and female",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM5051909",
+       "field": "Sample_characteristics_ch1",
+       "quote": "Sex: pooled male and female"
+      }
+     ],
+     "note": null
+    }
+   ]
+  }
+ ],
+ "varied": [
+  "assay",
+  "donor",
+  "cell_line",
+  "treatment",
+  "technical_replicate",
+  "sex"
+ ],
+ "doubts": [
+  "The Chromium records do not specify 3' versus 5' chemistry or the kit version. Both wells independently meet the genotype-multiplexing refusal rule.",
+  "The bulk SRA rows report two reads per spot with mean lengths 50,0 and only a deposited R1 file. The available previews support 50-base single-end data. Seven bulk runs returned URLError during preview, which does not establish a missing deposited read.",
+  "The records identify the bulk samples by line, treatment and technical replicate. They do not establish whether matching replicate-1 bulk and single-cell preparations shared physical aliquots. The two GEM pools therefore have their own biosample values.",
+  "The two GEM protocols list five donor-treatment combinations. Neither lists strain-treated NA18856 cells.",
+  "Donor identifiers are inferred from the cell-line identifiers and the three-individual design. Sex is recorded as a varying donor characteristic, although the series does not establish an independent experimental comparison by sex."
+ ]
+}

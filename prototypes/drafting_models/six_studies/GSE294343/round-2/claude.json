@@ -1,0 +1,74 @@
+{
+ "points": [
+  {
+   "point": "P1",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "Two answers give control rep1 as the donor and one gives unknown. The unknown answer rests on the series design line, which only says that there were controls. It overlooks that the titles separate rep from lib (rep1, lib01 to lib04), so rep is the level above the library, and that the deposited files of LGE and cortex both carry CTRL_15w. No record says outright that a rep is one fetus, and 'inferred' already says so."
+  },
+  {
+   "point": "P2",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "Two answers give control rep4 as the donor and one gives unknown. The unknown answer says nothing links the two regions, but the deposited file names of both the LGE and the cortex libraries carry the same id, TO_04, and both sets of titles say rep4. That supports an inferred donor, though no record states it outright."
+  },
+  {
+   "point": "P3",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "Two answers give control rep5 as the donor and one gives unknown. The unknown answer says nothing links the two regions, but the deposited file names of both the LGE and the cortex libraries carry the same id, CTRL_06, and both sets of titles say rep5. That supports an inferred donor, though no record states it outright."
+  },
+  {
+   "point": "P4",
+   "same_meaning": true,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "All three answers name the same single HD fetus as the source of both tissues. Series_summary says so directly ('a rare, anatomically intact human HD fetal brain'), so 'quoted' fits better than 'inferred'. 'hHD' is only the title's short label for the same fetus."
+  },
+  {
+   "point": "P5",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "Two answers give control rep2 as the donor and one gives unknown. The unknown answer argues from a missing link across the two regions, but rep2 has only cortex libraries, so no such link is needed. All four libraries share rep2 in the title and TO_02 in the deposited file names, which supports an inferred donor."
+  },
+  {
+   "point": "P6",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "Two answers give control rep3 as the donor and one gives unknown. The unknown answer argues from a missing link across the two regions, but rep3 has only cortex libraries, so no such link is needed. All four libraries share rep3 in the title and TO_03 in the deposited file names, which supports an inferred donor."
+  },
+  {
+   "point": "P7",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "Two answers give unknown and one gives not_applicable. The label does apply, because the libraries hold cells of fetal brain tissue, which have cell types. The records give only the tissue for each library and name no sorted or selected cell type. The RULE PAGE says that a missing label that the rule does not use is recorded as unknown. The neural progenitors in Series_summary are a finding of the analysis and not the content of a library."
+  }
+ ]
+}

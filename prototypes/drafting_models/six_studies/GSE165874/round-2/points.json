@@ -1,0 +1,338 @@
+[
+ {
+  "point": "P1",
+  "label": "treatment",
+  "deciding": false,
+  "libraries": [
+   "GSM5051891",
+   "GSM5051892",
+   "GSM5051893",
+   "GSM5051897",
+   "GSM5051898",
+   "GSM5051899",
+   "GSM5051903",
+   "GSM5051904",
+   "GSM5051905"
+  ],
+  "wording_only": true,
+  "said": {
+   "claude": {
+    "label": "treatment",
+    "libraries": [
+     "GSM5051891",
+     "GSM5051892",
+     "GSM5051893",
+     "GSM5051897",
+     "GSM5051898",
+     "GSM5051899",
+     "GSM5051903",
+     "GSM5051904",
+     "GSM5051905"
+    ],
+    "status": "quoted",
+    "text": "Control",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM5051891",
+      "field": "Sample_characteristics_ch1",
+      "quote": "treatment: Control"
+     }
+    ],
+    "note": "Cultured in the same incubator without cyclic tensile strain."
+   },
+   "gpt": {
+    "label": "treatment",
+    "libraries": [
+     "GSM5051891",
+     "GSM5051892",
+     "GSM5051893",
+     "GSM5051897",
+     "GSM5051898",
+     "GSM5051899",
+     "GSM5051903",
+     "GSM5051904",
+     "GSM5051905"
+    ],
+    "status": "quoted",
+    "text": "Control",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM5051891",
+      "field": "Sample_characteristics_ch1",
+      "quote": "treatment: Control"
+     },
+     {
+      "source": "each_sample",
+      "field": "Sample_treatment_protocol_ch1",
+      "quote": "Control samples were cultured in the same incubator without cyclic tensile strain."
+     }
+    ],
+    "note": "This is the explicitly designated control condition of the strain experiment."
+   },
+   "gemini": {
+    "label": "treatment",
+    "libraries": [
+     "GSM5051891",
+     "GSM5051892",
+     "GSM5051893",
+     "GSM5051897",
+     "GSM5051898",
+     "GSM5051899",
+     "GSM5051903",
+     "GSM5051904",
+     "GSM5051905"
+    ],
+    "note": null,
+    "passages": [],
+    "status": "not_applicable",
+    "term": null,
+    "text": null
+   }
+  }
+ },
+ {
+  "point": "P2",
+  "label": "technical_replicate",
+  "deciding": false,
+  "libraries": [
+   "GSM5051891",
+   "GSM5051894",
+   "GSM5051897",
+   "GSM5051900",
+   "GSM5051903",
+   "GSM5051906",
+   "GSM5051909",
+   "GSM5051910"
+  ],
+  "wording_only": false,
+  "said": {
+   "claude": null,
+   "gpt": {
+    "label": "technical_replicate",
+    "libraries": [
+     "GSM5051891",
+     "GSM5051894",
+     "GSM5051897",
+     "GSM5051900",
+     "GSM5051903",
+     "GSM5051906"
+    ],
+    "status": "quoted",
+    "text": "1",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM5051891",
+      "field": "Sample_characteristics_ch1",
+      "quote": "technical replicate: 1"
+     }
+    ],
+    "note": null
+   },
+   "gemini": null
+  }
+ },
+ {
+  "point": "P3",
+  "label": "technical_replicate",
+  "deciding": false,
+  "libraries": [
+   "GSM5051892",
+   "GSM5051895",
+   "GSM5051898",
+   "GSM5051901",
+   "GSM5051904",
+   "GSM5051907"
+  ],
+  "wording_only": false,
+  "said": {
+   "claude": null,
+   "gpt": {
+    "label": "technical_replicate",
+    "libraries": [
+     "GSM5051892",
+     "GSM5051895",
+     "GSM5051898",
+     "GSM5051901",
+     "GSM5051904",
+     "GSM5051907"
+    ],
+    "status": "quoted",
+    "text": "2",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM5051892",
+      "field": "Sample_characteristics_ch1",
+      "quote": "technical replicate: 2"
+     }
+    ],
+    "note": null
+   },
+   "gemini": null
+  }
+ },
+ {
+  "point": "P4",
+  "label": "technical_replicate",
+  "deciding": false,
+  "libraries": [
+   "GSM5051893",
+   "GSM5051896",
+   "GSM5051899",
+   "GSM5051902",
+   "GSM5051905",
+   "GSM5051908"
+  ],
+  "wording_only": false,
+  "said": {
+   "claude": null,
+   "gpt": {
+    "label": "technical_replicate",
+    "libraries": [
+     "GSM5051893",
+     "GSM5051896",
+     "GSM5051899",
+     "GSM5051902",
+     "GSM5051905",
+     "GSM5051908"
+    ],
+    "status": "quoted",
+    "text": "3",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM5051893",
+      "field": "Sample_characteristics_ch1",
+      "quote": "technical replicate: 3"
+     }
+    ],
+    "note": null
+   },
+   "gemini": null
+  }
+ },
+ {
+  "point": "P5",
+  "label": "sex",
+  "deciding": false,
+  "libraries": [
+   "GSM5051891",
+   "GSM5051892",
+   "GSM5051893",
+   "GSM5051894",
+   "GSM5051895",
+   "GSM5051896"
+  ],
+  "wording_only": false,
+  "said": {
+   "claude": null,
+   "gpt": {
+    "label": "sex",
+    "libraries": [
+     "GSM5051891",
+     "GSM5051892",
+     "GSM5051893",
+     "GSM5051894",
+     "GSM5051895",
+     "GSM5051896"
+    ],
+    "status": "quoted",
+    "text": "F",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM5051891",
+      "field": "Sample_characteristics_ch1",
+      "quote": "Sex: F"
+     }
+    ],
+    "note": null
+   },
+   "gemini": null
+  }
+ },
+ {
+  "point": "P6",
+  "label": "sex",
+  "deciding": false,
+  "libraries": [
+   "GSM5051897",
+   "GSM5051898",
+   "GSM5051899",
+   "GSM5051900",
+   "GSM5051901",
+   "GSM5051902",
+   "GSM5051903",
+   "GSM5051904",
+   "GSM5051905",
+   "GSM5051906",
+   "GSM5051907",
+   "GSM5051908"
+  ],
+  "wording_only": false,
+  "said": {
+   "claude": null,
+   "gpt": {
+    "label": "sex",
+    "libraries": [
+     "GSM5051897",
+     "GSM5051898",
+     "GSM5051899",
+     "GSM5051900",
+     "GSM5051901",
+     "GSM5051902",
+     "GSM5051903",
+     "GSM5051904",
+     "GSM5051905",
+     "GSM5051906",
+     "GSM5051907",
+     "GSM5051908"
+    ],
+    "status": "quoted",
+    "text": "M",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM5051897",
+      "field": "Sample_characteristics_ch1",
+      "quote": "Sex: M"
+     }
+    ],
+    "note": null
+   },
+   "gemini": null
+  }
+ },
+ {
+  "point": "P7",
+  "label": "sex",
+  "deciding": false,
+  "libraries": [
+   "GSM5051909",
+   "GSM5051910"
+  ],
+  "wording_only": false,
+  "said": {
+   "claude": null,
+   "gpt": {
+    "label": "sex",
+    "libraries": null,
+    "status": "quoted",
+    "text": "pooled male and female",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM5051909",
+      "field": "Sample_characteristics_ch1",
+      "quote": "Sex: pooled male and female"
+     }
+    ],
+    "note": null
+   },
+   "gemini": null
+  }
+ }
+]

@@ -1,0 +1,332 @@
+{
+ "study": "GSE280474",
+ "groups": [
+  {
+   "name": "5XFAD mouse whole-brain nuclei, 10x Chromium 3' v3.1 gene expression",
+   "libraries": [
+    {
+     "id": "GSM8598555",
+     "samples": [
+      "GSM8598555"
+     ]
+    },
+    {
+     "id": "GSM8598556",
+     "samples": [
+      "GSM8598556"
+     ]
+    },
+    {
+     "id": "GSM8598557",
+     "samples": [
+      "GSM8598557"
+     ]
+    },
+    {
+     "id": "GSM8598558",
+     "samples": [
+      "GSM8598558"
+     ]
+    }
+   ],
+   "verdict": "process",
+   "reasons": [],
+   "why": "The support list accepts Mus musculus nuclear RNA with 10x Chromium 3' gene expression v3.1. Each library represents one deliberately pooled sample from two mice, which the rule explicitly permits.",
+   "facts": [
+    {
+     "label": "species",
+     "libraries": null,
+     "status": "quoted",
+     "text": "Mus musculus",
+     "term": "Mus musculus",
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_organism_ch1",
+       "quote": "Mus musculus"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "assay",
+     "libraries": null,
+     "status": "quoted",
+     "text": "10X Genomics Chromium Next GEM Single Cell 3' Kit v3.1 (1000269)",
+     "term": null,
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "To prepare a cDNA library using the 10X Genomics Chromium Next GEM Single Cell 3' Kit v3.1 (1000269), the workflow typically involves the following key steps:"
+      },
+      {
+       "source": "pmid:41987289",
+       "field": "[Methods > Single-nucleus RNA sequencing analysis]",
+       "quote": "Single-nucleus gene expression data from mouse brain tissue were processed using Cell Ranger 7.1.0, with alignment to the mouse genome reference (refdata-gex-mm10-2020-A)."
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "rna_type",
+     "libraries": null,
+     "status": "quoted",
+     "text": "nuclear RNA",
+     "term": "nuclear",
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_molecule_ch1",
+       "quote": "nuclear RNA"
+      },
+      {
+       "source": "each_sample",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "Fresh mouse brains were cryopreserved using OCT and sectioned into slides. Nuclei were then isolated following the manufacturer's protocol using the 10X Genomics Chromium Nuclei Isolation Kit with RNase Inhibitor (1000494)."
+      }
+     ],
+     "note": "The extracellular vesicles were administered as treatment. The sequenced RNA came from isolated brain nuclei."
+    },
+    {
+     "label": "other_species",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": null
+    },
+    {
+     "label": "sample_mark",
+     "libraries": null,
+     "status": "none",
+     "text": "each sample pooled from 2 mice",
+     "term": null,
+     "passages": [
+      {
+       "source": "pmid:41987289",
+       "field": "[Results > Sustained PE overload induces T cell exhaustion]",
+       "quote": "H. uniform manifold approximation and projection (UMAP) plot of 37,559 cells across 7 combined clusters from female 5XFAD brains treated with engineered EVs. Each group (PElow-EVs and PEhigh-EVs) consists of 2 samples, with each sample pooled from 2 mice."
+      },
+      {
+       "source": "SRR31140176",
+       "field": "deposited_files",
+       "quote": "sample1_S5_R1_001.fastq.gz (3068 MB); sample1_S5_R2_001.fastq.gz (6802 MB)"
+      },
+      {
+       "source": "SRR31140175",
+       "field": "deposited_files",
+       "quote": "sample4_S6_R1_001.fastq.gz (2744 MB); sample4_S6_R2_001.fastq.gz (6037 MB)"
+      },
+      {
+       "source": "SRR31140174",
+       "field": "deposited_files",
+       "quote": "sample8_S7_R1_001.fastq.gz (3950 MB); sample8_S7_R2_001.fastq.gz (8757 MB)"
+      },
+      {
+       "source": "SRR31140173",
+       "field": "deposited_files",
+       "quote": "sample10_S8_R1_001.fastq.gz (4250 MB); sample10_S8_R2_001.fastq.gz (9419 MB)"
+      }
+     ],
+     "note": "The four experimental pools have separate deposited files. The authors treat each two-mouse pool as one sample."
+    },
+    {
+     "label": "parental_copies",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": null
+    },
+    {
+     "label": "read_missing",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "SRA lists both R1 and R2 for all four runs. The two unsuccessful first-read inspections do not establish an archive omission."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM8598555"
+     ],
+     "status": "quoted",
+     "text": "sample1; Mouse brain; PE-low; snRNAseq; replication 1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM8598555",
+       "field": "Sample_title",
+       "quote": "sample1; Mouse brain; PE-low; snRNAseq; replication 1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM8598556"
+     ],
+     "status": "quoted",
+     "text": "sample4; Mouse brain; PE-low; snRNAseq; replication 2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM8598556",
+       "field": "Sample_title",
+       "quote": "sample4; Mouse brain; PE-low; snRNAseq; replication 2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM8598557"
+     ],
+     "status": "quoted",
+     "text": "sample8; Mouse brain; PE-high; snRNAseq; replication 1",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM8598557",
+       "field": "Sample_title",
+       "quote": "sample8; Mouse brain; PE-high; snRNAseq; replication 1"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM8598558"
+     ],
+     "status": "quoted",
+     "text": "sample10; Mouse brain; PE-high; snRNAseq; replication 2",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM8598558",
+       "field": "Sample_title",
+       "quote": "sample10; Mouse brain; PE-high; snRNAseq; replication 2"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "donor",
+     "libraries": null,
+     "status": "unknown",
+     "text": null,
+     "term": null,
+     "passages": [
+      {
+       "source": "pmid:41987289",
+       "field": "[Results > Sustained PE overload induces T cell exhaustion]",
+       "quote": "H. uniform manifold approximation and projection (UMAP) plot of 37,559 cells across 7 combined clusters from female 5XFAD brains treated with engineered EVs. Each group (PElow-EVs and PEhigh-EVs) consists of 2 samples, with each sample pooled from 2 mice."
+      }
+     ],
+     "note": "Each sample contains material from two female 5XFAD mice. The sources give no individual animal identifiers."
+    },
+    {
+     "label": "tissue",
+     "libraries": null,
+     "status": "quoted",
+     "text": "Brain",
+     "term": null,
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_source_name_ch1",
+       "quote": "Brain"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "cell_type",
+     "libraries": null,
+     "status": "quoted",
+     "text": "whole brain nuclei",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM8598555",
+       "field": "Sample_characteristics_ch1",
+       "quote": "cell type: whole brain nuclei"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "cell_line",
+     "libraries": null,
+     "status": "not_applicable",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": null
+    },
+    {
+     "label": "treatment",
+     "libraries": [
+      "GSM8598555",
+      "GSM8598556"
+     ],
+     "status": "quoted",
+     "text": "PE-low EVs",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM8598555",
+       "field": "Sample_characteristics_ch1",
+       "quote": "treatment: PE-low EVs"
+      },
+      {
+       "source": "pmid:41987289",
+       "field": "[Methods > Single-nucleus RNA sequencing analysis]",
+       "quote": "Freshly collected 5XFAD mouse brains treated with PElow-EVs and PEhigh-EVs were preserved in OCT at −80 °C."
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "treatment",
+     "libraries": [
+      "GSM8598557",
+      "GSM8598558"
+     ],
+     "status": "quoted",
+     "text": "PE-high EVs",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM8598557",
+       "field": "Sample_characteristics_ch1",
+       "quote": "treatment: PE-high EVs"
+      },
+      {
+       "source": "pmid:41987289",
+       "field": "[Methods > Single-nucleus RNA sequencing analysis]",
+       "quote": "Freshly collected 5XFAD mouse brains treated with PElow-EVs and PEhigh-EVs were preserved in OCT at −80 °C."
+      }
+     ],
+     "note": null
+    }
+   ]
+  }
+ ],
+ "varied": [
+  "treatment"
+ ],
+ "doubts": [
+  "Figure 6H establishes two female 5XFAD mice per pooled sample, but individual mouse identities are unavailable.",
+  "First-read inspection failed with URLError for SRR31140174 and SRR31140173. Both runs list two reads per spot and deposited R1 and R2 files, so there is no evidence of a missing required read.",
+  "The Series design mentions PBS alongside the EV treatments. All four deposited Samples and the paper's sequencing methods identify only the PE-low and PE-high EV groups."
+ ]
+}

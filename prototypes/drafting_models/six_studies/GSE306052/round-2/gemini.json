@@ -1,0 +1,302 @@
+{
+ "points": [
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P1",
+   "reason": "GSE306052 Series_overall_design explicitly states that cells were collected for both ATAC-seq and CUT&Tag, and the each_sample block pastes shared boilerplate for both assays (including both library prep kits in Sample_extract_protocol_ch1 and 'Library strategy: CUT&Tag' in Sample_data_processing) onto all 46 Samples in the series while setting Sample_library_strategy to OTHER. As LABELS notes for shared protocol text across libraries of one experiment, the sample-specific fields identify each library: Sample_title ('ATAC_CD8T_...'), Sample_description ('Library name: ATAC_CD8T_...'), SRA deposited_files ('ATAC_CD8T_...fastq.gz'), and the 6h stimulation timepoint with three replicates matching pmid:42758848 [MATERIALS AND METHODS > ATAC-seq and computational analysis] all unambiguously identify GSM9192130-GSM9192141 as ATAC-seq rather than a genuine sample-level contradiction.",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "change",
+   "passages": [
+    {
+     "field": "Sample_extract_protocol_ch1",
+     "quote": "The sorted naïve T cells were stimulated with anti-CD3 and anti-CD28 antibodies (Abs) for 6 or 24 h.",
+     "source": "each_sample"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_0h_H2AZ-cKO_rep1",
+     "source": "GSM9192130"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_0h_H2AZ-cKO_rep2",
+     "source": "GSM9192131"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_0h_H2AZ-cKO_rep3",
+     "source": "GSM9192132"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_0h_WT_rep1",
+     "source": "GSM9192133"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_0h_WT_rep2",
+     "source": "GSM9192134"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_0h_WT_rep3",
+     "source": "GSM9192135"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K27ac-CUTandTag_CD8_0h_H2AZ-cKO_rep1",
+     "source": "GSM9192142"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K27ac-CUTandTag_CD8_0h_H2AZ-cKO_rep2",
+     "source": "GSM9192143"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K27ac-CUTandTag_CD8_0h_N-IgG-Ctr",
+     "source": "GSM9192144"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K27ac-CUTandTag_CD8_0h_WT_rep1",
+     "source": "GSM9192145"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K27ac-CUTandTag_CD8_0h_WT_rep2",
+     "source": "GSM9192146"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K27me3-CUTandTag_CD8_0h_H2AZ-cKO_rep1",
+     "source": "GSM9192152"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K27me3-CUTandTag_CD8_0h_H2AZ-cKO_rep2",
+     "source": "GSM9192153"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K27me3-CUTandTag_CD8_0h_WT_rep1",
+     "source": "GSM9192154"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K27me3-CUTandTag_CD8_0h_WT_rep2",
+     "source": "GSM9192155"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K4me3-CUTandTag_CD8_0h_H2AZ-cKO_rep1",
+     "source": "GSM9192158"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K4me3-CUTandTag_CD8_0h_H2AZ-cKO_rep2",
+     "source": "GSM9192159"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K4me3-CUTandTag_CD8_0h_IgG-Ctr",
+     "source": "GSM9192160"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K4me3-CUTandTag_CD8_0h_WT_rep1",
+     "source": "GSM9192161"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K4me3-CUTandTag_CD8_0h_WT_rep2",
+     "source": "GSM9192162"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "PolIIS5P-CUTandTag_0h-H2AZKO_rep1",
+     "source": "GSM9192168"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "PolIIS5P-CUTandTag_0h-H2AZKO_rep2",
+     "source": "GSM9192169"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "PolIIS5P-CUTandTag_0h-WT_rep1",
+     "source": "GSM9192170"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "PolIIS5P-CUTandTag_0h-WT_rep2",
+     "source": "GSM9192171"
+    }
+   ],
+   "point": "P2",
+   "reason": "In the first round I recorded stimulation state only under treatment ('unstimulated') and overlooked the LABELS instruction to include 'any other label that the study varied on purpose, such as age, sex, genotype, strain, disease, time or dose', together with the explicit '0h' stimulation timepoint in each of these 24 Sample_title values contrasting with 6h and 24h in Sample_extract_protocol_ch1.",
+   "same_meaning": false,
+   "status": "quoted",
+   "term": null,
+   "text": "0h"
+  },
+  {
+   "decision": "change",
+   "passages": [
+    {
+     "field": "Sample_extract_protocol_ch1",
+     "quote": "The sorted naïve T cells were stimulated with anti-CD3 and anti-CD28 antibodies (Abs) for 6 or 24 h.",
+     "source": "each_sample"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_6h_H2AZ-cKO_rep1",
+     "source": "GSM9192136"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_6h_H2AZ-cKO_rep2",
+     "source": "GSM9192137"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_6h_H2AZ-cKO_rep3",
+     "source": "GSM9192138"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_6h_WT_rep1",
+     "source": "GSM9192139"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_6h_WT_rep2",
+     "source": "GSM9192140"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_6h_WT_rep3",
+     "source": "GSM9192141"
+    }
+   ],
+   "point": "P3",
+   "reason": "In the first round I recorded the 6h stimulation duration only inside treatment ('anti-CD3/CD28_6h') and overlooked the LABELS instruction to include 'any other label that the study varied on purpose, such as age, sex, genotype, strain, disease, time or dose', together with the explicit '6h' stimulation timepoint in Sample_title for GSM9192136-GSM9192141 and Sample_extract_protocol_ch1 ('stimulated with anti-CD3 and anti-CD28 antibodies (Abs) for 6 or 24 h').",
+   "same_meaning": false,
+   "status": "quoted",
+   "term": null,
+   "text": "6h"
+  },
+  {
+   "decision": "change",
+   "passages": [
+    {
+     "field": "Sample_extract_protocol_ch1",
+     "quote": "The sorted naïve T cells were stimulated with anti-CD3 and anti-CD28 antibodies (Abs) for 6 or 24 h.",
+     "source": "each_sample"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K27ac-CUTandTag_CD8_24h_H2AZ-cKO_rep1",
+     "source": "GSM9192147"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K27ac-CUTandTag_CD8_24h_H2AZ-cKO_rep2",
+     "source": "GSM9192148"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K27ac-CUTandTag_CD8_24h_IgG-Ctr",
+     "source": "GSM9192149"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K27ac-CUTandTag_CD8_24h_WT_rep1",
+     "source": "GSM9192150"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K27ac-CUTandTag_CD8_24h_WT_rep2",
+     "source": "GSM9192151"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K27me3-CUTandTag_CD8_24h_H2AZ-cKO",
+     "source": "GSM9192156"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K27me3-CUTandTag_CD8_24h_WT",
+     "source": "GSM9192157"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K4me3-CUTandTag_CD8_24h_H2AZ-cKO_rep1",
+     "source": "GSM9192163"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K4me3-CUTandTag_CD8_24h_H2AZ-cKO_rep2",
+     "source": "GSM9192164"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K4me3-CUTandTag_CD8_24h_IgG-Ctr",
+     "source": "GSM9192165"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K4me3-CUTandTag_CD8_24h_WT_rep1",
+     "source": "GSM9192166"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "H3K4me3-CUTandTag_CD8_24h_WT_rep2",
+     "source": "GSM9192167"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "PolIIS5P-CUTandTag_24h-H2AZKO_rep1",
+     "source": "GSM9192172"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "PolIIS5P-CUTandTag_24h-H2AZKO_rep2",
+     "source": "GSM9192173"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "PolIIS5P-CUTandTag_24h-WT_rep1",
+     "source": "GSM9192174"
+    },
+    {
+     "field": "Sample_title",
+     "quote": "PolIIS5P-CUTandTag_24h-WT_rep2",
+     "source": "GSM9192175"
+    }
+   ],
+   "point": "P4",
+   "reason": "In the first round I recorded the 24h stimulation duration only inside treatment ('anti-CD3/CD28_24h') and overlooked the LABELS instruction to include 'any other label that the study varied on purpose, such as age, sex, genotype, strain, disease, time or dose', together with the explicit '24h' stimulation timepoint in Sample_title across all 16 libraries and Sample_extract_protocol_ch1 ('stimulated with anti-CD3 and anti-CD28 antibodies (Abs) for 6 or 24 h').",
+   "same_meaning": false,
+   "status": "quoted",
+   "term": null,
+   "text": "24h"
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P5",
+   "reason": "'PolII S5P' and 'PolIIS5P' refer to the exact same pull-down target (RNA polymerase II phosphorylated at serine 5 of its CTD repeat). 'PolII S5P' stands because it quotes the properly spaced prose spelling in each_sample Sample_extract_protocol_ch1 ('PolII S5P antibody'), whereas 'PolIIS5P' in Sample_title simply omits spaces to form an identifier token (just as Sample_title writes 'CUTandTag' for CUT&Tag and 'H2AZKO' for H2AZ-cKO).",
+   "same_meaning": true,
+   "status": null,
+   "term": null,
+   "text": null
+  }
+ ]
+}

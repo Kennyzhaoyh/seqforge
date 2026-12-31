@@ -1,0 +1,74 @@
+{
+ "points": [
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P1",
+   "reason": "LABELS defines `treatment` strictly as \"what was applied to the sample: a drug, a diet, a vector, an infection or a procedure\". Although `Sample_characteristics_ch1` writes `treatment: Control`, `each_sample` `Sample_treatment_protocol_ch1` states that \"Control samples were cultured in the same incubator without cyclic tensile strain.\" Because no drug, diet, vector, infection, or procedure (nor any vehicle or sham procedure) was applied to these nine untreated samples, `'Control'` denotes the absence of treatment rather than something applied to the sample, so `not_applicable` stands.",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P2",
+   "reason": "`technical_replicate` is not one of the 15 fixed labels in LABELS, which adds only \"any other label that the study varied on purpose, such as `age`, `sex`, `genotype`, `strain`, `disease`, `time` or `dose`\". Replicate numbers (`1`, `2`, `3`) index repeated runs held under identical conditions (`Series_overall_design`: \"Three replicates of three individuals were conducted\") to measure technical variance rather than an experimental condition varied on purpose, and sample identity is already captured in `biosample`.",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P3",
+   "reason": "`technical_replicate` is not one of the 15 fixed labels in LABELS, which adds only \"any other label that the study varied on purpose, such as `age`, `sex`, `genotype`, `strain`, `disease`, `time` or `dose`\". Technical replicate `2` marks a repeat under identical growth, differentiation, and treatment protocols rather than a variable that the study varied on purpose, and individual samples are already distinguished by `biosample`.",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P4",
+   "reason": "`technical_replicate` is not one of the 15 fixed labels in LABELS, which adds only \"any other label that the study varied on purpose, such as `age`, `sex`, `genotype`, `strain`, `disease`, `time` or `dose`\". Technical replicate `3` marks a repeat under identical growth, differentiation, and treatment protocols rather than a variable that the study varied on purpose, and individual samples are already distinguished by `biosample`.",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P5",
+   "reason": "`sex` is not one of the 15 fixed labels in LABELS and is added only when the study varied it on purpose. In GSE165874 (`Series_title`, `Series_summary`, `Series_overall_design`), the study tests cyclic tensile strain across three HapMap/1000 Genomes individuals (`NA18855`, `NA18856`, `NA19160` — one female and two males), never mentions sex, and pools male and female lines together in both single-cell libraries. `Sex: F` is an incidental donor characteristic of `NA18855`, not a factor varied on purpose.",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P6",
+   "reason": "`sex` is not one of the 15 fixed labels in LABELS and is added only when the study varied it on purpose. In GSE165874 (`Series_title`, `Series_summary`, `Series_overall_design`), the study tests cyclic tensile strain across three human individuals (one female and two males) with no sex-based design or comparison, and pools male and female cells in the single-cell libraries. `Sex: M` is an incidental donor characteristic of `NA18856` and `NA19160`, not a factor varied on purpose.",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P7",
+   "reason": "`sex` is not one of the 15 fixed labels in LABELS and is added only when the study varied it on purpose. Sex is never mentioned in `Series_title`, `Series_summary`, or `Series_overall_design`, and pooling male and female donor lines into the same GEM wells (`GSM5051909`, `GSM5051910`) further shows that sex was an incidental attribute of the three donor lines rather than a factor varied on purpose.",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  }
+ ]
+}

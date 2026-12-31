@@ -1,0 +1,54 @@
+{
+ "points": [
+  {
+   "point": "P1",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "Reader X gives the same answer as mine. Reader Y calls it contradicted because of 'Library strategy: CUT&Tag', but that line is in the each_sample block, which every Sample of the series holds, so it does not describe these 12 libraries in particular. The same shared block also says that cells were collected for both ATAC-seq and CUT&Tag and describes an ATAC-seq library kit. What is specific to each library all says ATAC: the title, the library name and the bigWig name in Sample_description, and the deposited FASTQ names. The paper also describes ATAC-seq of naive and 6 h activated CD8+ T cells from WT and cKO mice, which matches these 12 libraries. No library-specific source says CUT&Tag."
+  },
+  {
+   "point": "P2",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "Reader X gives the same answer. Reader Y states no time here, but LABELS asks for any other label that the study varied on purpose and names time as an example. Series_overall_design says the cells were stimulated for 6 or 24 h or collected naive, and all 24 titles carry '0h', in line with 'treatment: unstimulated'."
+  },
+  {
+   "point": "P3",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "Reader Y gives the same answer. Reader X states no time here, but all 6 titles carry '6h', the treatment field says 'anti-CD3/CD28_6h', and the paper says the ATAC-seq cells were activated for 6 hours. Time was varied on purpose, so LABELS asks for it."
+  },
+  {
+   "point": "P4",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "Reader X gives the same answer. Reader Y states no time here, but all 16 titles carry '24h' and the treatment field says 'anti-CD3/CD28_24h'. Series_overall_design names 24 h as one of the stimulation times, so it is a label that the study varied on purpose."
+  },
+  {
+   "point": "P5",
+   "same_meaning": true,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "All three answers name RNA polymerase II phosphorylated at serine 5 of its CTD. 'PolIIS5P' is the spelling in the title of each of the 8 libraries, and 'PolII S5P' is the spelling in the shared extraction protocol. The two differ only by a space, so nothing in the sources speaks against either."
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "points": [
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P1",
+   "reason": "Multi-word label names in the LABELS specification consistently use snake_case (e.g., cell_line, cell_type, rna_type, other_species, sample_mark, parental_copies, control_type, read_missing), even when GEO Sample_characteristics_ch1 keys contain spaces. Reader Y copied the raw space-containing key 'app genotype' instead of using 'app_genotype' (recorded in P5), which breaks the naming convention and would duplicate the label if both were kept.",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P2",
+   "reason": "Multi-word label names in the LABELS specification consistently use snake_case (e.g., cell_line, cell_type, rna_type), even when GEO Sample_characteristics_ch1 keys contain spaces. Reader X copied the space-containing key 'app genotype' instead of using 'app_genotype' (recorded in P6), which breaks the naming convention and would duplicate the label.",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P3",
+   "reason": "Multi-word label names in the LABELS specification consistently use snake_case (e.g., cell_line, cell_type, rna_type), even when GEO Sample_characteristics_ch1 keys contain spaces. Reader Y copied the space-containing key 'hud genotype' instead of using 'hud_genotype' (recorded in P7), which breaks the naming convention and would duplicate the label.",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P4",
+   "reason": "Multi-word label names in the LABELS specification consistently use snake_case (e.g., cell_line, cell_type, rna_type), even when GEO Sample_characteristics_ch1 keys contain spaces. Reader X copied the space-containing key 'hud genotype' instead of using 'hud_genotype' (recorded in P8), which breaks the naming convention and would duplicate the label.",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P5",
+   "reason": "The study purposefully varied APP genotype across samples, and GSM6145498–GSM6145521 all state 'app genotype: WT' in Sample_characteristics_ch1. Following the snake_case convention of LABELS (like cell_line and cell_type), this label belongs under 'app_genotype'; Reader Y omitted 'app_genotype' only because they recorded the same value under the space-separated name 'app genotype' (P1).",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P6",
+   "reason": "The study purposefully varied APP genotype across samples, and GSM6145522–GSM6145545 all state 'app genotype: V717I' in Sample_characteristics_ch1. Following the snake_case convention of LABELS (like cell_line and cell_type), this label belongs under 'app_genotype'; Reader X omitted 'app_genotype' only because they recorded the same value under the space-separated name 'app genotype' (P2).",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P7",
+   "reason": "The study purposefully varied ELAVL4/HuD genotype across samples, and GSM6145498–GSM6145509 and GSM6145522–GSM6145533 all state 'hud genotype: WT' in Sample_characteristics_ch1. Following the snake_case convention of LABELS, this label belongs under 'hud_genotype'; Reader Y omitted 'hud_genotype' only because they recorded the same value under the space-separated name 'hud genotype' (P3).",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P8",
+   "reason": "The study purposefully varied ELAVL4/HuD genotype across samples, and GSM6145510–GSM6145521 and GSM6145534–GSM6145545 all state 'hud genotype: KO' in Sample_characteristics_ch1. Following the snake_case convention of LABELS, this label belongs under 'hud_genotype'; Reader X omitted 'hud_genotype' only because they recorded the same value under the space-separated name 'hud genotype' (P4).",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P9",
+   "reason": "In LABELS, 'disease' is not a fixed required field and is included only when varied on purpose by the study. As stated in pmid:35843356 (Results > Generation of ELAVL4/HuD knock out, overexpression and rescue induced neurons), both iPSC lines were derived from the same early-onset familial AD patient carrying the APP London mutation, so donor disease does not vary across the 48 libraries. Reader X's value 'fAD-corrected' is not a disease but the authors' shorthand for the isogenic iPSC line (iPSC 185 fADcorr) in which the APP V717I mutation was CRISPR-corrected to WT, which is already captured by cell_line and app_genotype (and GEO likewise includes no disease field).",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P10",
+   "reason": "In LABELS, 'disease' is included only when varied on purpose by the study. As stated in pmid:35843356 (Results > Generation of ELAVL4/HuD knock out, overexpression and rescue induced neurons), both iPSC 153 fAD and the isogenic CRISPR-corrected iPSC 185 fADcorr line come from the same early-onset AD patient carrying the APP London mutation, so donor disease is constant across all 48 libraries rather than varied. In the paper, 'fAD' versus 'fAD-corrected' designates the two isogenic lines differing in APP mutation status (V717I vs WT), a variation already recorded in cell_line and app_genotype rather than a disease label.",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  }
+ ]
+}

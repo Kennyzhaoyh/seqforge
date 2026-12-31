@@ -1,0 +1,179 @@
+{
+ "points": [
+  {
+   "point": "P1",
+   "same_meaning": false,
+   "decision": "change",
+   "status": "inferred",
+   "text": "hCTR rep1",
+   "term": null,
+   "passages": [
+    {
+     "source": "GSM8902715",
+     "field": "Sample_title",
+     "quote": "hCTR, LGE, rep1, lib01"
+    },
+    {
+     "source": "GSM8902728",
+     "field": "Sample_title",
+     "quote": "hCTR, CX, rep1, lib01"
+    },
+    {
+     "source": "SRR32973287",
+     "field": "deposited_files",
+     "quote": "NG-25606_CTRL_15w_LGE_1_D1"
+    },
+    {
+     "source": "SRR32973282",
+     "field": "deposited_files",
+     "quote": "NG-25606_CTRL_15w_CTX_1_D5"
+    }
+   ],
+   "reason": "I overlooked the shared CTRL_15w filename prefix across both regions and the separate numbering of replicates and libraries in the titles. Together they support rep1 as an inferred donor label, although no record explicitly equates a replicate with one fetus."
+  },
+  {
+   "point": "P2",
+   "same_meaning": false,
+   "decision": "change",
+   "status": "inferred",
+   "text": "hCTR rep4",
+   "term": null,
+   "passages": [
+    {
+     "source": "GSM8902719",
+     "field": "Sample_title",
+     "quote": "hCTR, LGE, rep4, lib01"
+    },
+    {
+     "source": "GSM8902740",
+     "field": "Sample_title",
+     "quote": "hCTR, CX, rep4, lib01"
+    },
+    {
+     "source": "SRR32973256",
+     "field": "deposited_files",
+     "quote": "NG-26168_CTRL_LGE_1_TO_04_G1"
+    },
+    {
+     "source": "SRR32973269",
+     "field": "deposited_files",
+     "quote": "NG-26168_CTRL_CTX_1_TO_04_G5"
+    }
+   ],
+   "reason": "I missed that TO_04 consistently accompanies rep4 across both tissues and multiple separately numbered libraries. This correspondence supports a shared control donor, although the records leave the donor mapping implicit."
+  },
+  {
+   "point": "P3",
+   "same_meaning": false,
+   "decision": "change",
+   "status": "inferred",
+   "text": "hCTR rep5",
+   "term": null,
+   "passages": [
+    {
+     "source": "GSM8902723",
+     "field": "Sample_title",
+     "quote": "hCTR, LGE, rep5, lib01"
+    },
+    {
+     "source": "GSM8902744",
+     "field": "Sample_title",
+     "quote": "hCTR, CX, rep5, lib01"
+    },
+    {
+     "source": "SRR32973252",
+     "field": "deposited_files",
+     "quote": "NG-29184_CTRL_06_LGE_1_B1"
+    },
+    {
+     "source": "SRR32973265",
+     "field": "deposited_files",
+     "quote": "NG-29184_CTRL_06_CTX_1_B5"
+    }
+   ],
+   "reason": "I overlooked the consistent pairing of rep5 with CTRL_06 in both regions. The shared filename identifier and distinct library numbers support an inferred donor grouping despite the different numbering conventions."
+  },
+  {
+   "point": "P4",
+   "same_meaning": true,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "All three answers identify the same HD fetus. The Series_summary explicitly attributes both regions to a single human HD fetal brain. Reader X shortens the quotation without changing its meaning. Reader Y's use of hHD as a donor identifier requires an inference that the original quotation avoids."
+  },
+  {
+   "point": "P5",
+   "same_meaning": false,
+   "decision": "change",
+   "status": "inferred",
+   "text": "hCTR rep2",
+   "term": null,
+   "passages": [
+    {
+     "source": "GSM8902732",
+     "field": "Sample_title",
+     "quote": "hCTR, CX, rep2, lib01"
+    },
+    {
+     "source": "GSM8902735",
+     "field": "Sample_title",
+     "quote": "hCTR, CX, rep2, lib04"
+    },
+    {
+     "source": "SRR32973278",
+     "field": "deposited_files",
+     "quote": "NG-26168_CTRL_CTX_1_TO_02_E5"
+    },
+    {
+     "source": "SRR32973274",
+     "field": "deposited_files",
+     "quote": "NG-26168_CTRL_CTX_4_TO_02_E8"
+    }
+   ],
+   "reason": "I overlooked the stable TO_02 identifier across the four rep2 libraries. The separate library numbering and the corresponding TO_03 and TO_04 identifiers for other controls support rep2 as an inferred donor label even though only cortex is represented."
+  },
+  {
+   "point": "P6",
+   "same_meaning": false,
+   "decision": "change",
+   "status": "inferred",
+   "text": "hCTR rep3",
+   "term": null,
+   "passages": [
+    {
+     "source": "GSM8902736",
+     "field": "Sample_title",
+     "quote": "hCTR, CX, rep3, lib01"
+    },
+    {
+     "source": "GSM8902739",
+     "field": "Sample_title",
+     "quote": "hCTR, CX, rep3, lib04"
+    },
+    {
+     "source": "SRR32973273",
+     "field": "deposited_files",
+     "quote": "NG-26168_CTRL_CTX_1_TO_03_F1"
+    },
+    {
+     "source": "SRR32973270",
+     "field": "deposited_files",
+     "quote": "NG-26168_CTRL_CTX_4_TO_03_F4"
+    }
+   ],
+   "reason": "I missed that all four rep3 libraries retain TO_03 while their library numbers change. The corresponding TO_02 and TO_04 identifiers distinguish other controls, supporting an inferred donor grouping for rep3."
+  },
+  {
+   "point": "P7",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "The records describe cells extracted from brain regions without assigning a cell type to each library. Neural progenitors appear in the study findings, which do not establish the composition of each library. Reader Y agrees. Reader X's not_applicable is unsupported because cell type is a relevant but unspecified label. The rule page directs that missing labels unused by the verdict be recorded as unknown."
+  }
+ ]
+}

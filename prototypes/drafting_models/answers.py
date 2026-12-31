@@ -1,6 +1,6 @@
 """PROTOTYPE, throwaway. Read, check and compare the answers of the three drafting models.
 
-usage: answers.py <study folder> check|compare|disputes
+usage: answers.py <study folder> check|compare
 """
 
 import json
@@ -32,7 +32,12 @@ def read_log(folder):
             if r.get("type") == "result":
                 answer = r.get("structured_output") or r.get("result")
                 u = r["usage"]
-                usage = {"in": u["input_tokens"] + u["cache_creation_input_tokens"] + u["cache_read_input_tokens"], "out": u["output_tokens"], "list_price_usd": round(r["total_cost_usd"], 3)}
+                usage = {
+                    "in": u["input_tokens"] + u.get("cache_creation_input_tokens", 0) + u.get("cache_read_input_tokens", 0),
+                    "out": u["output_tokens"],
+                    "thinking": (u.get("output_tokens_details") or {}).get("thinking_tokens", 0),
+                    "list_price_usd": round(r["total_cost_usd"], 3),
+                }
         elif who == "gpt":
             item = r.get("item") or {}
             if r.get("type") == "item.completed" and item.get("type") == "agent_message":
@@ -40,22 +45,29 @@ def read_log(folder):
             elif r.get("type") == "item.completed" and item.get("type") not in ("reasoning", "error"):
                 tools.append(item.get("tool") or item.get("type"))
             if r.get("type") == "turn.completed":
-                usage = {"in": r["usage"]["input_tokens"], "out": r["usage"]["output_tokens"]}
+                u = r["usage"]
+                usage = {
+                    "in": u["input_tokens"],
+                    "out": u["output_tokens"],
+                    "thinking": u.get("reasoning_output_tokens", 0),
+                }
         else:
             step = r.get("step_update") or {}
             if step.get("step_type") == "agent_response" and step.get("step_index") == 1:
                 first = first + (step.get("text_delta") or "")
                 if step.get("usage"):
-                    usage = {"in": step["usage"]["input_tokens"], "out": step["usage"]["output_tokens"]}
+                    u = step["usage"]
+                    usage = {"in": u["input_tokens"], "out": u["output_tokens"], "thinking": u.get("thinking_tokens", 0)}
             if step.get("state") == "DONE" and step.get("step_type") not in (None, "user_input", "agent_response", "finish"):
                 tools.append(step["step_type"])
             if r.get("event") == "result":
                 res = r["result"]
-                if res["status"] != "SUCCESS":  # round 1: the hook refused `finish`, after the whole answer was written
+                if res["status"] != "SUCCESS":
                     answer = first
                     continue
                 answer = res.get("structured_output") or res.get("response")
-                usage = {"in": res["usage"]["input_tokens"], "out": res["usage"]["output_tokens"]}
+                u = res["usage"]
+                usage = {"in": u["input_tokens"], "out": u["output_tokens"], "thinking": u.get("thinking_tokens", 0)}
     if isinstance(answer, str):
         m = re.search(r"\{.*\}", answer, re.S)
         answer = json.loads(m.group()) if m else None
@@ -199,7 +211,11 @@ def check(study, name, a, src):
         if absent := [d for d in DECIDING if d not in fs]:
             differs[f"no {', '.join(absent)}"].append(i)
             continue
-        got = code_verdict(fs)
+        try:
+            got = code_verdict(fs)
+        except Exception as exc:
+            differs[f"code_verdict error ({exc})"].append(i)
+            continue
         if got != (fs["verdict"]["term"], fs["reasons"]["term"]):
             differs[f"model {fs['verdict']['term']} [{fs['reasons']['term']}], code {got[0]} [{got[1]}]"].append(i)
     problems += [f"VERDICT: {k}: {len(v)} libraries, {v[0]}" for k, v in differs.items()]
@@ -231,7 +247,7 @@ def key(label, f):
 
 
 def compare(answers):
-    """{label: [(libraries, {model: (key, fact)})]} for every label, one row per set of libraries that share all three."""
+    """{label: [(libraries, {model: key}, {model: fact})]} for every label, one row per set of libraries that share all three."""
     flats = {m: flat(a)[0] for m, a in answers.items()}
     libs = sorted({i for f in flats.values() for i, _ in f})
     labels = list(dict.fromkeys(["verdict", "reasons", *DECIDING, *(l for f in flats.values() for _, l in f)]))
@@ -260,6 +276,8 @@ def main():
         if not (d / "time.json").exists():
             print(m, "has not finished")
             continue
+        if (d / "NO_SESSION").exists():
+            print(m, "NO_SESSION saved — invalid!")
         a, tools, usage, seconds = read_log(d)
         if a is None:
             print(m, "gave no JSON")
@@ -277,7 +295,7 @@ def main():
             print("  varied:", a["varied"])
             for d_ in a["doubts"]:
                 print("  doubt:", d_)
-    if what == "compare":
+    if what == "compare" and len(answers) >= 2:
         for label, rows in compare(answers).items():
             agree = [r for r in rows if len(set(r[1].values())) == 1]
             differ = [r for r in rows if len(set(r[1].values())) > 1]

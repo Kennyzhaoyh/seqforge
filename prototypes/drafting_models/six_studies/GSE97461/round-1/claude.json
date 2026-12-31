@@ -1,0 +1,1036 @@
+{
+ "study": "GSE97461",
+ "groups": [
+  {
+   "name": "TRAP-seq of D1 and D2 spiny projection neurons from mouse striatum",
+   "libraries": [
+    {
+     "id": "GSM2565655",
+     "samples": [
+      "GSM2565655"
+     ]
+    },
+    {
+     "id": "GSM2565656",
+     "samples": [
+      "GSM2565656"
+     ]
+    },
+    {
+     "id": "GSM2565657",
+     "samples": [
+      "GSM2565657"
+     ]
+    },
+    {
+     "id": "GSM2565658",
+     "samples": [
+      "GSM2565658"
+     ]
+    },
+    {
+     "id": "GSM2565659",
+     "samples": [
+      "GSM2565659"
+     ]
+    },
+    {
+     "id": "GSM2565660",
+     "samples": [
+      "GSM2565660"
+     ]
+    },
+    {
+     "id": "GSM2565661",
+     "samples": [
+      "GSM2565661"
+     ]
+    },
+    {
+     "id": "GSM2565662",
+     "samples": [
+      "GSM2565662"
+     ]
+    },
+    {
+     "id": "GSM2565663",
+     "samples": [
+      "GSM2565663"
+     ]
+    },
+    {
+     "id": "GSM2565664",
+     "samples": [
+      "GSM2565664"
+     ]
+    },
+    {
+     "id": "GSM2565665",
+     "samples": [
+      "GSM2565665"
+     ]
+    },
+    {
+     "id": "GSM2565666",
+     "samples": [
+      "GSM2565666"
+     ]
+    },
+    {
+     "id": "GSM2565667",
+     "samples": [
+      "GSM2565667"
+     ]
+    },
+    {
+     "id": "GSM2565668",
+     "samples": [
+      "GSM2565668"
+     ]
+    },
+    {
+     "id": "GSM2565669",
+     "samples": [
+      "GSM2565669"
+     ]
+    },
+    {
+     "id": "GSM2565670",
+     "samples": [
+      "GSM2565670"
+     ]
+    }
+   ],
+   "verdict": "process",
+   "reasons": [],
+   "why": "These are bulk TRAP-seq libraries of mouse, and the support list takes ribosome-bound mRNA under bulk RNA-seq. The records say what was enriched, how, and from which cells, and nothing raises a second species, a sample mark, parental copies or a missing read.",
+   "facts": [
+    {
+     "label": "species",
+     "libraries": null,
+     "status": "quoted",
+     "text": "Mus musculus",
+     "term": "Mus musculus",
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_organism_ch1",
+       "quote": "Mus musculus"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "assay",
+     "libraries": null,
+     "status": "quoted",
+     "text": "TRAP-seq",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565655",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "translation ribosome affinity purification (TRAP) of cell-type specific ribosome bound mRNA"
+      },
+      {
+       "source": "GSM2565655",
+       "field": "Sample_library_strategy",
+       "quote": "RNA-Seq"
+      },
+      {
+       "source": "GSE97461",
+       "field": "Series_overall_design",
+       "quote": "sequencing of TRAP isolated cell-type specific mRNA from D1 and D2 spiny projection neurons in aged and young mice."
+      }
+     ],
+     "note": "The libraries were prepared with the NuGEN Ovation V2 kit."
+    },
+    {
+     "label": "rna_type",
+     "libraries": null,
+     "status": "quoted",
+     "text": "translation ribosome affinity purification (TRAP) of cell-type specific ribosome bound mRNA",
+     "term": "ribosome_bound",
+     "passages": [
+      {
+       "source": "GSM2565655",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "translation ribosome affinity purification (TRAP) of cell-type specific ribosome bound mRNA"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "other_species",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": null
+    },
+    {
+     "label": "sample_mark",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The 12-base barcode in Sample_description differs for each Sample, and each Sample has its own pair of files, so it reads as the index that split the sequencing run."
+    },
+    {
+     "label": "parental_copies",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": null
+    },
+    {
+     "label": "read_missing",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "Each run has two reads of 81 bases, and both files were deposited."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565655"
+     ],
+     "status": "inferred",
+     "text": "PN42_Drd1a_TS_1419",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565655",
+       "field": "Sample_title",
+       "quote": "PN42_Drd1a_TS_1419"
+      },
+      {
+       "source": "GSE97461",
+       "field": "Series_overall_design",
+       "quote": "4 Biological replicates per condition."
+      }
+     ],
+     "note": "Four biological replicates per condition and four libraries per condition leave one piece of material for each library."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565656"
+     ],
+     "status": "inferred",
+     "text": "PN42_Drd1a_TS_1420",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565656",
+       "field": "Sample_title",
+       "quote": "PN42_Drd1a_TS_1420"
+      },
+      {
+       "source": "GSE97461",
+       "field": "Series_overall_design",
+       "quote": "4 Biological replicates per condition."
+      }
+     ],
+     "note": "Four biological replicates per condition and four libraries per condition leave one piece of material for each library."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565657"
+     ],
+     "status": "inferred",
+     "text": "PN42_Drd1a_TS_1414",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565657",
+       "field": "Sample_title",
+       "quote": "PN42_Drd1a_TS_1414"
+      },
+      {
+       "source": "GSE97461",
+       "field": "Series_overall_design",
+       "quote": "4 Biological replicates per condition."
+      }
+     ],
+     "note": "Four biological replicates per condition and four libraries per condition leave one piece of material for each library."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565658"
+     ],
+     "status": "inferred",
+     "text": "PN42_Drd1a_TS_1418",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565658",
+       "field": "Sample_title",
+       "quote": "PN42_Drd1a_TS_1418"
+      },
+      {
+       "source": "GSE97461",
+       "field": "Series_overall_design",
+       "quote": "4 Biological replicates per condition."
+      }
+     ],
+     "note": "Four biological replicates per condition and four libraries per condition leave one piece of material for each library."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565659"
+     ],
+     "status": "inferred",
+     "text": "PN42_Drd2_TS_1124",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565659",
+       "field": "Sample_title",
+       "quote": "PN42_Drd2_TS_1124"
+      },
+      {
+       "source": "GSE97461",
+       "field": "Series_overall_design",
+       "quote": "4 Biological replicates per condition."
+      }
+     ],
+     "note": "Four biological replicates per condition and four libraries per condition leave one piece of material for each library."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565660"
+     ],
+     "status": "inferred",
+     "text": "PN42_Drd2_TS_1120",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565660",
+       "field": "Sample_title",
+       "quote": "PN42_Drd2_TS_1120"
+      },
+      {
+       "source": "GSE97461",
+       "field": "Series_overall_design",
+       "quote": "4 Biological replicates per condition."
+      }
+     ],
+     "note": "Four biological replicates per condition and four libraries per condition leave one piece of material for each library."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565661"
+     ],
+     "status": "inferred",
+     "text": "PN42_Drd2_TS_1118",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565661",
+       "field": "Sample_title",
+       "quote": "PN42_Drd2_TS_1118"
+      },
+      {
+       "source": "GSE97461",
+       "field": "Series_overall_design",
+       "quote": "4 Biological replicates per condition."
+      }
+     ],
+     "note": "Four biological replicates per condition and four libraries per condition leave one piece of material for each library."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565662"
+     ],
+     "status": "inferred",
+     "text": "PN42_Drd2_TS_1117",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565662",
+       "field": "Sample_title",
+       "quote": "PN42_Drd2_TS_1117"
+      },
+      {
+       "source": "GSE97461",
+       "field": "Series_overall_design",
+       "quote": "4 Biological replicates per condition."
+      }
+     ],
+     "note": "Four biological replicates per condition and four libraries per condition leave one piece of material for each library."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565663"
+     ],
+     "status": "inferred",
+     "text": "2yr_Drd1a_TS_203",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565663",
+       "field": "Sample_title",
+       "quote": "2yr_Drd1a_TS_203"
+      },
+      {
+       "source": "GSE97461",
+       "field": "Series_overall_design",
+       "quote": "4 Biological replicates per condition."
+      }
+     ],
+     "note": "Four biological replicates per condition and four libraries per condition leave one piece of material for each library."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565664"
+     ],
+     "status": "inferred",
+     "text": "2yr_Drd1a_TS_185",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565664",
+       "field": "Sample_title",
+       "quote": "2yr_Drd1a_TS_185"
+      },
+      {
+       "source": "GSE97461",
+       "field": "Series_overall_design",
+       "quote": "4 Biological replicates per condition."
+      }
+     ],
+     "note": "Four biological replicates per condition and four libraries per condition leave one piece of material for each library."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565665"
+     ],
+     "status": "inferred",
+     "text": "2yr_Drd1a_TS_205",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565665",
+       "field": "Sample_title",
+       "quote": "2yr_Drd1a_TS_205"
+      },
+      {
+       "source": "GSE97461",
+       "field": "Series_overall_design",
+       "quote": "4 Biological replicates per condition."
+      }
+     ],
+     "note": "Four biological replicates per condition and four libraries per condition leave one piece of material for each library."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565666"
+     ],
+     "status": "inferred",
+     "text": "2yr_Drd1a_TS_184",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565666",
+       "field": "Sample_title",
+       "quote": "2yr_Drd1a_TS_184"
+      },
+      {
+       "source": "GSE97461",
+       "field": "Series_overall_design",
+       "quote": "4 Biological replicates per condition."
+      }
+     ],
+     "note": "Four biological replicates per condition and four libraries per condition leave one piece of material for each library."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565667"
+     ],
+     "status": "inferred",
+     "text": "2yr_Drd2_TS_241",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565667",
+       "field": "Sample_title",
+       "quote": "2yr_Drd2_TS_241"
+      },
+      {
+       "source": "GSE97461",
+       "field": "Series_overall_design",
+       "quote": "4 Biological replicates per condition."
+      }
+     ],
+     "note": "Four biological replicates per condition and four libraries per condition leave one piece of material for each library."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565668"
+     ],
+     "status": "inferred",
+     "text": "2yr_Drd2_TS_240",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565668",
+       "field": "Sample_title",
+       "quote": "2yr_Drd2_TS_240"
+      },
+      {
+       "source": "GSE97461",
+       "field": "Series_overall_design",
+       "quote": "4 Biological replicates per condition."
+      }
+     ],
+     "note": "Four biological replicates per condition and four libraries per condition leave one piece of material for each library."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565669"
+     ],
+     "status": "inferred",
+     "text": "2yr_Drd2_TS_223",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565669",
+       "field": "Sample_title",
+       "quote": "2yr_Drd2_TS_223"
+      },
+      {
+       "source": "GSE97461",
+       "field": "Series_overall_design",
+       "quote": "4 Biological replicates per condition."
+      }
+     ],
+     "note": "Four biological replicates per condition and four libraries per condition leave one piece of material for each library."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM2565670"
+     ],
+     "status": "inferred",
+     "text": "2yr_Drd2_TS_222",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565670",
+       "field": "Sample_title",
+       "quote": "2yr_Drd2_TS_222"
+      },
+      {
+       "source": "GSE97461",
+       "field": "Series_overall_design",
+       "quote": "4 Biological replicates per condition."
+      }
+     ],
+     "note": "Four biological replicates per condition and four libraries per condition leave one piece of material for each library."
+    },
+    {
+     "label": "donor",
+     "libraries": null,
+     "status": "unknown",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The number at the end of each title may be the number of a mouse, but no source says so, and none says whether a replicate is one mouse or a pool."
+    },
+    {
+     "label": "tissue",
+     "libraries": null,
+     "status": "quoted",
+     "text": "Brain, striatum",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565655",
+       "field": "Sample_source_name_ch1",
+       "quote": "Brain, striatum"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "cell_type",
+     "libraries": [
+      "GSM2565655",
+      "GSM2565656",
+      "GSM2565657",
+      "GSM2565658",
+      "GSM2565663",
+      "GSM2565664",
+      "GSM2565665",
+      "GSM2565666"
+     ],
+     "status": "quoted",
+     "text": "D1 spiny projection neurons",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565655",
+       "field": "Sample_characteristics_ch1",
+       "quote": "cell type: D1 spiny projection neurons"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "cell_type",
+     "libraries": [
+      "GSM2565659",
+      "GSM2565660",
+      "GSM2565661",
+      "GSM2565662",
+      "GSM2565667",
+      "GSM2565668",
+      "GSM2565669",
+      "GSM2565670"
+     ],
+     "status": "quoted",
+     "text": "D2 spiny projection neurons",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565659",
+       "field": "Sample_characteristics_ch1",
+       "quote": "cell type: D2 spiny projection neurons"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "cell_line",
+     "libraries": null,
+     "status": "not_applicable",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The material is tissue from mice."
+    },
+    {
+     "label": "treatment",
+     "libraries": null,
+     "status": "not_applicable",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The study applied no treatment to these mice."
+    },
+    {
+     "label": "age",
+     "libraries": [
+      "GSM2565655",
+      "GSM2565656",
+      "GSM2565657",
+      "GSM2565658",
+      "GSM2565659",
+      "GSM2565660",
+      "GSM2565661",
+      "GSM2565662"
+     ],
+     "status": "quoted",
+     "text": "42 days old",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565655",
+       "field": "Sample_characteristics_ch1",
+       "quote": "age: 42 days old"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "age",
+     "libraries": [
+      "GSM2565663",
+      "GSM2565664",
+      "GSM2565665",
+      "GSM2565666",
+      "GSM2565667",
+      "GSM2565668",
+      "GSM2565669",
+      "GSM2565670"
+     ],
+     "status": "quoted",
+     "text": "2 years old",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565663",
+       "field": "Sample_characteristics_ch1",
+       "quote": "age: 2 years old"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "strain",
+     "libraries": [
+      "GSM2565655",
+      "GSM2565656",
+      "GSM2565657",
+      "GSM2565658",
+      "GSM2565663",
+      "GSM2565664",
+      "GSM2565665",
+      "GSM2565666"
+     ],
+     "status": "quoted",
+     "text": "Drd1::EGFP-L10a on C56BL/6J background",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565655",
+       "field": "Sample_characteristics_ch1",
+       "quote": "strain: Drd1::EGFP-L10a on C56BL/6J background"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "strain",
+     "libraries": [
+      "GSM2565659",
+      "GSM2565660",
+      "GSM2565661",
+      "GSM2565662",
+      "GSM2565667",
+      "GSM2565668",
+      "GSM2565669",
+      "GSM2565670"
+     ],
+     "status": "quoted",
+     "text": "Drd2::EGFP-L10a on C56BL/6J background",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM2565659",
+       "field": "Sample_characteristics_ch1",
+       "quote": "strain: Drd2::EGFP-L10a on C56BL/6J background"
+      }
+     ],
+     "note": null
+    }
+   ]
+  },
+  {
+   "name": "Ribosome profiling of NIH-3T3 cells",
+   "libraries": [
+    {
+     "id": "GSM3475596",
+     "samples": [
+      "GSM3475596"
+     ]
+    },
+    {
+     "id": "GSM3475597",
+     "samples": [
+      "GSM3475597"
+     ]
+    },
+    {
+     "id": "GSM3475598",
+     "samples": [
+      "GSM3475598"
+     ]
+    }
+   ],
+   "verdict": "refuse",
+   "reasons": [
+    {
+     "word": "technology_not_on_list",
+     "name": "Ribo-seq"
+    }
+   ],
+   "why": "These libraries hold ribosome footprints, whose signal is a position on the RNA and not a count per gene, and no line of the support list takes Ribo-seq. The control siRNA library went through the same method, so it gets the same verdict.",
+   "facts": [
+    {
+     "label": "species",
+     "libraries": null,
+     "status": "quoted",
+     "text": "Mus musculus",
+     "term": "Mus musculus",
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_organism_ch1",
+       "quote": "Mus musculus"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "assay",
+     "libraries": null,
+     "status": "quoted",
+     "text": "ribo-Seq",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM3475596",
+       "field": "Sample_data_processing",
+       "quote": "Library strategy:  ribo-Seq"
+      },
+      {
+       "source": "GSM3475596",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "ribosome footprinting"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "rna_type",
+     "libraries": null,
+     "status": "quoted",
+     "text": "ribosome footprinting",
+     "term": "other",
+     "passages": [
+      {
+       "source": "GSM3475596",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "ribosome footprinting"
+      },
+      {
+       "source": "pmid:30485811",
+       "field": "[STAR★METHODS > METHOD DETAILS > Ribosome Profiling]",
+       "quote": "Footprints spanning 15-32nt were excised from the RNA gel to capture both short and long ribosome protected fragments."
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "other_species",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": null
+    },
+    {
+     "label": "sample_mark",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The paper says the libraries were sequenced together and demultiplexed, which is the index that split the sequencing run. Each library has its own file."
+    },
+    {
+     "label": "parental_copies",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": null
+    },
+    {
+     "label": "read_missing",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": null
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM3475596"
+     ],
+     "status": "inferred",
+     "text": "PQ_2745L-170901Bur_D17-7551_NA_sequence",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM3475596",
+       "field": "Sample_title",
+       "quote": "PQ_2745L-170901Bur_D17-7551_NA_sequence"
+      },
+      {
+       "source": "GSM3475596",
+       "field": "Sample_characteristics_ch1",
+       "quote": "treatment: 100uM paraquat"
+      }
+     ],
+     "note": "The three libraries come from cells with three different treatments, so each was made from its own culture."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM3475597"
+     ],
+     "status": "inferred",
+     "text": "siA_2745L-170901Bur_D17-7550_NA_sequence",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM3475597",
+       "field": "Sample_title",
+       "quote": "siA_2745L-170901Bur_D17-7550_NA_sequence"
+      },
+      {
+       "source": "GSM3475597",
+       "field": "Sample_characteristics_ch1",
+       "quote": "treatment: ABCE1 siRNA"
+      }
+     ],
+     "note": "The three libraries come from cells with three different treatments, so each was made from its own culture."
+    },
+    {
+     "label": "biosample",
+     "libraries": [
+      "GSM3475598"
+     ],
+     "status": "inferred",
+     "text": "siC_2745L-170901Bur_D17-7549_NA_sequence",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM3475598",
+       "field": "Sample_title",
+       "quote": "siC_2745L-170901Bur_D17-7549_NA_sequence"
+      },
+      {
+       "source": "GSM3475598",
+       "field": "Sample_characteristics_ch1",
+       "quote": "treatment: control siRNA"
+      }
+     ],
+     "note": "The three libraries come from cells with three different treatments, so each was made from its own culture."
+    },
+    {
+     "label": "donor",
+     "libraries": null,
+     "status": "not_applicable",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The material is a cell line."
+    },
+    {
+     "label": "tissue",
+     "libraries": null,
+     "status": "not_applicable",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The material is a cell line."
+    },
+    {
+     "label": "cell_type",
+     "libraries": null,
+     "status": "unknown",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The sources name only the cell line and not its cell type."
+    },
+    {
+     "label": "cell_line",
+     "libraries": null,
+     "status": "quoted",
+     "text": "NIH-3T3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM3475596",
+       "field": "Sample_characteristics_ch1",
+       "quote": "cell line: NIH-3T3"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "treatment",
+     "libraries": [
+      "GSM3475596"
+     ],
+     "status": "quoted",
+     "text": "100uM paraquat",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM3475596",
+       "field": "Sample_characteristics_ch1",
+       "quote": "treatment: 100uM paraquat"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "treatment",
+     "libraries": [
+      "GSM3475597"
+     ],
+     "status": "quoted",
+     "text": "ABCE1 siRNA",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM3475597",
+       "field": "Sample_characteristics_ch1",
+       "quote": "treatment: ABCE1 siRNA"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "treatment",
+     "libraries": [
+      "GSM3475598"
+     ],
+     "status": "quoted",
+     "text": "control siRNA",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM3475598",
+       "field": "Sample_characteristics_ch1",
+       "quote": "treatment: control siRNA"
+      }
+     ],
+     "note": null
+    }
+   ]
+  }
+ ],
+ "varied": [
+  "cell_type",
+  "strain",
+  "age",
+  "treatment"
+ ],
+ "doubts": [
+  "The main finding of the paper from the TRAP libraries is the ratio of read density in the 3' UTR to that in the gene body, which a count per gene does not show. The verdict stays process because the rule page names TRAP-seq as a method made for counts per gene, and the depositors gave RSEM counts per gene and compared expression between conditions.",
+  "No source says whether one TRAP replicate is one mouse or a pool of mice. The numbers at the end of the titles, such as 1419, look like animal numbers, but no source explains them, so donor is unknown.",
+  "The TRAP records give a 12-base barcode in Sample_description. It is read here as the sequencing index of the library, because each Sample has its own files, but the records do not say this in words.",
+  "The paper also describes total RNA sequencing of NIH 3T3 cells with and without TEX treatment. No Sample of this Series holds those libraries.",
+  "Cell type of the NIH-3T3 libraries is given as unknown because the sources name only the cell line. A second reader may prefer not_applicable."
+ ]
+}

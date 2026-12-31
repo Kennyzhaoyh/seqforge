@@ -1,0 +1,140 @@
+{
+ "points": [
+  {
+   "point": "P1",
+   "same_meaning": false,
+   "decision": "change",
+   "status": "quoted",
+   "text": "ATAC-seq",
+   "term": null,
+   "passages": [
+    {
+     "source": "each_sample",
+     "field": "Sample_extract_protocol_ch1",
+     "quote": "ATAC-seq library was constructed by TruePrep DNA Library Prep Kit V2 for Illumina (Vazyme, #TD501-01),  following the manufacturer’s instructions."
+    },
+    {
+     "source": "GSM9192130",
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_0h_H2AZ-cKO_rep1"
+    },
+    {
+     "source": "GSM9192131",
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_0h_H2AZ-cKO_rep2"
+    },
+    {
+     "source": "GSM9192132",
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_0h_H2AZ-cKO_rep3"
+    },
+    {
+     "source": "GSM9192133",
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_0h_WT_rep1"
+    },
+    {
+     "source": "GSM9192134",
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_0h_WT_rep2"
+    },
+    {
+     "source": "GSM9192135",
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_0h_WT_rep3"
+    },
+    {
+     "source": "GSM9192136",
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_6h_H2AZ-cKO_rep1"
+    },
+    {
+     "source": "GSM9192137",
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_6h_H2AZ-cKO_rep2"
+    },
+    {
+     "source": "GSM9192138",
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_6h_H2AZ-cKO_rep3"
+    },
+    {
+     "source": "GSM9192139",
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_6h_WT_rep1"
+    },
+    {
+     "source": "GSM9192140",
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_6h_WT_rep2"
+    },
+    {
+     "source": "GSM9192141",
+     "field": "Sample_title",
+     "quote": "ATAC_CD8T_6h_WT_rep3"
+    },
+    {
+     "source": "SRR35085782",
+     "field": "deposited_files",
+     "quote": "ATAC_CD8T_0h_cKO1_L2_810D74.R1.fastq.gz"
+    },
+    {
+     "source": "SRR35085771",
+     "field": "deposited_files",
+     "quote": "ATAC_CD8T_6h_WT3_L1_809D76.R1.fastq.gz"
+    },
+    {
+     "source": "pmid:42758848",
+     "field": "MATERIALS AND METHODS > ATAC-seq and computational analysis",
+     "quote": "Naïve and activated (8 × 104; 6 hours post–anti-CD3/CD28 stimulation) CD8+ T cells isolated from WT or cKO mice were subjected to ATAC-seq (assay for transposase-accessible chromatin using high-throughput sequencing) to assess chromatin accessibility."
+    },
+    {
+     "source": "each_sample",
+     "field": "Sample_data_processing",
+     "quote": "Library strategy: CUT&Tag"
+    }
+   ],
+   "reason": "I misread the shared CUT&Tag processing line as a separate assay assignment for each library. The rule says “Each library is judged on its own.” All 12 titles, library names and FASTQ filenames identify ATAC, and the paper explicitly names ATAC-seq for the matching naïve and 6-hour groups. This resolves the apparent conflict."
+  },
+  {
+   "point": "P2",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "All 24 titles explicitly give 0h, and their treatment fields confirm the unstimulated baseline. The labels require deliberately varied time points, so omitting this label loses the baseline time."
+  },
+  {
+   "point": "P3",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "All six titles give 6h, and their treatment fields say anti-CD3/CD28_6h. The series design deliberately varies stimulation duration, so the separate time label is warranted."
+  },
+  {
+   "point": "P4",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "All 16 titles explicitly give 24h, including the IgG controls, and their treatment fields say anti-CD3/CD28_24h. Omitting time would discard a deliberately varied experimental factor."
+  },
+  {
+   "point": "P5",
+   "same_meaning": true,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "The extraction protocol explicitly spells the target “PolII S5P”. The titles omit the space, and the paper’s antibody list confirms that both spellings identify RNA polymerase II phosphorylated at serine 5 of its CTD repeat. There is no substantive disagreement."
+  }
+ ]
+}

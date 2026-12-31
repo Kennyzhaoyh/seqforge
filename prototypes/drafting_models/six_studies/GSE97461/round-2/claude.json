@@ -1,0 +1,14 @@
+{
+ "points": [
+  {
+   "point": "P1",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "The three records give only 'cell line: NIH-3T3' and the source name 'NIH-3T3 cell line', and the paper says only 'cultured NIH 3T3 cells'; no block names a cell type for them. Reader X's not_applicable does not fit: a cell line is still derived from some cell type, so the label applies and its value is simply not stated. LABELS lists cell_type and cell_line as separate labels and does not say that a cell line makes cell_type inapplicable. Reader Y gives the same answer as mine, unknown."
+  }
+ ]
+}

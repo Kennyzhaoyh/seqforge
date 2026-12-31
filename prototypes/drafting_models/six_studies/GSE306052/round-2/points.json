@@ -1,0 +1,555 @@
+[
+ {
+  "point": "P1",
+  "label": "assay",
+  "deciding": true,
+  "libraries": [
+   "GSM9192130",
+   "GSM9192131",
+   "GSM9192132",
+   "GSM9192133",
+   "GSM9192134",
+   "GSM9192135",
+   "GSM9192136",
+   "GSM9192137",
+   "GSM9192138",
+   "GSM9192139",
+   "GSM9192140",
+   "GSM9192141"
+  ],
+  "wording_only": false,
+  "said": {
+   "claude": {
+    "label": "assay",
+    "libraries": null,
+    "status": "quoted",
+    "text": "ATAC-seq",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM9192130",
+      "field": "Sample_title",
+      "quote": "ATAC_CD8T_"
+     },
+     {
+      "source": "each_sample",
+      "field": "Sample_extract_protocol_ch1",
+      "quote": "ATAC-seq library was constructed by TruePrep DNA Library Prep Kit V2 for Illumina (Vazyme, #TD501-01)"
+     },
+     {
+      "source": "pmid:42758848",
+      "field": "[MATERIALS AND METHODS > ATAC-seq and computational analysis]",
+      "quote": "6 hours post–anti-CD3/CD28 stimulation) CD8+ T cells isolated from WT or cKO mice were subjected to ATAC-seq"
+     }
+    ],
+    "note": "The protocol and processing text is shared by all Samples of the series, and its line 'Library strategy: CUT&Tag' stands on these Samples too. The title, the library name and the file names say which assay each library is."
+   },
+   "gpt": {
+    "label": "assay",
+    "libraries": null,
+    "status": "contradicted",
+    "text": null,
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM9192130",
+      "field": "Sample_title",
+      "quote": "ATAC_CD8T_"
+     },
+     {
+      "source": "SRR35085782",
+      "field": "deposited_files",
+      "quote": "ATAC_CD8T_0h_cKO1_L2_810D74.R1.fastq.gz"
+     },
+     {
+      "source": "each_sample",
+      "field": "Sample_extract_protocol_ch1",
+      "quote": "ATAC-seq library was constructed by TruePrep DNA Library Prep Kit V2 for Illumina (Vazyme, #TD501-01),  following the manufacturer’s instructions."
+     },
+     {
+      "source": "pmid:42758848",
+      "field": "[MATERIALS AND METHODS > ATAC-seq and computational analysis]",
+      "quote": "Naïve and activated (8 × 104; 6 hours post–anti-CD3/CD28 stimulation) CD8+ T cells isolated from WT or cKO mice were subjected to ATAC-seq (assay for transposase-accessible chromatin using high-throughput sequencing) to assess chromatin accessibility."
+     },
+     {
+      "source": "each_sample",
+      "field": "Sample_data_processing",
+      "quote": "Library strategy: CUT&Tag"
+     }
+    ],
+    "note": "All 12 titles and their FASTQ names say ATAC. The processing field assigns CUT&Tag to every Sample in the series. The refusal reason uses the library-specific ATAC-seq name while retaining this conflict."
+   },
+   "gemini": {
+    "label": "assay",
+    "libraries": null,
+    "note": "Sample titles, descriptions, FASTQ filenames, and the 6h stimulation timepoint identify GSM9192130-GSM9192141 as bulk ATAC-seq, although each_sample carries a shared Sample_data_processing line 'Library strategy: CUT&Tag'.",
+    "passages": [
+     {
+      "field": "Sample_extract_protocol_ch1",
+      "quote": "ATAC-seq library was constructed by TruePrep DNA Library Prep Kit V2 for Illumina (Vazyme, #TD501-01),  following the manufacturer’s instructions.",
+      "source": "each_sample"
+     },
+     {
+      "field": "[MATERIALS AND METHODS > ATAC-seq and computational analysis]",
+      "quote": "Naïve and activated (8 × 104; 6 hours post–anti-CD3/CD28 stimulation) CD8+ T cells isolated from WT or cKO mice were subjected to ATAC-seq (assay for transposase-accessible chromatin using high-throughput sequencing) to assess chromatin accessibility.",
+      "source": "pmid:42758848"
+     },
+     {
+      "field": "Sample_title",
+      "quote": "ATAC_CD8T_0h_H2AZ-cKO_rep1",
+      "source": "GSM9192130"
+     },
+     {
+      "field": "Sample_title",
+      "quote": "ATAC_CD8T_0h_H2AZ-cKO_rep2",
+      "source": "GSM9192131"
+     },
+     {
+      "field": "Sample_title",
+      "quote": "ATAC_CD8T_0h_H2AZ-cKO_rep3",
+      "source": "GSM9192132"
+     },
+     {
+      "field": "Sample_title",
+      "quote": "ATAC_CD8T_0h_WT_rep1",
+      "source": "GSM9192133"
+     },
+     {
+      "field": "Sample_title",
+      "quote": "ATAC_CD8T_0h_WT_rep2",
+      "source": "GSM9192134"
+     },
+     {
+      "field": "Sample_title",
+      "quote": "ATAC_CD8T_0h_WT_rep3",
+      "source": "GSM9192135"
+     },
+     {
+      "field": "Sample_title",
+      "quote": "ATAC_CD8T_6h_H2AZ-cKO_rep1",
+      "source": "GSM9192136"
+     },
+     {
+      "field": "Sample_title",
+      "quote": "ATAC_CD8T_6h_H2AZ-cKO_rep2",
+      "source": "GSM9192137"
+     },
+     {
+      "field": "Sample_title",
+      "quote": "ATAC_CD8T_6h_H2AZ-cKO_rep3",
+      "source": "GSM9192138"
+     },
+     {
+      "field": "Sample_title",
+      "quote": "ATAC_CD8T_6h_WT_rep1",
+      "source": "GSM9192139"
+     },
+     {
+      "field": "Sample_title",
+      "quote": "ATAC_CD8T_6h_WT_rep2",
+      "source": "GSM9192140"
+     },
+     {
+      "field": "Sample_title",
+      "quote": "ATAC_CD8T_6h_WT_rep3",
+      "source": "GSM9192141"
+     }
+    ],
+    "status": "quoted",
+    "term": null,
+    "text": "ATAC-seq"
+   }
+  }
+ },
+ {
+  "point": "P2",
+  "label": "time",
+  "deciding": false,
+  "libraries": [
+   "GSM9192130",
+   "GSM9192131",
+   "GSM9192132",
+   "GSM9192133",
+   "GSM9192134",
+   "GSM9192135",
+   "GSM9192142",
+   "GSM9192143",
+   "GSM9192144",
+   "GSM9192145",
+   "GSM9192146",
+   "GSM9192152",
+   "GSM9192153",
+   "GSM9192154",
+   "GSM9192155",
+   "GSM9192158",
+   "GSM9192159",
+   "GSM9192160",
+   "GSM9192161",
+   "GSM9192162",
+   "GSM9192168",
+   "GSM9192169",
+   "GSM9192170",
+   "GSM9192171"
+  ],
+  "wording_only": false,
+  "said": {
+   "claude": {
+    "label": "time",
+    "libraries": [
+     "GSM9192130",
+     "GSM9192131",
+     "GSM9192132",
+     "GSM9192133",
+     "GSM9192134",
+     "GSM9192135"
+    ],
+    "status": "quoted",
+    "text": "0h",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM9192130",
+      "field": "Sample_title",
+      "quote": "ATAC_CD8T_0h"
+     }
+    ],
+    "note": "Time of stimulation."
+   },
+   "gpt": {
+    "label": "time",
+    "libraries": [
+     "GSM9192130",
+     "GSM9192131",
+     "GSM9192132",
+     "GSM9192133",
+     "GSM9192134",
+     "GSM9192135"
+    ],
+    "status": "quoted",
+    "text": "0h",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM9192130",
+      "field": "Sample_title",
+      "quote": "ATAC_CD8T_0h_"
+     }
+    ],
+    "note": null
+   },
+   "gemini": null
+  }
+ },
+ {
+  "point": "P3",
+  "label": "time",
+  "deciding": false,
+  "libraries": [
+   "GSM9192136",
+   "GSM9192137",
+   "GSM9192138",
+   "GSM9192139",
+   "GSM9192140",
+   "GSM9192141"
+  ],
+  "wording_only": false,
+  "said": {
+   "claude": {
+    "label": "time",
+    "libraries": [
+     "GSM9192136",
+     "GSM9192137",
+     "GSM9192138",
+     "GSM9192139",
+     "GSM9192140",
+     "GSM9192141"
+    ],
+    "status": "quoted",
+    "text": "6h",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM9192136",
+      "field": "Sample_title",
+      "quote": "ATAC_CD8T_6h"
+     }
+    ],
+    "note": "Time of stimulation."
+   },
+   "gpt": {
+    "label": "time",
+    "libraries": [
+     "GSM9192136",
+     "GSM9192137",
+     "GSM9192138",
+     "GSM9192139",
+     "GSM9192140",
+     "GSM9192141"
+    ],
+    "status": "quoted",
+    "text": "6h",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM9192136",
+      "field": "Sample_title",
+      "quote": "ATAC_CD8T_6h_"
+     }
+    ],
+    "note": null
+   },
+   "gemini": null
+  }
+ },
+ {
+  "point": "P4",
+  "label": "time",
+  "deciding": false,
+  "libraries": [
+   "GSM9192147",
+   "GSM9192148",
+   "GSM9192149",
+   "GSM9192150",
+   "GSM9192151",
+   "GSM9192156",
+   "GSM9192157",
+   "GSM9192163",
+   "GSM9192164",
+   "GSM9192165",
+   "GSM9192166",
+   "GSM9192167",
+   "GSM9192172",
+   "GSM9192173",
+   "GSM9192174",
+   "GSM9192175"
+  ],
+  "wording_only": false,
+  "said": {
+   "claude": {
+    "label": "time",
+    "libraries": [
+     "GSM9192147",
+     "GSM9192148",
+     "GSM9192149",
+     "GSM9192150",
+     "GSM9192151",
+     "GSM9192156",
+     "GSM9192157",
+     "GSM9192163",
+     "GSM9192164",
+     "GSM9192165",
+     "GSM9192166",
+     "GSM9192167",
+     "GSM9192172",
+     "GSM9192173",
+     "GSM9192174",
+     "GSM9192175"
+    ],
+    "status": "quoted",
+    "text": "24h",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM9192147",
+      "field": "Sample_title",
+      "quote": "CUTandTag_CD8_24h"
+     },
+     {
+      "source": "GSM9192172",
+      "field": "Sample_title",
+      "quote": "PolIIS5P-CUTandTag_24h"
+     }
+    ],
+    "note": "Time of stimulation."
+   },
+   "gpt": {
+    "label": "time",
+    "libraries": [
+     "GSM9192147",
+     "GSM9192148",
+     "GSM9192149",
+     "GSM9192150",
+     "GSM9192151",
+     "GSM9192156",
+     "GSM9192157",
+     "GSM9192163",
+     "GSM9192164",
+     "GSM9192165",
+     "GSM9192166",
+     "GSM9192167",
+     "GSM9192172",
+     "GSM9192173",
+     "GSM9192174",
+     "GSM9192175"
+    ],
+    "status": "quoted",
+    "text": "24h",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM9192147",
+      "field": "Sample_title",
+      "quote": "H3K27ac-CUTandTag_CD8_24h_"
+     },
+     {
+      "source": "GSM9192156",
+      "field": "Sample_title",
+      "quote": "H3K27me3-CUTandTag_CD8_24h_"
+     },
+     {
+      "source": "GSM9192163",
+      "field": "Sample_title",
+      "quote": "H3K4me3-CUTandTag_CD8_24h_"
+     },
+     {
+      "source": "GSM9192172",
+      "field": "Sample_title",
+      "quote": "PolIIS5P-CUTandTag_24h-"
+     }
+    ],
+    "note": null
+   },
+   "gemini": null
+  }
+ },
+ {
+  "point": "P5",
+  "label": "target",
+  "deciding": false,
+  "libraries": [
+   "GSM9192168",
+   "GSM9192169",
+   "GSM9192170",
+   "GSM9192171",
+   "GSM9192172",
+   "GSM9192173",
+   "GSM9192174",
+   "GSM9192175"
+  ],
+  "wording_only": true,
+  "said": {
+   "claude": {
+    "label": "target",
+    "libraries": [
+     "GSM9192168",
+     "GSM9192169",
+     "GSM9192170",
+     "GSM9192171",
+     "GSM9192172",
+     "GSM9192173",
+     "GSM9192174",
+     "GSM9192175"
+    ],
+    "status": "quoted",
+    "text": "PolIIS5P",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM9192168",
+      "field": "Sample_title",
+      "quote": "PolIIS5P-CUTandTag"
+     }
+    ],
+    "note": "RNA polymerase II phosphorylated at serine 5 of its CTD repeat, as the paper's antibody list says."
+   },
+   "gpt": {
+    "label": "target",
+    "libraries": [
+     "GSM9192168",
+     "GSM9192169",
+     "GSM9192170",
+     "GSM9192171",
+     "GSM9192172",
+     "GSM9192173",
+     "GSM9192174",
+     "GSM9192175"
+    ],
+    "status": "quoted",
+    "text": "PolII S5P",
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM9192168",
+      "field": "Sample_title",
+      "quote": "PolIIS5P-CUTandTag"
+     },
+     {
+      "source": "each_sample",
+      "field": "Sample_extract_protocol_ch1",
+      "quote": "DNA for CUT&Tag-seq was cleavaged Under Target & Tagmentation by H2A.Z, H3K4me3, H3K27me3, H3K27ac and PolII S5P antibody in T cells."
+     },
+     {
+      "source": "pmid:42758848",
+      "field": "[MATERIALS AND METHODS > CUT&Tag and computational analysis]",
+      "quote": "anti-RNA polymerase II CTD repeat YSPTSPS (phospho S5)"
+     }
+    ],
+    "note": null
+   },
+   "gemini": {
+    "label": "target",
+    "libraries": [
+     "GSM9192168",
+     "GSM9192169",
+     "GSM9192170",
+     "GSM9192171",
+     "GSM9192172",
+     "GSM9192173",
+     "GSM9192174",
+     "GSM9192175"
+    ],
+    "note": "Written 'PolIIS5P' in Sample_title, 'PolII S5P' in Sample_extract_protocol_ch1, and 'RNA polymerase II CTD repeat YSPTSPS (phospho S5)' in pmid:42758848.",
+    "passages": [
+     {
+      "field": "Sample_extract_protocol_ch1",
+      "quote": "DNA for CUT&Tag-seq was cleavaged Under Target & Tagmentation by H2A.Z, H3K4me3, H3K27me3, H3K27ac and PolII S5P antibody in T cells.",
+      "source": "each_sample"
+     },
+     {
+      "field": "Sample_title",
+      "quote": "PolIIS5P-CUTandTag_0h-H2AZKO_rep1",
+      "source": "GSM9192168"
+     },
+     {
+      "field": "Sample_title",
+      "quote": "PolIIS5P-CUTandTag_0h-H2AZKO_rep2",
+      "source": "GSM9192169"
+     },
+     {
+      "field": "Sample_title",
+      "quote": "PolIIS5P-CUTandTag_0h-WT_rep1",
+      "source": "GSM9192170"
+     },
+     {
+      "field": "Sample_title",
+      "quote": "PolIIS5P-CUTandTag_0h-WT_rep2",
+      "source": "GSM9192171"
+     },
+     {
+      "field": "Sample_title",
+      "quote": "PolIIS5P-CUTandTag_24h-H2AZKO_rep1",
+      "source": "GSM9192172"
+     },
+     {
+      "field": "Sample_title",
+      "quote": "PolIIS5P-CUTandTag_24h-H2AZKO_rep2",
+      "source": "GSM9192173"
+     },
+     {
+      "field": "Sample_title",
+      "quote": "PolIIS5P-CUTandTag_24h-WT_rep1",
+      "source": "GSM9192174"
+     },
+     {
+      "field": "Sample_title",
+      "quote": "PolIIS5P-CUTandTag_24h-WT_rep2",
+      "source": "GSM9192175"
+     }
+    ],
+    "status": "quoted",
+    "term": null,
+    "text": "PolII S5P"
+   }
+  }
+ }
+]

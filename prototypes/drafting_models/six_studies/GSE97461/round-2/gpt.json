@@ -1,0 +1,14 @@
+{
+ "points": [
+  {
+   "point": "P1",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "All three GEO records identify NIH-3T3 as the cell line, and the paper gives no separate cell type. The labels distinguish cell_type from cell_line. Nothing makes cell_type inapplicable to cultured cells, and the rule page says missing nondeciding labels are recorded as unknown. Reader Y agrees."
+  }
+ ]
+}

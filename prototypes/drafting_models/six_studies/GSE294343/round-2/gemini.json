@@ -1,0 +1,74 @@
+{
+ "points": [
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P1",
+   "reason": "Against Reader X ('unknown'): Sample_title numbers CX controls rep1–rep5 but LGE controls only rep1, rep4, and rep5 (skipping rep2 and rep3), showing that rep numbers identify fetal donors across regions rather than independent per-region counters; SRA deposited_files confirm that both the LGE runs (GSM8902715–GSM8902718) and CX runs (GSM8902728–GSM8902731) share the specimen identifier CTRL_15w (parallel to HD_16w for the single 16-week HD fetal brain). Reader Y ('hCTR rep1') means the same donor and merely omits the comma from Sample_title ('hCTR, LGE, rep1, lib01').",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P2",
+   "reason": "Against Reader Y ('unknown'): Sample_title skips rep2 and rep3 in LGE (having only rep1, rep4, and rep5 in LGE versus rep1–rep5 in CX), showing that rep4 identifies the same control fetal donor across both regions, and SRA deposited_files confirm that both the LGE runs (GSM8902719–GSM8902722) and CX runs (GSM8902740–GSM8902743) share the specimen identifier TO_04. Reader X ('hCTR rep4') means the same donor and merely omits the comma from Sample_title ('hCTR, LGE, rep4, lib01').",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P3",
+   "reason": "Against Reader X ('unknown'): Sample_title skips rep2 and rep3 in LGE (having only rep1, rep4, and rep5 in LGE versus rep1–rep5 in CX), showing that rep5 identifies the same control fetal donor across both regions, and SRA deposited_files confirm that both the LGE runs (GSM8902723–GSM8902725) and CX runs (GSM8902744–GSM8902747) share the specimen identifier CTRL_06. Reader Y ('hCTR rep5') means the same donor and merely omits the comma from Sample_title ('hCTR, LGE, rep5, lib01').",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P4",
+   "reason": "All three answers identify the same single human HD fetal donor across all six libraries. Against Reader X ('human HD fetal brain', quoted) and Reader Y ('a rare, anatomically intact human HD fetal brain', quoted): LABELS defines donor as 'the person or animal the material came from', whereas those phrases quote the dissected organ ('brain', with narrative modifiers in Reader Y) rather than a donor identifier, and linking the singular brain in Series_summary to the six hHD libraries (which carry no rep number in Sample_title and share HD_16w in SRA deposited_files) is an inference rather than a quoted donor ID; 'hHD' also matches the Sample_title donor convention of 'hCTR, rep1'–'hCTR, rep5'.",
+   "same_meaning": true,
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P5",
+   "reason": "Against Reader X ('unknown'): all four libraries are technical libraries (lib01–lib04) from one region only (Brain Cortex, 'hCTR, CX, rep2, lib01'–'lib04'), so no cross-region mapping is even needed here; moreover, LGE lacks rep2 (confirming donor-level rep numbering across the series) and all four runs share the specimen identifier TO_02 in SRA deposited_files. Reader Y ('hCTR rep2') means the same donor and merely omits the comma from Sample_title ('hCTR, CX, rep2, lib01').",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P6",
+   "reason": "Against Reader Y ('unknown'): all four libraries are technical libraries (lib01–lib04) from one region only (Brain Cortex, 'hCTR, CX, rep3, lib01'–'lib04'), so no cross-region mapping is even needed here; moreover, LGE lacks rep3 (confirming donor-level rep numbering across the series) and all four runs share the specimen identifier TO_03 in SRA deposited_files. Reader X ('hCTR rep3') means the same donor and merely omits the comma from Sample_title ('hCTR, CX, rep3, lib01').",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  },
+  {
+   "decision": "keep",
+   "passages": [],
+   "point": "P7",
+   "reason": "Against Readers X and Y ('unknown'): the libraries do not have an unrecorded single cell type. Series_overall_design states that 'Single-cells were extracted from both lateral ganglionic eminence and brain cortex', Sample_characteristics_ch1 identifies each sample solely by tissue, and Series_summary confirms that unsorted multi-cell-type tissue populations were profiled ('early, cell type–specific transcriptional vulnerabilities', 'Neural progenitors displayed the highest number of differentially expressed genes in the human fetal brain', and 'cellular interactions'). Under the RULE PAGE rule that 'A special step that the records never mention counts as not done', no cell-type sorting or selection occurred, so a single library-level cell_type is not_applicable rather than unknown.",
+   "same_meaning": false,
+   "status": null,
+   "term": null,
+   "text": null
+  }
+ ]
+}

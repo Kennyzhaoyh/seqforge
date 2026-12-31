@@ -1,0 +1,30 @@
+{
+ "points": [
+  {
+   "decision": "change",
+   "passages": [
+    {
+     "field": "Sample_source_name_ch1",
+     "quote": "NIH-3T3 cell line",
+     "source": "GSM3475596"
+    },
+    {
+     "field": "Sample_source_name_ch1",
+     "quote": "NIH-3T3 cell line",
+     "source": "GSM3475597"
+    },
+    {
+     "field": "Sample_source_name_ch1",
+     "quote": "NIH-3T3 cell line",
+     "source": "GSM3475598"
+    }
+   ],
+   "point": "P1",
+   "reason": "In round 1 I treated cell_type as not_applicable because these libraries come from a cell line, overlooking that cultured cells still have a biological cell type (unlike primary cells lacking a cell_line). GSM3475596, GSM3475597, and GSM3475598 (Sample_source_name_ch1: 'NIH-3T3 cell line'; Sample_characteristics_ch1: 'cell line: NIH-3T3') and pmid:30485811 ([STAR★METHODS > EXPERIMENTAL MODEL AND SUBJECT DETAILS > Cell Lines]: 'NIH 3T3 cells were grown at 37°C at 5% CO2 in DMEM...') identify the cells only by their cell line name without stating what cell type NIH-3T3 cells are. Under the RULE PAGE ('A missing label that the rule does not use, such as sex or age, is recorded as unknown and raises no question.'), an applicable non-deciding label left unstated by the sources should be recorded as unknown rather than not_applicable.",
+   "same_meaning": false,
+   "status": "unknown",
+   "term": null,
+   "text": null
+  }
+ ]
+}

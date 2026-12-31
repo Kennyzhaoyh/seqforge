@@ -1,0 +1,1132 @@
+{
+ "study": "GSE306052",
+ "groups": [
+  {
+   "name": "ATAC-seq of naive and 6 h activated CD8+ T cells, WT and H2AZ-cKO",
+   "libraries": [
+    {
+     "id": "GSM9192130",
+     "samples": [
+      "GSM9192130"
+     ]
+    },
+    {
+     "id": "GSM9192131",
+     "samples": [
+      "GSM9192131"
+     ]
+    },
+    {
+     "id": "GSM9192132",
+     "samples": [
+      "GSM9192132"
+     ]
+    },
+    {
+     "id": "GSM9192133",
+     "samples": [
+      "GSM9192133"
+     ]
+    },
+    {
+     "id": "GSM9192134",
+     "samples": [
+      "GSM9192134"
+     ]
+    },
+    {
+     "id": "GSM9192135",
+     "samples": [
+      "GSM9192135"
+     ]
+    },
+    {
+     "id": "GSM9192136",
+     "samples": [
+      "GSM9192136"
+     ]
+    },
+    {
+     "id": "GSM9192137",
+     "samples": [
+      "GSM9192137"
+     ]
+    },
+    {
+     "id": "GSM9192138",
+     "samples": [
+      "GSM9192138"
+     ]
+    },
+    {
+     "id": "GSM9192139",
+     "samples": [
+      "GSM9192139"
+     ]
+    },
+    {
+     "id": "GSM9192140",
+     "samples": [
+      "GSM9192140"
+     ]
+    },
+    {
+     "id": "GSM9192141",
+     "samples": [
+      "GSM9192141"
+     ]
+    }
+   ],
+   "verdict": "refuse",
+   "reasons": [
+    {
+     "word": "technology_not_on_list",
+     "name": "ATAC-seq"
+    }
+   ],
+   "why": "These are bulk ATAC-seq libraries of genomic DNA. The support list takes open chromatin only as the ATAC part of 10x Multiome, so no line takes them.",
+   "facts": [
+    {
+     "label": "species",
+     "libraries": null,
+     "status": "quoted",
+     "text": "Mus musculus",
+     "term": "Mus musculus",
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_organism_ch1",
+       "quote": "Mus musculus"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "assay",
+     "libraries": null,
+     "status": "quoted",
+     "text": "ATAC-seq",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192130",
+       "field": "Sample_title",
+       "quote": "ATAC_CD8T_"
+      },
+      {
+       "source": "each_sample",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "ATAC-seq library was constructed by TruePrep DNA Library Prep Kit V2 for Illumina (Vazyme, #TD501-01)"
+      },
+      {
+       "source": "pmid:42758848",
+       "field": "[MATERIALS AND METHODS > ATAC-seq and computational analysis]",
+       "quote": "6 hours post–anti-CD3/CD28 stimulation) CD8+ T cells isolated from WT or cKO mice were subjected to ATAC-seq"
+      }
+     ],
+     "note": "The protocol and processing text is shared by all Samples of the series, and its line 'Library strategy: CUT&Tag' stands on these Samples too. The title, the library name and the file names say which assay each library is."
+    },
+    {
+     "label": "rna_type",
+     "libraries": null,
+     "status": "not_applicable",
+     "text": null,
+     "term": null,
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_molecule_ch1",
+       "quote": "genomic DNA"
+      }
+     ],
+     "note": "The library is made from genomic DNA and holds no RNA."
+    },
+    {
+     "label": "other_species",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": null
+    },
+    {
+     "label": "sample_mark",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": null
+    },
+    {
+     "label": "parental_copies",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": null
+    },
+    {
+     "label": "read_missing",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "Each run has two reads of 150 bases, and the depositor's R1 and R2 files are listed."
+    },
+    {
+     "label": "biosample",
+     "libraries": null,
+     "status": "unknown",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The titles number the replicates, but no source says whether the 0h and 6h libraries with the same replicate number come from the same cells."
+    },
+    {
+     "label": "donor",
+     "libraries": null,
+     "status": "unknown",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The cells come from WT or cKO mice, and no source names the animal of a library."
+    },
+    {
+     "label": "tissue",
+     "libraries": null,
+     "status": "quoted",
+     "text": "spleen",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192130",
+       "field": "Sample_characteristics_ch1",
+       "quote": "tissue: spleen"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "cell_type",
+     "libraries": null,
+     "status": "quoted",
+     "text": "naive CD8+ T cell",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192130",
+       "field": "Sample_characteristics_ch1",
+       "quote": "cell type: naive CD8+ T cell"
+      }
+     ],
+     "note": "The 6h libraries carry the same value, although their naive cells were stimulated before collection and the paper calls them activated CD8+ T cells."
+    },
+    {
+     "label": "cell_line",
+     "libraries": null,
+     "status": "not_applicable",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "Primary cells from mouse spleen."
+    },
+    {
+     "label": "genotype",
+     "libraries": [
+      "GSM9192130",
+      "GSM9192131",
+      "GSM9192132",
+      "GSM9192136",
+      "GSM9192137",
+      "GSM9192138"
+     ],
+     "status": "quoted",
+     "text": "H2AZ-cKO",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192130",
+       "field": "Sample_characteristics_ch1",
+       "quote": "genotype: H2AZ-cKO"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "genotype",
+     "libraries": [
+      "GSM9192133",
+      "GSM9192134",
+      "GSM9192135",
+      "GSM9192139",
+      "GSM9192140",
+      "GSM9192141"
+     ],
+     "status": "quoted",
+     "text": "WT",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192133",
+       "field": "Sample_characteristics_ch1",
+       "quote": "genotype: WT"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "treatment",
+     "libraries": [
+      "GSM9192130",
+      "GSM9192131",
+      "GSM9192132",
+      "GSM9192133",
+      "GSM9192134",
+      "GSM9192135"
+     ],
+     "status": "not_applicable",
+     "text": null,
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192130",
+       "field": "Sample_characteristics_ch1",
+       "quote": "treatment: unstimulated"
+      }
+     ],
+     "note": "The record's treatment field says 'unstimulated': no treatment was applied."
+    },
+    {
+     "label": "treatment",
+     "libraries": [
+      "GSM9192136",
+      "GSM9192137",
+      "GSM9192138",
+      "GSM9192139",
+      "GSM9192140",
+      "GSM9192141"
+     ],
+     "status": "quoted",
+     "text": "anti-CD3/CD28_6h",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192136",
+       "field": "Sample_characteristics_ch1",
+       "quote": "treatment: anti-CD3/CD28_6h"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "time",
+     "libraries": [
+      "GSM9192130",
+      "GSM9192131",
+      "GSM9192132",
+      "GSM9192133",
+      "GSM9192134",
+      "GSM9192135"
+     ],
+     "status": "quoted",
+     "text": "0h",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192130",
+       "field": "Sample_title",
+       "quote": "ATAC_CD8T_0h"
+      }
+     ],
+     "note": "Time of stimulation."
+    },
+    {
+     "label": "time",
+     "libraries": [
+      "GSM9192136",
+      "GSM9192137",
+      "GSM9192138",
+      "GSM9192139",
+      "GSM9192140",
+      "GSM9192141"
+     ],
+     "status": "quoted",
+     "text": "6h",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192136",
+       "field": "Sample_title",
+       "quote": "ATAC_CD8T_6h"
+      }
+     ],
+     "note": "Time of stimulation."
+    }
+   ]
+  },
+  {
+   "name": "CUT&Tag of naive and 24 h activated CD8+ T cells, WT and H2AZ-cKO, with IgG controls",
+   "libraries": [
+    {
+     "id": "GSM9192142",
+     "samples": [
+      "GSM9192142"
+     ]
+    },
+    {
+     "id": "GSM9192143",
+     "samples": [
+      "GSM9192143"
+     ]
+    },
+    {
+     "id": "GSM9192144",
+     "samples": [
+      "GSM9192144"
+     ]
+    },
+    {
+     "id": "GSM9192145",
+     "samples": [
+      "GSM9192145"
+     ]
+    },
+    {
+     "id": "GSM9192146",
+     "samples": [
+      "GSM9192146"
+     ]
+    },
+    {
+     "id": "GSM9192147",
+     "samples": [
+      "GSM9192147"
+     ]
+    },
+    {
+     "id": "GSM9192148",
+     "samples": [
+      "GSM9192148"
+     ]
+    },
+    {
+     "id": "GSM9192149",
+     "samples": [
+      "GSM9192149"
+     ]
+    },
+    {
+     "id": "GSM9192150",
+     "samples": [
+      "GSM9192150"
+     ]
+    },
+    {
+     "id": "GSM9192151",
+     "samples": [
+      "GSM9192151"
+     ]
+    },
+    {
+     "id": "GSM9192152",
+     "samples": [
+      "GSM9192152"
+     ]
+    },
+    {
+     "id": "GSM9192153",
+     "samples": [
+      "GSM9192153"
+     ]
+    },
+    {
+     "id": "GSM9192154",
+     "samples": [
+      "GSM9192154"
+     ]
+    },
+    {
+     "id": "GSM9192155",
+     "samples": [
+      "GSM9192155"
+     ]
+    },
+    {
+     "id": "GSM9192156",
+     "samples": [
+      "GSM9192156"
+     ]
+    },
+    {
+     "id": "GSM9192157",
+     "samples": [
+      "GSM9192157"
+     ]
+    },
+    {
+     "id": "GSM9192158",
+     "samples": [
+      "GSM9192158"
+     ]
+    },
+    {
+     "id": "GSM9192159",
+     "samples": [
+      "GSM9192159"
+     ]
+    },
+    {
+     "id": "GSM9192160",
+     "samples": [
+      "GSM9192160"
+     ]
+    },
+    {
+     "id": "GSM9192161",
+     "samples": [
+      "GSM9192161"
+     ]
+    },
+    {
+     "id": "GSM9192162",
+     "samples": [
+      "GSM9192162"
+     ]
+    },
+    {
+     "id": "GSM9192163",
+     "samples": [
+      "GSM9192163"
+     ]
+    },
+    {
+     "id": "GSM9192164",
+     "samples": [
+      "GSM9192164"
+     ]
+    },
+    {
+     "id": "GSM9192165",
+     "samples": [
+      "GSM9192165"
+     ]
+    },
+    {
+     "id": "GSM9192166",
+     "samples": [
+      "GSM9192166"
+     ]
+    },
+    {
+     "id": "GSM9192167",
+     "samples": [
+      "GSM9192167"
+     ]
+    },
+    {
+     "id": "GSM9192168",
+     "samples": [
+      "GSM9192168"
+     ]
+    },
+    {
+     "id": "GSM9192169",
+     "samples": [
+      "GSM9192169"
+     ]
+    },
+    {
+     "id": "GSM9192170",
+     "samples": [
+      "GSM9192170"
+     ]
+    },
+    {
+     "id": "GSM9192171",
+     "samples": [
+      "GSM9192171"
+     ]
+    },
+    {
+     "id": "GSM9192172",
+     "samples": [
+      "GSM9192172"
+     ]
+    },
+    {
+     "id": "GSM9192173",
+     "samples": [
+      "GSM9192173"
+     ]
+    },
+    {
+     "id": "GSM9192174",
+     "samples": [
+      "GSM9192174"
+     ]
+    },
+    {
+     "id": "GSM9192175",
+     "samples": [
+      "GSM9192175"
+     ]
+    }
+   ],
+   "verdict": "refuse",
+   "reasons": [
+    {
+     "word": "technology_not_on_list",
+     "name": "CUT&Tag"
+    }
+   ],
+   "why": "These are CUT&Tag libraries of genomic DNA, and no line of the support list takes CUT&Tag. The three IgG controls went through CUT&Tag themselves, so they get the same verdict.",
+   "facts": [
+    {
+     "label": "species",
+     "libraries": null,
+     "status": "quoted",
+     "text": "Mus musculus",
+     "term": "Mus musculus",
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_organism_ch1",
+       "quote": "Mus musculus"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "assay",
+     "libraries": null,
+     "status": "quoted",
+     "text": "CUT&Tag",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192142",
+       "field": "Sample_title",
+       "quote": "CUTandTag_"
+      },
+      {
+       "source": "each_sample",
+       "field": "Sample_data_processing",
+       "quote": "Library strategy: CUT&Tag"
+      },
+      {
+       "source": "each_sample",
+       "field": "Sample_extract_protocol_ch1",
+       "quote": "CUT&Tag libraries was performed using the Hyperactive Universal CUT&Tag Assay Kit for Illumina Pro (Vazyme, #TD904)"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "rna_type",
+     "libraries": null,
+     "status": "not_applicable",
+     "text": null,
+     "term": null,
+     "passages": [
+      {
+       "source": "each_sample",
+       "field": "Sample_molecule_ch1",
+       "quote": "genomic DNA"
+      }
+     ],
+     "note": "The library is made from genomic DNA and holds no RNA."
+    },
+    {
+     "label": "other_species",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The paper names a Drosophila spike-in genome only for its native ChIP-seq, and a DNA spike-in of unnamed origin only for CUT&Tag-qPCR. Neither is said of these libraries."
+    },
+    {
+     "label": "sample_mark",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": null
+    },
+    {
+     "label": "parental_copies",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": null
+    },
+    {
+     "label": "read_missing",
+     "libraries": null,
+     "status": "not_raised",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "Each run has two reads of 150 bases, and the depositor's R1 and R2 files are listed."
+    },
+    {
+     "label": "biosample",
+     "libraries": null,
+     "status": "unknown",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "No source says which libraries share the same cells. By title, the IgG control GSM9192144 goes with the H3K27ac 0h libraries, GSM9192149 with H3K27ac 24h, GSM9192160 with H3K4me3 0h and GSM9192165 with H3K4me3 24h. All four controls are WT, and nothing ties one to a replicate."
+    },
+    {
+     "label": "donor",
+     "libraries": null,
+     "status": "unknown",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "The cells come from WT or cKO mice, and no source names the animal of a library."
+    },
+    {
+     "label": "tissue",
+     "libraries": null,
+     "status": "quoted",
+     "text": "spleen",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192142",
+       "field": "Sample_characteristics_ch1",
+       "quote": "tissue: spleen"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "cell_type",
+     "libraries": null,
+     "status": "quoted",
+     "text": "naive CD8+ T cell",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192142",
+       "field": "Sample_characteristics_ch1",
+       "quote": "cell type: naive CD8+ T cell"
+      }
+     ],
+     "note": "The 24h libraries carry the same value, although their naive cells were stimulated before collection and the paper calls them activated CD8+ T cells."
+    },
+    {
+     "label": "cell_line",
+     "libraries": null,
+     "status": "not_applicable",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "Primary cells from mouse spleen."
+    },
+    {
+     "label": "genotype",
+     "libraries": [
+      "GSM9192142",
+      "GSM9192143",
+      "GSM9192147",
+      "GSM9192148",
+      "GSM9192152",
+      "GSM9192153",
+      "GSM9192156",
+      "GSM9192158",
+      "GSM9192159",
+      "GSM9192163",
+      "GSM9192164",
+      "GSM9192168",
+      "GSM9192169",
+      "GSM9192172",
+      "GSM9192173"
+     ],
+     "status": "quoted",
+     "text": "H2AZ-cKO",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192142",
+       "field": "Sample_characteristics_ch1",
+       "quote": "genotype: H2AZ-cKO"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "genotype",
+     "libraries": [
+      "GSM9192144",
+      "GSM9192145",
+      "GSM9192146",
+      "GSM9192149",
+      "GSM9192150",
+      "GSM9192151",
+      "GSM9192154",
+      "GSM9192155",
+      "GSM9192157",
+      "GSM9192160",
+      "GSM9192161",
+      "GSM9192162",
+      "GSM9192165",
+      "GSM9192166",
+      "GSM9192167",
+      "GSM9192170",
+      "GSM9192171",
+      "GSM9192174",
+      "GSM9192175"
+     ],
+     "status": "quoted",
+     "text": "WT",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192144",
+       "field": "Sample_characteristics_ch1",
+       "quote": "genotype: WT"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "treatment",
+     "libraries": [
+      "GSM9192142",
+      "GSM9192143",
+      "GSM9192144",
+      "GSM9192145",
+      "GSM9192146",
+      "GSM9192152",
+      "GSM9192153",
+      "GSM9192154",
+      "GSM9192155",
+      "GSM9192158",
+      "GSM9192159",
+      "GSM9192160",
+      "GSM9192161",
+      "GSM9192162",
+      "GSM9192168",
+      "GSM9192169",
+      "GSM9192170",
+      "GSM9192171"
+     ],
+     "status": "not_applicable",
+     "text": null,
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192142",
+       "field": "Sample_characteristics_ch1",
+       "quote": "treatment: unstimulated"
+      }
+     ],
+     "note": "The record's treatment field says 'unstimulated': no treatment was applied."
+    },
+    {
+     "label": "treatment",
+     "libraries": [
+      "GSM9192147",
+      "GSM9192148",
+      "GSM9192149",
+      "GSM9192150",
+      "GSM9192151",
+      "GSM9192156",
+      "GSM9192157",
+      "GSM9192163",
+      "GSM9192164",
+      "GSM9192165",
+      "GSM9192166",
+      "GSM9192167",
+      "GSM9192172",
+      "GSM9192173",
+      "GSM9192174",
+      "GSM9192175"
+     ],
+     "status": "quoted",
+     "text": "anti-CD3/CD28_24h",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192147",
+       "field": "Sample_characteristics_ch1",
+       "quote": "treatment: anti-CD3/CD28_24h"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "time",
+     "libraries": [
+      "GSM9192142",
+      "GSM9192143",
+      "GSM9192144",
+      "GSM9192145",
+      "GSM9192146",
+      "GSM9192152",
+      "GSM9192153",
+      "GSM9192154",
+      "GSM9192155",
+      "GSM9192158",
+      "GSM9192159",
+      "GSM9192160",
+      "GSM9192161",
+      "GSM9192162",
+      "GSM9192168",
+      "GSM9192169",
+      "GSM9192170",
+      "GSM9192171"
+     ],
+     "status": "quoted",
+     "text": "0h",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192142",
+       "field": "Sample_title",
+       "quote": "CUTandTag_CD8_0h"
+      },
+      {
+       "source": "GSM9192168",
+       "field": "Sample_title",
+       "quote": "PolIIS5P-CUTandTag_0h"
+      }
+     ],
+     "note": "Time of stimulation."
+    },
+    {
+     "label": "time",
+     "libraries": [
+      "GSM9192147",
+      "GSM9192148",
+      "GSM9192149",
+      "GSM9192150",
+      "GSM9192151",
+      "GSM9192156",
+      "GSM9192157",
+      "GSM9192163",
+      "GSM9192164",
+      "GSM9192165",
+      "GSM9192166",
+      "GSM9192167",
+      "GSM9192172",
+      "GSM9192173",
+      "GSM9192174",
+      "GSM9192175"
+     ],
+     "status": "quoted",
+     "text": "24h",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192147",
+       "field": "Sample_title",
+       "quote": "CUTandTag_CD8_24h"
+      },
+      {
+       "source": "GSM9192172",
+       "field": "Sample_title",
+       "quote": "PolIIS5P-CUTandTag_24h"
+      }
+     ],
+     "note": "Time of stimulation."
+    },
+    {
+     "label": "target",
+     "libraries": [
+      "GSM9192142",
+      "GSM9192143",
+      "GSM9192145",
+      "GSM9192146",
+      "GSM9192147",
+      "GSM9192148",
+      "GSM9192150",
+      "GSM9192151"
+     ],
+     "status": "quoted",
+     "text": "H3K27ac",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192142",
+       "field": "Sample_title",
+       "quote": "H3K27ac-CUTandTag"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "target",
+     "libraries": [
+      "GSM9192152",
+      "GSM9192153",
+      "GSM9192154",
+      "GSM9192155",
+      "GSM9192156",
+      "GSM9192157"
+     ],
+     "status": "quoted",
+     "text": "H3K27me3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192152",
+       "field": "Sample_title",
+       "quote": "H3K27me3-CUTandTag"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "target",
+     "libraries": [
+      "GSM9192158",
+      "GSM9192159",
+      "GSM9192161",
+      "GSM9192162",
+      "GSM9192163",
+      "GSM9192164",
+      "GSM9192166",
+      "GSM9192167"
+     ],
+     "status": "quoted",
+     "text": "H3K4me3",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192158",
+       "field": "Sample_title",
+       "quote": "H3K4me3-CUTandTag"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "target",
+     "libraries": [
+      "GSM9192168",
+      "GSM9192169",
+      "GSM9192170",
+      "GSM9192171",
+      "GSM9192172",
+      "GSM9192173",
+      "GSM9192174",
+      "GSM9192175"
+     ],
+     "status": "quoted",
+     "text": "PolIIS5P",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192168",
+       "field": "Sample_title",
+       "quote": "PolIIS5P-CUTandTag"
+      }
+     ],
+     "note": "RNA polymerase II phosphorylated at serine 5 of its CTD repeat, as the paper's antibody list says."
+    },
+    {
+     "label": "target",
+     "libraries": [
+      "GSM9192144",
+      "GSM9192149",
+      "GSM9192160",
+      "GSM9192165"
+     ],
+     "status": "not_applicable",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "IgG control library. The mark in its title names the experiment it belongs to."
+    },
+    {
+     "label": "control_type",
+     "libraries": [
+      "GSM9192144",
+      "GSM9192149",
+      "GSM9192160",
+      "GSM9192165"
+     ],
+     "status": "quoted",
+     "text": "IgG",
+     "term": null,
+     "passages": [
+      {
+       "source": "GSM9192144",
+       "field": "Sample_title",
+       "quote": "IgG-Ctr"
+      }
+     ],
+     "note": null
+    },
+    {
+     "label": "control_type",
+     "libraries": [
+      "GSM9192142",
+      "GSM9192143",
+      "GSM9192145",
+      "GSM9192146",
+      "GSM9192147",
+      "GSM9192148",
+      "GSM9192150",
+      "GSM9192151",
+      "GSM9192152",
+      "GSM9192153",
+      "GSM9192154",
+      "GSM9192155",
+      "GSM9192156",
+      "GSM9192157",
+      "GSM9192158",
+      "GSM9192159",
+      "GSM9192161",
+      "GSM9192162",
+      "GSM9192163",
+      "GSM9192164",
+      "GSM9192166",
+      "GSM9192167",
+      "GSM9192168",
+      "GSM9192169",
+      "GSM9192170",
+      "GSM9192171",
+      "GSM9192172",
+      "GSM9192173",
+      "GSM9192174",
+      "GSM9192175"
+     ],
+     "status": "not_applicable",
+     "text": null,
+     "term": null,
+     "passages": [],
+     "note": "Pull-down library."
+    }
+   ]
+  }
+ ],
+ "varied": [
+  "assay",
+  "target",
+  "genotype",
+  "treatment",
+  "time"
+ ],
+ "doubts": [
+  "The 12 ATAC Samples also hold the shared line 'Library strategy: CUT&Tag'. It was read as text copied to all Samples, because titles, library names, file names and the paper's 6 h time point say ATAC-seq. Read strictly, assay could be called contradicted. Both answers lead to a refusal with technology_not_on_list, but the name would change.",
+  "The RULE PAGE and the labels have no term for the rna_type of a DNA library. It is given as not_applicable, in line with 'rna_type: na' on the 10x Multiome ATAC line of the support list.",
+  "biosample is unknown for all libraries, so no pull-down is tied to its IgG control by a shared value. The titles match controls to mark and time only. H3K27me3 and PolIIS5P have no control of their own, and no control is from H2AZ-cKO cells.",
+  "Several CUT&Tag runs have up to 6% of reads that start with ATAACTCAAT (read 1) or TCGTCGATGG (read 2), such as SRR35085758 and SRR35085747. No record explains this. It could be a DNA spike-in, which the paper mentions only for CUT&Tag-qPCR, without its origin. It does not change the verdict.",
+  "The IgG controls GSM9192149 and GSM9192165 have the same code Q0181W0176 in their file names, on different lanes. They could be one library sequenced twice, but other clearly different libraries also share codes (such as GSM9192145 and GSM9192150), so they are kept as two libraries.",
+  "For the 0h libraries the treatment field says 'unstimulated'. It is given as not_applicable because no treatment was applied, with the field's words as the passage.",
+  "The records give the cell type of the stimulated libraries as 'naive CD8+ T cell', while the protocol and the paper call them activated CD8+ T cells.",
+  "The protocol lists an H2A.Z antibody for CUT&Tag, but no Sample of this series is an H2A.Z library."
+ ]
+}

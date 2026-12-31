@@ -1,0 +1,112 @@
+{
+ "points": [
+  {
+   "point": "P1",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "All nine records explicitly designate Control as the treatment. The protocol defines this condition as culture without cyclic tensile strain. Marking treatment as not applicable would discard the experimental comparison."
+  },
+  {
+   "point": "P2",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "The overall design explicitly specifies three replicates per individual and single-cell sequencing of one replicate. The replicate 1 label identifies that planned link between the bulk samples and both single-cell libraries."
+  },
+  {
+   "point": "P3",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "The overall design specifies bulk sequencing from each of three planned replicates, and the summary explicitly describes measuring technical variation. Omitting replicate 2 loses this design information across all six donor-treatment combinations."
+  },
+  {
+   "point": "P4",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "The third replicate is explicitly part of the planned three-replicate design across individuals and treatments. The study measured technical variation, so omitting this label loses relevant design information."
+  },
+  {
+   "point": "P5",
+   "same_meaning": false,
+   "decision": "change",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [
+    {
+     "source": "GSE165874",
+     "field": "Series_overall_design",
+     "quote": "We collected RNA-seq data from iPSC-derived chondrogenic cells under control conditions and following cyclic tensile strain in 3 individuals."
+    },
+    {
+     "source": "GSM5051891",
+     "field": "Sample_characteristics_ch1",
+     "quote": "Sex: F"
+    }
+   ],
+   "reason": "I overlooked the LABELS requirement that additional labels be varied on purpose. F is recorded for donor NA18855, but the design gives no evidence that donors were selected or compared by sex. Omit this optional label."
+  },
+  {
+   "point": "P6",
+   "same_meaning": false,
+   "decision": "change",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [
+    {
+     "source": "GSE165874",
+     "field": "Series_overall_design",
+     "quote": "We collected RNA-seq data from iPSC-derived chondrogenic cells under control conditions and following cyclic tensile strain in 3 individuals."
+    },
+    {
+     "source": "GSM5051897",
+     "field": "Sample_characteristics_ch1",
+     "quote": "Sex: M"
+    },
+    {
+     "source": "GSM5051903",
+     "field": "Sample_characteristics_ch1",
+     "quote": "Sex: M"
+    }
+   ],
+   "reason": "I overlooked the requirement that additional labels be varied on purpose. M describes donors NA18856 and NA19160, but the study design does not establish sex as an intentional experimental factor. Omit this optional label."
+  },
+  {
+   "point": "P7",
+   "same_meaning": false,
+   "decision": "change",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [
+    {
+     "source": "GSM5051909",
+     "field": "Sample_extract_protocol_ch1",
+     "quote": "contained NA19160 control, NA18856 control, and NA18855 strain-treatment cells combined in equal proportions."
+    },
+    {
+     "source": "GSM5051910",
+     "field": "Sample_extract_protocol_ch1",
+     "quote": "contained NA19160 strain-treatment and NA18855 control cells in equal proportions."
+    }
+   ],
+   "reason": "I misread the requirement that additional labels be varied on purpose. Both wells explicitly contain male and female donors, but their protocols describe pooling by donor and treatment without establishing an intentional variation in sex. Omit this optional label."
+  }
+ ]
+}

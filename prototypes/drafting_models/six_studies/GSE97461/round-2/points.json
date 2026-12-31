@@ -1,0 +1,48 @@
+[
+ {
+  "point": "P1",
+  "label": "cell_type",
+  "deciding": false,
+  "libraries": [
+   "GSM3475596",
+   "GSM3475597",
+   "GSM3475598"
+  ],
+  "wording_only": true,
+  "said": {
+   "claude": {
+    "label": "cell_type",
+    "libraries": null,
+    "status": "unknown",
+    "text": null,
+    "term": null,
+    "passages": [],
+    "note": "The sources name only the cell line and not its cell type."
+   },
+   "gpt": {
+    "label": "cell_type",
+    "libraries": null,
+    "status": "unknown",
+    "text": null,
+    "term": null,
+    "passages": [
+     {
+      "source": "GSM3475596",
+      "field": "Sample_source_name_ch1",
+      "quote": "NIH-3T3 cell line"
+     }
+    ],
+    "note": "The supplied sources identify the cell line without specifying a cell type independently."
+   },
+   "gemini": {
+    "label": "cell_type",
+    "libraries": null,
+    "note": null,
+    "passages": [],
+    "status": "not_applicable",
+    "term": null,
+    "text": null
+   }
+  }
+ }
+]

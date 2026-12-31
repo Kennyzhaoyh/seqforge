@@ -1,0 +1,104 @@
+{
+ "points": [
+  {
+   "point": "P1",
+   "same_meaning": true,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "P5 already records WT for APP in these same 24 libraries. The spaced label would duplicate app_genotype."
+  },
+  {
+   "point": "P2",
+   "same_meaning": true,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "P6 already records V717I for APP in these same 24 libraries. The spaced label would duplicate app_genotype."
+  },
+  {
+   "point": "P3",
+   "same_meaning": true,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "P7 already records WT for HuD in these same 24 libraries. The spaced label would duplicate hud_genotype."
+  },
+  {
+   "point": "P4",
+   "same_meaning": true,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "P8 already records KO for HuD in these same 24 libraries. The spaced label would duplicate hud_genotype."
+  },
+  {
+   "point": "P5",
+   "same_meaning": true,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "Every listed GEO sample explicitly records WT for APP. P1 shows that the apparent omission reflects a difference in label spelling. The paper confirms correction to wild-type APP."
+  },
+  {
+   "point": "P6",
+   "same_meaning": true,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "Every listed GEO sample explicitly records V717I for APP. P2 gives the same value under the spaced label, and the Cell culture section identifies V717I as the APP London mutation."
+  },
+  {
+   "point": "P7",
+   "same_meaning": true,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "GEO explicitly records WT for HuD throughout this group, including the overexpression samples. P3 reports the same genotype under the spaced label."
+  },
+  {
+   "point": "P8",
+   "same_meaning": true,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "GEO explicitly records KO for HuD throughout this group, including the rescue samples. P4 reports the same genotype under the spaced label. The Results confirm both knockout clones and distinguish restoration of expression from the underlying genotype."
+  },
+  {
+   "point": "P9",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "GEO identifies these samples as iPSC 185 fADcorr. The Results explicitly call the isogenic line with corrected APP ‘fAD-corrected’ and analyze its neurons separately. This deliberately varied cellular disease model qualifies under LABELS. Both lines share the same donor with early-onset AD."
+  },
+  {
+   "point": "P10",
+   "same_meaning": false,
+   "decision": "keep",
+   "status": null,
+   "text": null,
+   "term": null,
+   "passages": [],
+   "reason": "GEO identifies these samples as iPSC 153 fAD. The abstract explicitly names familial AD (fAD), and the Results describe repeating the five RNA-seq analyses in this background. Omitting disease would discard the authors’ designation for a deliberately varied cellular disease model."
+  }
+ ]
+}
